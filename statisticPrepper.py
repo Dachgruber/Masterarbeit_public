@@ -4,6 +4,9 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import dataPrepper
 
+# Datensatz hat viele NAs, aber SuS haben hier auch nicht die Lernmöglichkeiten wahrgenommen. 
+# Problem in der Diskussion ansprechen, für Auswertung ignorieren (?)
+
 class StatisticHelper:
     def __init__(self,df: pd.DataFrame):
         self.df = df
@@ -12,9 +15,12 @@ class StatisticHelper:
     def computeCorrelation(self):
         # first, pivot the table to wide format
         df_wide = self.df.pivot(index= 'sid', columns = 'task_id', values = 'Score')
-        corr = df_wide.corr()
+        corr = df_wide.corr('spearman')
         return corr
         
+    # test, if pairs of kes have relevance. 
+    # Testen, ob Pärchen von KEs zusammen eine hohe Aussagekraft habe
+
     def generateCorrelationMatrix(self,df):
         
         # plt.matshow(df)
