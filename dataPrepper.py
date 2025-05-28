@@ -46,6 +46,7 @@ class DataPrepper:
         # use sid, taskid, new taskid as index, sum the score and flatten the index after
         ids_with_kes = self.df.groupby(['sid','task_id','new_task_id'])[['Score']].sum().reset_index()
         return ids_with_kes #.sort_values(['sid','task_id'])
+
 if __name__ == "__main__":
     prep1 = DataPrepper('data/student_kes.csv')
     prep2 = DataPrepper('data/student_lps.csv')
