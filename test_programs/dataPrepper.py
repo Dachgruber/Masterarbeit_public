@@ -1,0 +1,59 @@
+import pandas as pd
+from itertools import combinations
+
+class DataPrepper:      
+    def __init__(self, path: str = None):
+        if path is None: 
+            raise ValueError("No Path is given to the Prepper!")
+        self.PATH = path 
+        self.df = pd.read_csv(self.PATH)
+
+    # group the table by the task_ids and collect every entry in column of interest in a set
+    def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
+        return self.df.groupby('task_id')[column_of_interest].apply(set).reset_index()
+
+    # calculate for every possible combination of ids the jaccard index of the requested column 
+    def get_jaccards(self, column_of_interest: str) -> pd.DataFrame:
+        ids_with_kes = self._group_by_ids(column_of_interest)
+        jaccard_list = []
+
+        # iterate over the whole dataframe, finding every possible combination of two task_ids to compare
+        for (id1,row1) , (id2,row2) in combinations(ids_with_kes.iterrows(),2):
+            # unpack the rows to get the sets
+            ke_set1 = row1[column_of_interest]
+            ke_set2 = row2[column_of_interest]
+
+            # compute the Jaccard index as a metric for similarity. 
+            # If union is 0, index should be zero as the two sets are not similar at all
+            intersection = len(ke_set1.intersection(ke_set2))
+            union = len(ke_set1.union(ke_set2))
+
+            jaccard_index = intersection / union if union > 0 else 0
+
+            # save the jaccard_indexes for later
+            round_to_digit = 2
+            jaccard_list.append({
+                'task_id1' : row1['task_id'],
+                'task_id2' : row2['task_id'],
+                'jaccard_index' : round(jaccard_index,round_to_digit)
+            })
+
+        return pd.DataFrame(jaccard_list)
+
+    # group the data by tasks and sum the scores to measure overall performance in task
+    # return a df with students performance in each task 
+    def get_scores(self, column_of_interest) -> pd.DataFrame:
+        # use sid, taskid, new taskid as index, sum the score and flatten the index after
+        ids_with_kes = self.df.groupby(['sid','task_id','new_task_id'])[['Score']].sum().reset_index()
+        return ids_with_kes #.sort_values(['sid','task_id'])
+
+if __name__ == "__main__":
+    prep1 = DataPrepper('data/student_kes.csv')
+    prep2 = DataPrepper('data/student_lps.csv')
+
+    # pdf = prep1.get_jaccards('KEs')
+    pdf = prep1.get_scores('Score')
+    print(pdf.head(20))
+
+    # pdf = prep2.get_jaccards('LPs')
+    # print(pdf.head(5))
