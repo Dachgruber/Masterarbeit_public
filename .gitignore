@@ -1,0 +1,10 @@
+# ignore everything in the tex folder
+tex/**
+
+# except for the actual useful tex, bib and image files
+!tex/**/*.tex
+!tex/**/*.bib
+!tex/**/*.[pP][nN][gG]
+!tex/**/*.[jJ][pP][gG]
+!tex/**/*.[jJ][pP][eE][gG]
+!tex/**/*.[pP][dD][fF]
