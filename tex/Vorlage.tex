@@ -1,0 +1,153 @@
+%====================Schriftgröße und Zeilenabstand==================
+
+\documentclass[12pt,a4paper]{scrbook}
+\usepackage[left=3cm, right=3cm, top=3.5cm, bottom=2.5cm]{geometry} %Seitenabstände
+%============================Kopfzeilen===============================
+\usepackage[
+	automark,			% Kapitelangaben in Kopfzeile automatisch erstellen
+	headsepline,	% Trennlinie unter Kopfzeile
+	plainheadsepline,
+	ilines				% Trennlinie linksbündig ausrichten
+]{scrlayer-scrpage}
+
+% Kopf- und Fußzeilen ---------------------------------------------------------
+\pagestyle{scrheadings}
+
+% Kopf- und Fußzeile auch auf Kapitelanfangsseiten -------------------------
+\clearpairofpagestyles %lässt alte Seitenzahlen verschwinden
+\renewcommand*{\chapterpagestyle}{scrheadings} 
+
+
+\ihead[\rightmark]{\rightmark} \chead[]{}
+\ohead[\pagemark]{\pagemark} \cfoot[]{}
+
+%\automark{chapter}
+\automark*[section]{chapter} 
+
+\renewcommand{\chaptermark}[1]{\markright{\ #1}}
+
+% korrekte Darstellung des Inhaltsverzeichnis (TableOfContents, TOC)
+\BeforeStartingTOC{\pagestyle{empty}}
+\AfterStartingTOC{\thispagestyle{empty}}
+
+%=====================Schrift=========================
+\usepackage{lmodern}      			% Bessere Schrift in pdf
+\usepackage[utf8]{inputenc}         % Kodierung mit allen ASCII-Zeichen und den gängigsten Sonderzeichen
+\usepackage[T1]{fontenc}  			% Anzeigen von Sonderzeichen und Silbentrennung
+\usepackage[ngerman]{babel}			% Sprachpaket neue deutsche Rechtschreibung
+\usepackage{blindtext}				% Erzeugt Blindtext zum Seitenfüllen
+
+\usepackage{microtype}
+\DisableLigatures[?,!]{encoding=T1} %verhindert umgedrehte Fragezeichen in Zitaten
+
+\usepackage{lettrine} % big first letter at paragraph
+\usepackage[onehalfspacing]{setspace} % Zeilenabstand
+\usepackage{gensymb} % diverse Symbole
+
+
+
+%\usepackage[nohyperlinks, printonlyused]{acronym} % ermöglicht verkürztes Abkürzungsverzeichnis
+\usepackage[nohyperlinks]{acronym} % ermöglicht Abkürzungsverzeichnis
+
+% =======================Mathe-Pakete==========================
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{nicefrac}				% Schräge Brüche
+\usepackage{cancel}					% Zum Durchstreichen in Formeln
+\usepackage{xparse}					% Wird für das Physik-Paket benötigt
+\usepackage{physics}				% Physik Formeln
+
+% ============================Floats============================
+
+\usepackage{graphicx}				% Bilder
+\usepackage{wrapfig}				% Textumflossene Bilder 
+\usepackage{float}					% Besseres setzen von Bilden [H]
+\usepackage{subfig}				% mehrere Bilder in einer Zeile
+\usepackage[inline]{enumitem}		% Bessere Listen
+\usepackage{tabularx}				% Mehr Optionen für Tabellen
+\newcolumntype{Y}{>{\centering\arraybackslash}X} %
+\newcolumntype{R}{>{\raggedleft\arraybackslash}X} %neuer Spaltentyp mit centriertem shit
+
+\usepackage{tabulary}				% Tabellen mit fester Gesamtbreite
+\usepackage{siunitx}				% Tabellen mit Zahlen
+\usepackage{booktabs}
+\usepackage{xcolor,colortbl}		%Definition von Farben	
+\definecolor{Gray}{gray}{0.85}	%Grau lol
+\usepackage{caption}    %bessere captions
+
+\usepackage{tcolorbox} %macht lustige Text-Boxen
+\usepackage{multicol} % gibt Möglichkeit, mehrere Spalten zu machen
+
+\usepackage{pdfpages} %Einbinden von pdf Dateien
+
+\usepackage{rotating} % Hochkant - Drehen von floats 
+
+% ===========================Verlinkungen====================
+\usepackage[ngerman]{varioref}		% Verlinkungen mit Seite
+\usepackage{hyperref}				% Verlinkungen der Kapitel
+\usepackage[ngerman]{cleveref}		% Verlinkungen mit Art
+
+\usepackage[
+	backend = biber, 
+	style = apa6, 
+	%urldate = comp,
+	url=true,
+	sortcites]{biblatex}
+\addbibresource{masterarbeit.bib}
+
+%\usepackage{url}					% URLs im Literaturverzeichnis
+%\usepackage{hyperref}				% URLs im Literaturverzeichnis
+%=========================Programmiercode====================
+\usepackage{listings}				% Programmiercode setzen
+\lstset{basicstyle=\ttfamily} % Umlaute im Quellcode
+\lstset{literate=%
+	{Ö}{{\"O}}1
+	{Ä}{{\"A}}1
+	{Ü}{{\"U}}1
+	{ß}{{\ss}}1
+	{ü}{{\"u}}1
+	{ä}{{\"a}}1
+	{ö}{{\"o}}1
+}
+%========================Zahlen und shit =====================
+% \usepackage[Section]{romannum} % roemische Kapitelnamen
+% \pagenumbering{arabic} % arabische Seitenzahlen ls
+
+%Kapitel sind roemisch, Sections Arabisch
+\renewcommand \thechapter{\Roman{chapter}}
+\renewcommand \thesection{\Roman{chapter}.\arabic{section}}
+%=============================================================
+
+
+
+\begin{document}
+\includepdf{titlepage/titlepage}
+% \clearpage\shipout\null % weiße Seite, sodass der Bumms zusammenpasst
+
+\tableofcontents
+
+\chapter{Abstract}
+\chapter{Einleitung}
+%\cleardoubleoddpage
+\setcounter{page}{1}
+\chapter{Theoretischer Hintergrund}
+\section{Wissensnetze}
+- Was sind Wissensnetze?
+- Wie bauen SuS Wissensnetze auf?
+- Alice Projekt aufgreifen
+\section{Die Unterrichtseinheit}
+Unterrichtseinheit vorstellen
+
+\chapter{Methoden}
+\chapter{Ergebnisse}
+\chapter{Diskussion}
+\chapter{Konklusion}
+\chapter{Anhang}
+\printbibliography
+\newpage
+
+\phantomsection 
+\sectionmark{Erklärung der wissenschaflichen Redlichkeit}
+% \includepdf[pagecommand = {\pagestyle{scrheadings}}]{anhang/eigenstaendigkeit} 
+\end{document}
