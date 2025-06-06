@@ -1,5 +1,17 @@
 # ignore everything in the tex folder
-tex/**
+# tex/**
+
+# ignore system files or temporary files
+*.log
+*.aux
+*.out
+*.toc
+*.gz
+*.bcf
+*.fdb_latexmk
+*.fls
+*.xml
+*.synctex.gz
 
 # except for the actual useful tex, bib and image files
 !tex/**/*.tex
