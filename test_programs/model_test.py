@@ -4,8 +4,6 @@ Simulates a student taking the online-course based on the test-data available. T
 import pandas as pd
 import math
 import numpy as np
-# mport matplotlib
-# matplotlib.use('TkAgg') 
 import matplotlib.pyplot as plt
 import dataPrepper as prep
 class TestSimulation:
@@ -20,7 +18,7 @@ class TestSimulation:
         self.loadGroundTruth()
         self.reset()
 
-    # randomly sample one row of the testdata
+    # randomly sample one row of the testdata to use as comparison value
     def loadGroundTruth(self):
         self.groundTruth = self.testData.sample(n=1)
         print(self.groundTruth)
@@ -29,7 +27,7 @@ class TestSimulation:
     def reset(self):
         self.currentTask = 0
 
-    # step the present of simulation one task forward
+    # step the present of simulation one task forward (changing the present)
     def step(self):
         self.currentTask += 1
 
@@ -47,7 +45,7 @@ class TestSimulation:
     # gets a predicted dataset and calculates the score of the prediciton per task
     def scorePredictions(self, predictedTruth):
         results = []
-        # only look in the future
+        # only look in the future. Iterate over each future task
         for i in range(self.currentTask, len(self.groundTruth.columns)):
 
             truth = self.groundTruth.iloc[0][i]
@@ -74,7 +72,7 @@ class TestSimulation:
             
                 present = self.getCurrentResults()
                 prediction = model.predict(present)
-                # we sum up the result in one step to reduce the data into 2 dimensions (model, simstep)
+                # we summarize the result in one step to reduce the data into 2 dimensions (model, simstep)
                 result_per_step = self.scorePredictions(prediction)
                 result_per_model.append(np.mean(result_per_step)) 
                 self.step()
@@ -92,12 +90,14 @@ class TestSimulation:
             print(res)
             plt.plot(res, label=model_names[i] if i < len(model_names) else f'Model {i+1}')
 
-        plt.xlabel('X-axis Label')  # Customize as needed
-        plt.ylabel('Y-axis Label')  # Customize as needed
+        plt.xlabel('Anzahl der bearbeiteten Aufgaben')  # Customize as needed
+        plt.ylabel('Genauigkeit der Vorhersage')  # Customize as needed
         plt.title('Model Results Comparison')
         plt.legend()
         plt.grid(True)
         plt.tight_layout()
+
+        # save the fig or plot it inline
         plt.savefig("my_plot.png")
         # plt.show()
 
