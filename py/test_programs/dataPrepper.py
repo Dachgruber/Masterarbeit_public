@@ -47,12 +47,19 @@ class DataPrepper:
         ids_with_kes = self.df.groupby(['sid','task_id','new_task_id'])[['Score']].sum().reset_index()
         return ids_with_kes #.sort_values(['sid','task_id'])
 
+    # strucure the data with the students as keys and the tasks as columns. Put the scores into the cells
+    def get_wide_scores(self) -> pd.DataFrame:
+        score_df = self.get_scores('Score')
+        df_wide = score_df.pivot(index= 'sid', columns = 'task_id', values = 'Score').fillna(0)
+        return df_wide
+
 if __name__ == "__main__":
-    prep1 = DataPrepper('data/student_kes.csv')
-    prep2 = DataPrepper('data/student_lps.csv')
+    prep1 = DataPrepper('Masterarbeit/data/student_kes.csv')
+    prep2 = DataPrepper('Masterarbeit/data/student_lps.csv')
 
     # pdf = prep1.get_jaccards('KEs')
     pdf = prep1.get_scores('Score')
+    pdf = prep1.get_wide_scores()
     print(pdf.head(20))
 
     # pdf = prep2.get_jaccards('LPs')
