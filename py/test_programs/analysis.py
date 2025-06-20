@@ -60,5 +60,10 @@ def split_df_into_buckets(merged_df):
 
 
 if __name__ == "__main__":
-    df = generate_df()
-    split_df_into_buckets(df)
+    # df = generate_df()
+    # split_df_into_buckets(df)
+
+    PATH = 'Masterarbeit/data/student_kes.csv'
+    dpo = dp.DataPrepper(PATH)
+    df = dpo.get_scores('Score')
+    print(df.Score.value_counts())
