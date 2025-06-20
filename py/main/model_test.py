@@ -4,6 +4,7 @@ Simulates a student taking the online-course based on the test-data available. T
 import pandas as pd
 import math
 import numpy as np
+import random
 import matplotlib.pyplot as plt
 import dataPrepper as prep
 class TestSimulation:
@@ -20,8 +21,8 @@ class TestSimulation:
 
     # randomly sample one row of the testdata to use as comparison value
     def loadGroundTruth(self):
-        self.groundTruth = self.testData.sample(n=1)
-        print(self.groundTruth)
+        self.groundTruth = self.testData.sample(n=1, random_state=42)
+
     
     # reset the simulation
     def reset(self):
@@ -58,7 +59,7 @@ class TestSimulation:
 
     # takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
     # the resulting performance over time.
-    def evaluateModel(self, modelList):
+    def evaluateModel(self, modelList, numOfTestStudents):
 
         self.prepareTheSimulation()
 
@@ -68,20 +69,40 @@ class TestSimulation:
         for name, model in modelList:
             # for each model: step through the whole simulation
             result_per_model = []
-            for stp in range(len(self.groundTruth.columns)):
-            
-                present = self.getCurrentResults()
-                prediction = model.predict(present)
-                # we summarize the result in one step to reduce the data into 2 dimensions (model, simstep)
-                result_per_step = self.scorePredictions(prediction)
-                result_per_model.append(np.mean(result_per_step)) 
-                self.step()
-                
-            model_names.append(name)
-            results_every_model.append(result_per_model)
+            # prepare a "bucket-list" for the model, that hold the result in each step
+            model_result_per_step = [0] * len(self.groundTruth.columns)
+            # we need to test multiple test students to get a reliable result
+            for n_std in range(numOfTestStudents): 
+                # get a new sample student
+                self.loadGroundTruth()
+                 # reset each time to start at task 0
+                self.reset()
+                for stp in range(len(self.groundTruth.columns)):
+                    print(f'{name}: Working on Step {stp} of Student {n_std}')
+                   
 
-            # do not forget to reset for the next model
-            self.reset()
+                    present = self.getCurrentResults()
+                    prediction = model.predict(present)
+
+                    # score the predictions, give out every error for every future task
+                    error_list = self.scorePredictions(prediction)
+
+                    # save the result for every step in the prediction. 
+                    # calculate the mean of the error list to get the average error of the prediction
+                    # sum to the previous results
+                    model_result_per_step[stp] += (np.mean(error_list))
+
+                    self.step()
+                # end of simulation of 1 student
+                # as we added the errors for every test students, divide by the number to get the average
+                model_result_per_step = np.divide(model_result_per_step, numOfTestStudents)
+            # end of simulation of every student
+
+            # save the name of the tested model and the result in a seperate list, after testing every student    
+            model_names.append(name)
+            results_every_model.append(model_result_per_step)
+
+        # end of simulation of every model           
         
         # Plot all result lists in one figure
         plt.figure(figsize=(10, 6))  # Adjust size as needed
@@ -102,20 +123,27 @@ class TestSimulation:
         # plt.show()
 
 # the testModel just gives out predictions of one for every task provided
-class testModel:
+class identityModel:
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
 
     def predict(self, present):
         return pd.DataFrame([[0] * self.len])
 
+class diceThrow:
+    def __init__(self, lenOfDataset):
+        self.len = lenOfDataset
+
+    def predict(self, present):
+        return pd.DataFrame([[random.randint(0,6)] * self.len])
+
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = prep.DataPrepper(PATH)
     pdf = prepper.get_wide_scores() # sid as key, task_id as columns
     # print(pdf.head(20))
-    testmodel = testModel(len(pdf.columns))
-
+    mdl1 = identityModel(len(pdf.columns))
+    mdl2 = diceThrow(len(pdf.columns))
 
     sim = TestSimulation(pdf)
-    sim.evaluateModel([('TestModel', testmodel)])
+    sim.evaluateModel([('Identity of 0', mdl1),('D6 Dice Throw',mdl2)],10)
