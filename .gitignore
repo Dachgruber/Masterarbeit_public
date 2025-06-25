@@ -20,3 +20,6 @@
 !tex/**/*.[jJ][pP][gG]
 !tex/**/*.[jJ][pP][eE][gG]
 !tex/**/*.[pP][dD][fF]
+
+# also do not sync the venv
+.venv/*
