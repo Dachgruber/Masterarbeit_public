@@ -6,7 +6,8 @@ import math
 import numpy as np
 import random
 import matplotlib.pyplot as plt
-import dataPrepper as prep
+import models
+import utils
 class TestSimulation:
     def __init__(self, testdata: pd.DataFrame):
         self.testData = testdata
@@ -41,7 +42,9 @@ class TestSimulation:
     # 0 = maximal difference, 1 = maximal similarity
     def errorFunction(self, truth, pred):
         # use exponential decay, having higher penalty for smaller differences
-        return math.exp(-abs(truth - pred))
+        # return math.exp(-abs(truth - pred))
+        # this is a less harsh error function
+        return 1 / (1 + abs(truth - pred)) 
 
     # gets a predicted dataset and calculates the score of the prediciton per task
     def scorePredictions(self, predictedTruth):
@@ -83,6 +86,9 @@ class TestSimulation:
 
                     present = self.getCurrentResults()
                     prediction = model.predict(present)
+
+                    # print("Expected columns:", len(self.groundTruth.columns))
+                    # print("Predicted columns:", len(prediction.columns))
 
                     # score the predictions, give out every error for every future task
                     error_list = self.scorePredictions(prediction)
@@ -139,11 +145,29 @@ class diceThrow:
 
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
-    prepper = prep.DataPrepper(PATH)
+    prepper = utils.DataPrepper(PATH)
     pdf = prepper.get_wide_scores() # sid as key, task_id as columns
+    lenOfDataset = len(pdf.columns)
     # print(pdf.head(20))
-    mdl1 = identityModel(len(pdf.columns))
-    mdl2 = diceThrow(len(pdf.columns))
+    mdl1 = identityModel(lenOfDataset)
+    mdl2 = diceThrow(lenOfDataset)
+
+    mdl3 = models.JaccardModel(lenOfDataset)
+    mdl3.prep()
+
+    mdl4 = models.MLR(lenOfDataset, reCompute=False)
+    mdl4.prep()
+
+    mdl5 = models.BKT()
+    mdl5.prep()
+    
 
     sim = TestSimulation(pdf)
-    sim.evaluateModel([('Identity of 0', mdl1),('D6 Dice Throw',mdl2)],10)
+    sim.evaluateModel([
+        ('MLR', mdl4)
+    ],10)
+    # sim.evaluateModel([
+        # ('Identity of 0', mdl1),
+        # ('D6 Dice Throw',mdl2),
+        # ('Jaccard Indices',mdl3)]
+        # ,10)
