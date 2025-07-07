@@ -9,7 +9,7 @@ class DataPrepper:
         self.df = pd.read_csv(self.PATH)
 
     # group the table by the task_ids and collect every entry in column of interest in a set
-    def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
+    def group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
         return self.df.groupby('task_id')[column_of_interest].apply(set).reset_index()
 
     # calculate for every possible combination of ids the jaccard index of the requested column 
@@ -60,7 +60,12 @@ if __name__ == "__main__":
     # pdf = prep1.get_jaccards('KEs')
     pdf = prep1.get_scores('Score')
     pdf = prep1.get_wide_scores()
-    print(pdf.head(20))
+    print(prep1.df.nunique())
+
+    temp = prep1.group_by_ids("KEs")
+    temp['x_len'] = temp['KEs'].str.len()
+    print(temp['x_len'].max())
+
 
     # pdf = prep2.get_jaccards('LPs')
     # print(pdf.head(5))
