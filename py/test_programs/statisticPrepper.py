@@ -4,7 +4,7 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 import dataPrepper
 
-# Datensatz hat viele NAs, aber SuS haben hier auch nicht die Lernmöglichkeiten wahrgenommen. 
+# Datensatz hat viele NAs, aber SuS haben hier auch nicht die LernmOeglichkeiten wahrgenommen. 
 # Problem in der Diskussion ansprechen, für Auswertung ignorieren (?)
 
 class StatisticHelper:

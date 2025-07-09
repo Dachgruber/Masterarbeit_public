@@ -3,7 +3,7 @@ Die Knowledge Elements (KEs) werden in einer Menge pro Aufgabe gruppiert. Die Au
 
 ![alt text](image.png)
 
-Hoher Jaccard-Index: Die Aufgaben haben eine hohe inhaltliche Überschneidung. Das bedeutet, das wenig inhaltlich neues gelernt wird. Solche Aufgaben sind üblicherweise Transfer- oder Wiederholungsaufgaben. Es können auch Erweiterungsaufgaben sein, di im gleichen Knowledge Elemnt eine neue Subdomäne eröffnet.
+Hoher Jaccard-Index: Die Aufgaben haben eine hohe inhaltliche Überschneidung. Das bedeutet, das wenig inhaltlich neues gelernt wird. Solche Aufgaben sind üblicherweise Transfer- oder Wiederholungsaufgaben. Es kOennen auch Erweiterungsaufgaben sein, di im gleichen Knowledge Elemnt eine neue Subdomäne erOeffnet.
 
 Niedriger Jaccard-Index: Die Aufgaben haben eine niedrige inhaltliche Überschneidung. Das bedeutet, dass wenig inhaltliches Wissen aus vorherigen Aufgaben übertragen werden kann. Solche Aufgaben sind häufig Erarbeitungs- oder Einührungsaufgaben in einem neuen Kontext.
 

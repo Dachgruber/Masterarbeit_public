@@ -60,11 +60,11 @@ sid,task_id,new_task_id,KEs,Score
 76107,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 76107,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 76107,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-76107,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76107,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76107,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76107,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76107,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76107,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76107,p_ls2_ea7_604_text,57,Umwandlung,0
-76107,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76107,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76107,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76108,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 76108,p_ls1_ea1_101_text,1,Chemische Energie,1
@@ -122,7 +122,7 @@ sid,task_id,new_task_id,KEs,Score
 76108,p_ls2_ea6_104_text,38,Umwandlung,1
 76108,p_ls2_ea6_104_text,38,Thermische Energie,1
 76108,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76108,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76108,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76108,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76108,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 76108,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -157,14 +157,14 @@ sid,task_id,new_task_id,KEs,Score
 76108,p_ls2_ea7_504_text,50,Chemische Energie,1
 76108,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76108,p_ls2_ea7_505_text,51,Chemische Energie,0
-76108,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76108,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76108,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
-76108,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76108,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76108,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76108,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
+76108,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76108,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76108,p_ls3_ea9_201_text,58,Thermische Energie,0
 76108,p_ls3_ea9_201_text,58,Umwandlung,0
-76108,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76108,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76108,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76108,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76109,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -271,17 +271,17 @@ sid,task_id,new_task_id,KEs,Score
 76109,p_ls2_ea7_504_text,50,Chemische Energie,1
 76109,p_ls2_ea7_504_text,50,Umwandlung,1
 76109,p_ls2_ea7_505_text,51,Chemische Energie,1
-76109,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76109,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76109,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76109,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76109,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76109,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76109,p_ls2_ea7_604_text,57,Umwandlung,0
-76109,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76109,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76109,p_ls3_ea9_201_text,58,Thermische Energie,0
 76109,p_ls3_ea9_201_text,58,Umwandlung,0
 76109,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76109,p_ls3_ea9_201_text,58,Elektrische Energie,1
 76109,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
-76109,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76109,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76110,p_ls1_ea1_101_text,1,Chemische Energie,1
 76110,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 76110,p_ls1_ea1_201_text,2,Elektrische Energie,0
@@ -333,7 +333,7 @@ sid,task_id,new_task_id,KEs,Score
 76110,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 76110,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 76110,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-76110,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76110,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76110,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76110,p_ls2_ea6_301_text,42,Elektrische Energie,0
 76110,p_ls2_ea6_301_text,42,Umwandlung,0
@@ -359,14 +359,14 @@ sid,task_id,new_task_id,KEs,Score
 76110,p_ls2_ea7_504_text,50,Chemische Energie,1
 76110,p_ls2_ea7_504_text,50,Umwandlung,1
 76110,p_ls2_ea7_505_text,51,Chemische Energie,1
-76110,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76110,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76110,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76110,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76110,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76110,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76110,p_ls2_ea7_604_text,57,Umwandlung,0
 76110,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76110,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76110,p_ls3_ea9_201_text,58,Thermische Energie,0
-76110,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76110,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76110,p_ls3_ea9_201_text,58,Umwandlung,1
 76110,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76110,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -444,16 +444,16 @@ sid,task_id,new_task_id,KEs,Score
 76111,p_ls2_ea7_504_text,50,Chemische Energie,1
 76111,p_ls2_ea7_504_text,50,Umwandlung,1
 76111,p_ls2_ea7_505_text,51,Chemische Energie,1
-76111,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76111,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76111,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76111,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76111,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76111,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76111,p_ls2_ea7_604_text,57,Umwandlung,0
 76111,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76111,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76111,p_ls3_ea9_201_text,58,Thermische Energie,0
 76111,p_ls3_ea9_201_text,58,Umwandlung,0
 76111,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
-76111,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76111,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76111,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76112,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76112,p_ls1_ea2_102_text,6,Strahlungsenergie,0
@@ -534,8 +534,8 @@ sid,task_id,new_task_id,KEs,Score
 76113,p_ls2_ea6_103_text,37,Elektrische Energie,0
 76113,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 76113,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76113,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
-76113,p_ls2_ea6_202_text,40,Energieversorgung (Ökologie),1
+76113,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
+76113,p_ls2_ea6_202_text,40,Energieversorgung (Oekologie),1
 76113,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 76113,p_ls2_ea6_203_text,41,Chemische Energie,1
 76113,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -564,9 +564,9 @@ sid,task_id,new_task_id,KEs,Score
 76113,p_ls2_ea7_504_text,50,Chemische Energie,1
 76113,p_ls2_ea7_504_text,50,Umwandlung,1
 76113,p_ls2_ea7_505_text,51,Chemische Energie,0
-76113,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76113,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76113,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76113,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76113,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76113,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76113,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76113,p_ls2_ea7_604_text,57,Umwandlung,0
 76113,p_ls3_ea9_201_text,58,Thermische Energie,0
@@ -574,7 +574,7 @@ sid,task_id,new_task_id,KEs,Score
 76113,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76113,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76113,p_ls3_ea9_201_text,58,Elektrische Energie,1
-76113,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76113,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76114,p_ls1_ea1_101_text,1,Chemische Energie,0
 76114,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 76114,p_ls1_ea1_201_text,2,Thermische Energie,1
@@ -627,7 +627,7 @@ sid,task_id,new_task_id,KEs,Score
 76114,p_ls2_ea6_104_text,38,Thermische Energie,1
 76114,p_ls2_ea6_104_text,38,Umwandlung,1
 76114,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76114,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76114,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76114,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76114,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 76114,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -662,18 +662,18 @@ sid,task_id,new_task_id,KEs,Score
 76114,p_ls2_ea7_506_text,52,Thermische Energie,1
 76114,p_ls2_ea7_506_text,52,Umwandlung,1
 76114,p_ls2_ea7_507_text,53,Thermische Energie,0
-76114,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+76114,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 76114,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 76114,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-76114,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76114,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76114,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76114,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76114,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76114,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76114,p_ls2_ea7_604_text,57,Umwandlung,0
 76114,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76114,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76114,p_ls3_ea9_201_text,58,Thermische Energie,0
 76114,p_ls3_ea9_201_text,58,Umwandlung,0
-76114,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76114,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76114,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76114,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76115,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -683,7 +683,7 @@ sid,task_id,new_task_id,KEs,Score
 76115,p_ls1_ea1_601_text,3,Elektrische Energie,1
 76115,p_ls1_ea1_601_text,3,Thermische Energie,0
 76115,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76115,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76115,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76115,p_ls1_ea2_102_text,6,Umwandlung,0
 76115,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76115,p_ls1_ea2_102_text,6,Elektrische Energie,1
@@ -746,14 +746,14 @@ sid,task_id,new_task_id,KEs,Score
 76115,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 76115,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 76115,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-76115,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76115,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76115,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
-76115,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),0
+76115,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76115,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76115,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
+76115,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),0
 76115,p_ls2_ea7_604_text,57,Umwandlung,0
 76116,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76116,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76116,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76116,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76116,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76116,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 76116,p_ls1_ea2_402_dad,8,Elektrische Energie,0
@@ -768,7 +768,7 @@ sid,task_id,new_task_id,KEs,Score
 76116,p_ls1_ea2_506_text,13,Umwandlung,0
 76116,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 76116,p_ls1_ea2_506_text,13,Strahlungsenergie,1
-76116,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+76116,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 76116,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 76116,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 76116,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
@@ -806,11 +806,11 @@ sid,task_id,new_task_id,KEs,Score
 76116,p_ls2_ea7_504_text,50,Chemische Energie,1
 76116,p_ls2_ea7_504_text,50,Umwandlung,1
 76116,p_ls2_ea7_505_text,51,Chemische Energie,0
-76116,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76116,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76116,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76116,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76116,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76116,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76116,p_ls2_ea7_604_text,57,Umwandlung,0
-76116,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76116,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76116,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76117,p_ls1_ea1_101_text,1,Chemische Energie,0
 76117,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -823,7 +823,7 @@ sid,task_id,new_task_id,KEs,Score
 76117,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76117,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 76117,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76117,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76117,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76117,p_ls1_ea2_102_text,6,Umwandlung,1
 76117,p_ls1_ea2_402_dad,8,Elektrische Energie,1
 76117,p_ls1_ea2_502_text,9,Elektrische Energie,1
@@ -882,17 +882,17 @@ sid,task_id,new_task_id,KEs,Score
 76117,p_ls2_ea7_504_text,50,Chemische Energie,1
 76117,p_ls2_ea7_504_text,50,Umwandlung,1
 76117,p_ls2_ea7_505_text,51,Chemische Energie,1
-76117,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76117,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76117,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76117,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76117,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76117,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76117,p_ls2_ea7_604_text,57,Umwandlung,0
-76117,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76117,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76117,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76117,p_ls3_ea9_201_text,58,Kinetische Energie,0
 76117,p_ls3_ea9_201_text,58,Thermische Energie,0
 76117,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76117,p_ls3_ea9_201_text,58,Umwandlung,0
-76117,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76117,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76117,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76119,p_ls1_ea1_101_text,1,Chemische Energie,0
 76119,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -924,8 +924,8 @@ sid,task_id,new_task_id,KEs,Score
 76119,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 76119,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 76119,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-76119,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76119,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+76119,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76119,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 76120,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 76120,p_ls1_ea1_101_text,1,Chemische Energie,1
 76120,p_ls1_ea1_201_text,2,Thermische Energie,0
@@ -938,7 +938,7 @@ sid,task_id,new_task_id,KEs,Score
 76120,p_ls1_ea1_801_text,5,Thermische Energie,1
 76120,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76120,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76120,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76120,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76120,p_ls1_ea2_102_text,6,Umwandlung,0
 76120,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76120,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -982,7 +982,7 @@ sid,task_id,new_task_id,KEs,Score
 76120,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 76120,p_ls2_ea6_104_text,38,Umwandlung,1
 76120,p_ls2_ea6_104_text,38,Thermische Energie,1
-76120,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76120,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76120,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76120,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76120,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),1
@@ -1020,17 +1020,17 @@ sid,task_id,new_task_id,KEs,Score
 76120,p_ls2_ea7_504_text,50,Chemische Energie,1
 76120,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76120,p_ls2_ea7_505_text,51,Chemische Energie,1
-76120,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76120,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76120,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76120,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76120,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76120,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76120,p_ls2_ea7_604_text,57,Umwandlung,0
-76120,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76120,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76120,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76120,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76120,p_ls3_ea9_201_text,58,Thermische Energie,0
 76120,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
 76120,p_ls3_ea9_201_text,58,Umwandlung,0
-76120,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76120,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76120,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76121,p_ls1_ea1_101_text,1,Chemische Energie,0
 76121,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -1043,7 +1043,7 @@ sid,task_id,new_task_id,KEs,Score
 76121,p_ls1_ea1_801_text,5,Elektrische Energie,1
 76121,p_ls1_ea1_801_text,5,Thermische Energie,1
 76121,p_ls1_ea2_102_text,6,Elektrische Energie,0
-76121,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76121,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76121,p_ls1_ea2_102_text,6,Umwandlung,0
 76121,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 76121,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -1082,7 +1082,7 @@ sid,task_id,new_task_id,KEs,Score
 76121,p_ls2_ea6_103_text,37,Elektrische Energie,0
 76121,p_ls2_ea6_103_text,37,Kinetische Energie,0
 76121,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
-76121,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76121,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76121,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76121,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76121,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -1118,15 +1118,15 @@ sid,task_id,new_task_id,KEs,Score
 76121,p_ls2_ea7_503_text,49,Elektrische Energie,1
 76121,p_ls2_ea7_504_text,50,Chemische Energie,1
 76121,p_ls2_ea7_504_text,50,Umwandlung,1
-76121,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76121,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76121,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76121,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76121,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76121,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76121,p_ls2_ea7_604_text,57,Umwandlung,0
-76121,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76121,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76121,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76121,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76121,p_ls3_ea9_201_text,58,Thermische Energie,0
-76121,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+76121,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 76121,p_ls3_ea9_201_text,58,Umwandlung,0
 76121,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76121,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -1138,7 +1138,7 @@ sid,task_id,new_task_id,KEs,Score
 76122,p_ls1_ea1_601_text,3,Thermische Energie,1
 76122,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76122,p_ls1_ea2_102_text,6,Strahlungsenergie,0
-76122,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76122,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76122,p_ls1_ea2_102_text,6,Umwandlung,0
 76122,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 76122,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -1196,7 +1196,7 @@ sid,task_id,new_task_id,KEs,Score
 76122,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 76122,p_ls2_ea6_104_text,38,Umwandlung,1
 76122,p_ls2_ea6_104_text,38,Thermische Energie,1
-76122,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+76122,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 76122,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76122,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76122,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -1227,11 +1227,11 @@ sid,task_id,new_task_id,KEs,Score
 76122,p_ls2_ea7_504_text,50,Chemische Energie,0
 76122,p_ls2_ea7_504_text,50,Umwandlung,0
 76122,p_ls2_ea7_505_text,51,Chemische Energie,0
-76122,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76122,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+76122,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76122,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 76122,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76122,p_ls3_ea9_201_text,58,Thermische Energie,0
-76122,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+76122,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 76122,p_ls3_ea9_201_text,58,Umwandlung,0
 76122,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76122,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -1312,7 +1312,7 @@ sid,task_id,new_task_id,KEs,Score
 76123,p_ls2_ea7_505_text,51,Chemische Energie,1
 76123,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76123,p_ls3_ea9_201_text,58,Thermische Energie,0
-76123,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+76123,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 76123,p_ls3_ea9_201_text,58,Umwandlung,0
 76123,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76123,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
@@ -1326,7 +1326,7 @@ sid,task_id,new_task_id,KEs,Score
 76124,p_ls1_ea1_701_text,4,Thermische Energie,1
 76124,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76124,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76124,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76124,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76124,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76124,p_ls1_ea2_102_text,6,Umwandlung,1
 76124,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -1342,7 +1342,7 @@ sid,task_id,new_task_id,KEs,Score
 76124,p_ls1_ea2_506_text,13,Elektrische Energie,1
 76124,p_ls1_ea2_506_text,13,Strahlungsenergie,1
 76124,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-76124,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+76124,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 76124,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 76124,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
 76124,p_ls2_ea3_601_mc,17,Umwandlung,NA
@@ -1382,7 +1382,7 @@ sid,task_id,new_task_id,KEs,Score
 76124,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 76124,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 76124,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-76124,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76124,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76124,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76124,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76124,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -1418,17 +1418,17 @@ sid,task_id,new_task_id,KEs,Score
 76124,p_ls2_ea7_503_text,49,Elektrische Energie,1
 76124,p_ls2_ea7_504_text,50,Chemische Energie,1
 76124,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
-76124,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76124,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76124,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76124,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76124,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76124,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76124,p_ls2_ea7_604_text,57,Umwandlung,0
-76124,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76124,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76124,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76124,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76124,p_ls3_ea9_201_text,58,Thermische Energie,0
 76124,p_ls3_ea9_201_text,58,Umwandlung,0
 76124,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
-76124,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76124,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76124,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),1
 76125,p_ls1_ea1_101_text,1,Chemische Energie,1
 76125,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -1497,11 +1497,11 @@ sid,task_id,new_task_id,KEs,Score
 76125,p_ls2_ea7_504_text,50,Chemische Energie,1
 76125,p_ls2_ea7_504_text,50,Umwandlung,1
 76125,p_ls2_ea7_505_text,51,Chemische Energie,1
-76125,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76125,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76125,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76125,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76125,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76125,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76125,p_ls2_ea7_604_text,57,Umwandlung,0
-76125,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76125,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76125,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76126,p_ls1_ea1_101_text,1,Chemische Energie,0
 76126,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -1509,7 +1509,7 @@ sid,task_id,new_task_id,KEs,Score
 76126,p_ls1_ea1_201_text,2,Thermische Energie,1
 76126,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76126,p_ls1_ea2_102_text,6,Strahlungsenergie,0
-76126,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76126,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76126,p_ls1_ea2_102_text,6,Umwandlung,0
 76126,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 76126,p_ls1_ea2_402_dad,8,Elektrische Energie,1
@@ -1555,7 +1555,7 @@ sid,task_id,new_task_id,KEs,Score
 76126,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 76126,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 76126,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76126,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76126,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76126,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76126,p_ls2_ea6_203_text,41,Chemische Energie,0
 76126,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -1570,11 +1570,11 @@ sid,task_id,new_task_id,KEs,Score
 76126,p_ls2_ea7_504_text,50,Chemische Energie,1
 76126,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76126,p_ls2_ea7_505_text,51,Chemische Energie,1
-76126,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76126,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76126,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76126,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76126,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76126,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76126,p_ls2_ea7_604_text,57,Umwandlung,0
-76126,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76126,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76126,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76127,p_ls1_ea1_101_text,1,Chemische Energie,0
 76127,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -1586,7 +1586,7 @@ sid,task_id,new_task_id,KEs,Score
 76127,p_ls1_ea1_701_text,4,Thermische Energie,1
 76127,p_ls1_ea2_102_text,6,Elektrische Energie,0
 76127,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76127,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76127,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76127,p_ls1_ea2_102_text,6,Umwandlung,0
 76127,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76127,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -1641,7 +1641,7 @@ sid,task_id,new_task_id,KEs,Score
 76127,p_ls2_ea6_103_text,37,Kinetische Energie,0
 76127,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 76127,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76127,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76127,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76127,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76127,p_ls2_ea6_203_text,41,Chemische Energie,1
 76127,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -1675,13 +1675,13 @@ sid,task_id,new_task_id,KEs,Score
 76127,p_ls2_ea7_503_text,49,Elektrische Energie,1
 76127,p_ls2_ea7_504_text,50,Chemische Energie,1
 76127,p_ls2_ea7_504_text,50,Umwandlung,1
-76127,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76127,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76127,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76127,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76127,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76127,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76127,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76127,p_ls3_ea9_201_text,58,Thermische Energie,0
 76127,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-76127,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+76127,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 76127,p_ls3_ea9_201_text,58,Umwandlung,0
 76127,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76128,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -1695,7 +1695,7 @@ sid,task_id,new_task_id,KEs,Score
 76128,p_ls1_ea1_801_text,5,Elektrische Energie,0
 76128,p_ls1_ea1_801_text,5,Thermische Energie,0
 76128,p_ls1_ea2_102_text,6,Elektrische Energie,0
-76128,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76128,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76128,p_ls1_ea2_102_text,6,Umwandlung,0
 76128,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76128,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -1746,7 +1746,7 @@ sid,task_id,new_task_id,KEs,Score
 76128,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 76128,p_ls2_ea6_104_text,38,Umwandlung,1
 76128,p_ls2_ea6_104_text,38,Thermische Energie,1
-76128,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76128,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76128,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 76128,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76128,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -1776,17 +1776,17 @@ sid,task_id,new_task_id,KEs,Score
 76128,p_ls2_ea7_504_text,50,Chemische Energie,1
 76128,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76128,p_ls2_ea7_505_text,51,Chemische Energie,0
-76128,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76128,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76128,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76128,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76128,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76128,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76128,p_ls2_ea7_604_text,57,Umwandlung,0
-76128,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76128,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76128,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76128,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76128,p_ls3_ea9_201_text,58,Thermische Energie,0
 76128,p_ls3_ea9_201_text,58,Umwandlung,0
 76128,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
-76128,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76128,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76128,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76129,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 76129,p_ls1_ea1_201_text,2,Thermische Energie,0
@@ -1796,7 +1796,7 @@ sid,task_id,new_task_id,KEs,Score
 76129,p_ls1_ea1_701_text,4,Elektrische Energie,1
 76129,p_ls1_ea1_701_text,4,Thermische Energie,1
 76129,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-76129,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+76129,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 76129,p_ls1_ea2_102_text,6,Umwandlung,0
 76129,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 76129,p_ls1_ea2_102_text,6,Elektrische Energie,1
@@ -1863,7 +1863,7 @@ sid,task_id,new_task_id,KEs,Score
 76129,p_ls2_ea6_103_text,37,Kinetische Energie,0
 76129,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 76129,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76129,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76129,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76129,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76129,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 76129,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -1899,16 +1899,16 @@ sid,task_id,new_task_id,KEs,Score
 76129,p_ls2_ea7_504_text,50,Chemische Energie,1
 76129,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76129,p_ls2_ea7_505_text,51,Chemische Energie,1
-76129,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76129,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-76129,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76129,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76129,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+76129,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76129,p_ls2_ea7_604_text,57,Umwandlung,0
-76129,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76129,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76129,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76129,p_ls3_ea9_201_text,58,Thermische Energie,0
 76129,p_ls3_ea9_201_text,58,Umwandlung,0
 76129,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
-76129,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+76129,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 76129,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 76129,p_ls3_ea9_201_text,58,Elektrische Energie,1
 76130,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -1977,7 +1977,7 @@ sid,task_id,new_task_id,KEs,Score
 76130,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 76130,p_ls2_ea6_104_text,38,Thermische Energie,1
 76130,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-76130,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+76130,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 76130,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 76130,p_ls2_ea6_203_text,41,Chemische Energie,0
 76130,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -2005,15 +2005,15 @@ sid,task_id,new_task_id,KEs,Score
 76130,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 76130,p_ls2_ea7_504_text,50,Chemische Energie,1
 76130,p_ls2_ea7_505_text,51,Chemische Energie,0
-76130,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-76130,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-76130,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+76130,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+76130,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+76130,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 76130,p_ls2_ea7_604_text,57,Umwandlung,1
-76130,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+76130,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 76130,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 76130,p_ls3_ea9_201_text,58,Elektrische Energie,0
 76130,p_ls3_ea9_201_text,58,Thermische Energie,0
-76130,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+76130,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 76130,p_ls3_ea9_201_text,58,Umwandlung,0
 76130,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 76130,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -2049,7 +2049,7 @@ sid,task_id,new_task_id,KEs,Score
 78101,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 78101,p_ls2_ea6_104_text,38,Umwandlung,1
 78101,p_ls2_ea6_104_text,38,Thermische Energie,1
-78101,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78101,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78101,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78101,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78101,p_ls2_ea6_301_text,42,Elektrische Energie,1
@@ -2085,11 +2085,11 @@ sid,task_id,new_task_id,KEs,Score
 78101,p_ls2_ea7_506_text,52,Thermische Energie,1
 78101,p_ls2_ea7_506_text,52,Umwandlung,1
 78101,p_ls2_ea7_507_text,53,Thermische Energie,0
-78101,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78101,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78101,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78101,p_ls2_ea7_507_text,53,Umwandlung,1
-78101,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78101,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
+78101,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78101,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
 78102,p_ls1_ea1_101_text,1,Chemische Energie,1
 78102,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 78102,p_ls1_ea1_201_text,2,Thermische Energie,1
@@ -2101,7 +2101,7 @@ sid,task_id,new_task_id,KEs,Score
 78102,p_ls1_ea1_801_text,5,Elektrische Energie,1
 78102,p_ls1_ea1_801_text,5,Thermische Energie,1
 78102,p_ls1_ea2_102_text,6,Strahlungsenergie,0
-78102,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+78102,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 78102,p_ls1_ea2_102_text,6,Umwandlung,0
 78102,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 78102,p_ls1_ea2_102_text,6,Elektrische Energie,1
@@ -2117,7 +2117,7 @@ sid,task_id,new_task_id,KEs,Score
 78102,p_ls1_ea2_506_text,13,Umwandlung,0
 78102,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 78102,p_ls1_ea2_506_text,13,Elektrische Energie,1
-78102,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78102,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78102,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78102,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78102,p_ls2_ea3_501_text,16,Umwandlung,0
@@ -2166,7 +2166,7 @@ sid,task_id,new_task_id,KEs,Score
 78102,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 78102,p_ls2_ea6_104_text,38,Thermische Energie,1
 78102,p_ls2_ea6_104_text,38,Umwandlung,1
-78102,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78102,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78102,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78102,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78102,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -2206,12 +2206,12 @@ sid,task_id,new_task_id,KEs,Score
 78102,p_ls2_ea7_506_text,52,Umwandlung,0
 78102,p_ls2_ea7_506_text,52,Thermische Energie,1
 78102,p_ls2_ea7_507_text,53,Umwandlung,0
-78102,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78102,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78102,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78102,p_ls2_ea7_507_text,53,Thermische Energie,1
-78102,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78102,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78102,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78102,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78102,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78102,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78102,p_ls2_ea7_604_text,57,Umwandlung,1
 78102,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78103,p_ls1_ea1_101_text,1,Chemische Energie,1
@@ -2240,7 +2240,7 @@ sid,task_id,new_task_id,KEs,Score
 78103,p_ls1_ea2_506_text,13,Strahlungsenergie,0
 78103,p_ls1_ea2_506_text,13,Thermische Energie,0
 78103,p_ls1_ea2_506_text,13,Umwandlung,0
-78103,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78103,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78103,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78103,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78103,p_ls2_ea3_501_text,16,Umwandlung,0
@@ -2301,7 +2301,7 @@ sid,task_id,new_task_id,KEs,Score
 78103,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 78103,p_ls2_ea6_104_text,38,Thermische Energie,1
 78103,p_ls2_ea6_104_text,38,Umwandlung,1
-78103,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78103,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78103,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78103,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78103,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -2344,7 +2344,7 @@ sid,task_id,new_task_id,KEs,Score
 78104,p_ls1_ea1_601_text,3,Thermische Energie,1
 78104,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 78104,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-78104,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78104,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78104,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 78104,p_ls2_ea3_501_text,16,Umwandlung,0
 78104,p_ls2_ea3_501_text,16,Strahlungsenergie,1
@@ -2411,11 +2411,11 @@ sid,task_id,new_task_id,KEs,Score
 78104,p_ls2_ea7_506_text,52,Thermische Energie,1
 78104,p_ls2_ea7_506_text,52,Umwandlung,1
 78104,p_ls2_ea7_507_text,53,Thermische Energie,0
-78104,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78104,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78104,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78104,p_ls2_ea7_507_text,53,Umwandlung,1
-78104,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78104,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
+78104,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78104,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
 78105,p_ls1_ea1_701_text,4,Elektrische Energie,0
 78105,p_ls1_ea1_701_text,4,Kinetische Energie,0
 78105,p_ls1_ea1_801_text,5,Elektrische Energie,1
@@ -2493,7 +2493,7 @@ sid,task_id,new_task_id,KEs,Score
 78105,p_ls2_ea6_104_text,38,Umwandlung,1
 78105,p_ls2_ea6_104_text,38,Thermische Energie,1
 78105,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-78105,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78105,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78105,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78105,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 78105,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -2516,12 +2516,12 @@ sid,task_id,new_task_id,KEs,Score
 78105,p_ls2_ea7_506_text,52,Umwandlung,1
 78105,p_ls2_ea7_506_text,52,Thermische Energie,1
 78105,p_ls2_ea7_507_text,53,Thermische Energie,0
-78105,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78105,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78105,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78105,p_ls2_ea7_507_text,53,Umwandlung,1
-78105,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78105,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78105,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78105,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78105,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78105,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78105,p_ls2_ea7_604_text,57,Umwandlung,0
 78105,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 78106,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -2609,12 +2609,12 @@ sid,task_id,new_task_id,KEs,Score
 78106,p_ls2_ea7_506_text,52,Thermische Energie,0
 78106,p_ls2_ea7_506_text,52,Umwandlung,1
 78106,p_ls2_ea7_507_text,53,Thermische Energie,0
-78106,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78106,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78106,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78106,p_ls2_ea7_507_text,53,Umwandlung,1
-78106,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78106,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-78106,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78106,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78106,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+78106,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78106,p_ls2_ea7_604_text,57,Umwandlung,0
 78106,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78107,p_ls1_ea1_101_text,1,Chemische Energie,1
@@ -2644,7 +2644,7 @@ sid,task_id,new_task_id,KEs,Score
 78107,p_ls1_ea2_506_text,13,Thermische Energie,0
 78107,p_ls1_ea2_506_text,13,Umwandlung,0
 78107,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
-78107,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78107,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78107,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78107,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78107,p_ls2_ea3_501_text,16,Elektrische Energie,1
@@ -2701,7 +2701,7 @@ sid,task_id,new_task_id,KEs,Score
 78107,p_ls2_ea6_104_text,38,Thermische Energie,1
 78107,p_ls2_ea6_104_text,38,Umwandlung,1
 78107,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-78107,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78107,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78107,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78107,p_ls2_ea6_203_text,41,Chemische Energie,1
 78107,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -2738,13 +2738,13 @@ sid,task_id,new_task_id,KEs,Score
 78107,p_ls2_ea7_505_text,51,Chemische Energie,1
 78107,p_ls2_ea7_506_text,52,Thermische Energie,1
 78107,p_ls2_ea7_506_text,52,Umwandlung,1
-78107,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78107,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78107,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78107,p_ls2_ea7_507_text,53,Thermische Energie,1
 78107,p_ls2_ea7_507_text,53,Umwandlung,1
-78107,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78107,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78107,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78107,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78107,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78107,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78107,p_ls2_ea7_604_text,57,Umwandlung,0
 78107,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78108,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -2807,7 +2807,7 @@ sid,task_id,new_task_id,KEs,Score
 78108,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 78108,p_ls2_ea6_104_text,38,Thermische Energie,1
 78108,p_ls2_ea6_104_text,38,Umwandlung,1
-78108,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78108,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78108,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78108,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78108,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -2846,12 +2846,12 @@ sid,task_id,new_task_id,KEs,Score
 78108,p_ls2_ea7_506_text,52,Umwandlung,0
 78108,p_ls2_ea7_506_text,52,Thermische Energie,1
 78108,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-78108,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78108,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78108,p_ls2_ea7_507_text,53,Kinetische Energie,1
 78108,p_ls2_ea7_507_text,53,Umwandlung,1
-78108,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-78108,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78108,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78108,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+78108,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78108,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78108,p_ls2_ea7_604_text,57,Umwandlung,0
 78108,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78109,p_ls1_ea1_801_text,5,Elektrische Energie,1
@@ -2874,7 +2874,7 @@ sid,task_id,new_task_id,KEs,Score
 78109,p_ls1_ea2_506_text,13,Umwandlung,0
 78109,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 78109,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-78109,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+78109,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 78109,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78109,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 78109,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -2918,7 +2918,7 @@ sid,task_id,new_task_id,KEs,Score
 78109,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 78109,p_ls2_ea6_104_text,38,Thermische Energie,0
 78109,p_ls2_ea6_104_text,38,Umwandlung,0
-78109,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78109,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78109,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78109,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78109,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -2943,11 +2943,11 @@ sid,task_id,new_task_id,KEs,Score
 78109,p_ls2_ea7_506_text,52,Thermische Energie,1
 78109,p_ls2_ea7_507_text,53,Thermische Energie,0
 78109,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-78109,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78109,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78109,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-78109,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78109,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78109,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78109,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78109,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78109,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78109,p_ls2_ea7_604_text,57,Umwandlung,0
 78109,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78110,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -2976,7 +2976,7 @@ sid,task_id,new_task_id,KEs,Score
 78110,p_ls1_ea2_506_text,13,Thermische Energie,0
 78110,p_ls1_ea2_506_text,13,Umwandlung,0
 78110,p_ls1_ea2_506_text,13,Strahlungsenergie,1
-78110,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78110,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78110,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
 78110,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 78110,p_ls2_ea3_501_text,16,Umwandlung,0
@@ -3031,7 +3031,7 @@ sid,task_id,new_task_id,KEs,Score
 78110,p_ls2_ea6_104_text,38,Thermische Energie,0
 78110,p_ls2_ea6_104_text,38,Umwandlung,0
 78110,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-78110,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78110,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78110,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78110,p_ls2_ea6_203_text,41,Chemische Energie,1
 78110,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -3068,13 +3068,13 @@ sid,task_id,new_task_id,KEs,Score
 78110,p_ls2_ea7_505_text,51,Chemische Energie,1
 78110,p_ls2_ea7_506_text,52,Umwandlung,1
 78110,p_ls2_ea7_506_text,52,Thermische Energie,1
-78110,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78110,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78110,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78110,p_ls2_ea7_507_text,53,Umwandlung,1
 78110,p_ls2_ea7_507_text,53,Thermische Energie,1
-78110,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78110,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78110,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78110,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78110,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78110,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78110,p_ls2_ea7_604_text,57,Umwandlung,0
 78110,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78111,p_ls1_ea1_101_text,1,Chemische Energie,1
@@ -3092,7 +3092,7 @@ sid,task_id,new_task_id,KEs,Score
 78111,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
 78111,p_ls1_ea2_102_text,6,Umwandlung,0
 78111,p_ls1_ea2_102_text,6,Strahlungsenergie,1
-78111,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),1
+78111,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),1
 78111,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 78111,p_ls1_ea2_402_dad,8,Elektrische Energie,1
 78111,p_ls1_ea2_502_text,9,Elektrische Energie,1
@@ -3105,7 +3105,7 @@ sid,task_id,new_task_id,KEs,Score
 78111,p_ls1_ea2_506_text,13,Strahlungsenergie,0
 78111,p_ls1_ea2_506_text,13,Thermische Energie,0
 78111,p_ls1_ea2_506_text,13,Umwandlung,0
-78111,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78111,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78111,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78111,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78111,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -3149,7 +3149,7 @@ sid,task_id,new_task_id,KEs,Score
 78111,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 78111,p_ls2_ea6_104_text,38,Umwandlung,1
 78111,p_ls2_ea6_104_text,38,Thermische Energie,1
-78111,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78111,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78111,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78111,p_ls2_ea6_203_text,41,Chemische Energie,1
 78111,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -3187,13 +3187,13 @@ sid,task_id,new_task_id,KEs,Score
 78111,p_ls2_ea7_506_text,52,Thermische Energie,0
 78111,p_ls2_ea7_506_text,52,Umwandlung,0
 78111,p_ls2_ea7_507_text,53,Thermische Energie,0
-78111,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78111,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78111,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78111,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-78111,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78111,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+78111,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78111,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 78111,p_ls2_ea7_604_text,57,Umwandlung,0
-78111,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+78111,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 78112,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 78112,p_ls1_ea1_101_text,1,Chemische Energie,1
 78112,p_ls1_ea1_201_text,2,Elektrische Energie,1
@@ -3268,7 +3268,7 @@ sid,task_id,new_task_id,KEs,Score
 78112,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 78112,p_ls2_ea6_104_text,38,Thermische Energie,1
 78112,p_ls2_ea6_104_text,38,Umwandlung,1
-78112,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78112,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78112,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78112,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78112,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -3305,9 +3305,9 @@ sid,task_id,new_task_id,KEs,Score
 78112,p_ls2_ea7_504_text,50,Chemische Energie,0
 78112,p_ls2_ea7_504_text,50,Umwandlung,0
 78112,p_ls2_ea7_505_text,51,Chemische Energie,1
-78112,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78112,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78112,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78112,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78112,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78112,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78112,p_ls2_ea7_604_text,57,Umwandlung,0
 78112,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 78113,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -3366,7 +3366,7 @@ sid,task_id,new_task_id,KEs,Score
 78113,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 78113,p_ls2_ea6_104_text,38,Umwandlung,0
 78113,p_ls2_ea6_104_text,38,Thermische Energie,1
-78113,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78113,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78113,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78113,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78113,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -3406,10 +3406,10 @@ sid,task_id,new_task_id,KEs,Score
 78113,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78113,p_ls2_ea7_507_text,53,Thermische Energie,0
 78113,p_ls2_ea7_507_text,53,Umwandlung,1
-78113,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
-78113,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78113,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78113,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78113,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
+78113,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78113,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78113,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78113,p_ls2_ea7_604_text,57,Umwandlung,1
 78113,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78114,p_ls1_ea1_801_text,5,Elektrische Energie,0
@@ -3432,7 +3432,7 @@ sid,task_id,new_task_id,KEs,Score
 78114,p_ls1_ea2_506_text,13,Strahlungsenergie,0
 78114,p_ls1_ea2_506_text,13,Thermische Energie,0
 78114,p_ls1_ea2_506_text,13,Umwandlung,1
-78114,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+78114,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 78114,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78114,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78114,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -3485,7 +3485,7 @@ sid,task_id,new_task_id,KEs,Score
 78114,p_ls2_ea6_104_text,38,Thermische Energie,0
 78114,p_ls2_ea6_104_text,38,Umwandlung,1
 78114,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-78114,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78114,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78114,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78114,p_ls2_ea6_203_text,41,Chemische Energie,0
 78114,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -3524,10 +3524,10 @@ sid,task_id,new_task_id,KEs,Score
 78114,p_ls2_ea7_507_text,53,Thermische Energie,0
 78114,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78114,p_ls2_ea7_507_text,53,Umwandlung,0
-78114,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
-78114,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78114,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78114,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),0
+78114,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
+78114,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78114,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78114,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),0
 78114,p_ls2_ea7_604_text,57,Umwandlung,0
 78114,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78115,p_ls1_ea1_801_text,5,Elektrische Energie,1
@@ -3547,7 +3547,7 @@ sid,task_id,new_task_id,KEs,Score
 78115,p_ls1_ea2_506_text,13,Umwandlung,1
 78115,p_ls1_ea2_506_text,13,Elektrische Energie,1
 78115,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-78115,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+78115,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 78115,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78115,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 78115,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -3586,7 +3586,7 @@ sid,task_id,new_task_id,KEs,Score
 78115,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 78115,p_ls2_ea6_104_text,38,Thermische Energie,1
 78115,p_ls2_ea6_104_text,38,Umwandlung,1
-78115,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78115,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78115,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78115,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78115,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),1
@@ -3625,12 +3625,12 @@ sid,task_id,new_task_id,KEs,Score
 78115,p_ls2_ea7_506_text,52,Thermische Energie,0
 78115,p_ls2_ea7_506_text,52,Umwandlung,1
 78115,p_ls2_ea7_507_text,53,Thermische Energie,0
-78115,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78115,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78115,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78115,p_ls2_ea7_507_text,53,Umwandlung,1
-78115,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78115,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-78115,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78115,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78115,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+78115,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78115,p_ls2_ea7_604_text,57,Umwandlung,1
 78115,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78116,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -3647,7 +3647,7 @@ sid,task_id,new_task_id,KEs,Score
 78116,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
 78116,p_ls1_ea2_102_text,6,Umwandlung,0
 78116,p_ls1_ea2_102_text,6,Elektrische Energie,1
-78116,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),1
+78116,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),1
 78116,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 78116,p_ls1_ea2_402_dad,8,Elektrische Energie,1
 78116,p_ls1_ea2_502_text,9,Elektrische Energie,1
@@ -3660,7 +3660,7 @@ sid,task_id,new_task_id,KEs,Score
 78116,p_ls1_ea2_506_text,13,Strahlungsenergie,0
 78116,p_ls1_ea2_506_text,13,Thermische Energie,0
 78116,p_ls1_ea2_506_text,13,Umwandlung,0
-78116,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+78116,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 78116,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 78116,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78116,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -3710,7 +3710,7 @@ sid,task_id,new_task_id,KEs,Score
 78116,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 78116,p_ls2_ea6_104_text,38,Thermische Energie,1
 78116,p_ls2_ea6_104_text,38,Umwandlung,1
-78116,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78116,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78116,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78116,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78116,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -3736,10 +3736,10 @@ sid,task_id,new_task_id,KEs,Score
 78116,p_ls2_ea7_506_text,52,Umwandlung,1
 78116,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78116,p_ls2_ea7_507_text,53,Thermische Energie,0
-78116,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78116,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78116,p_ls2_ea7_507_text,53,Umwandlung,1
-78116,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78116,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+78116,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78116,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 78116,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 78116,p_ls2_ea7_604_text,57,Umwandlung,0
 78117,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -3767,7 +3767,7 @@ sid,task_id,new_task_id,KEs,Score
 78117,p_ls1_ea2_506_text,13,Strahlungsenergie,0
 78117,p_ls1_ea2_506_text,13,Umwandlung,1
 78117,p_ls1_ea2_506_text,13,Thermische Energie,1
-78117,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+78117,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 78117,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
 78117,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78117,p_ls2_ea3_501_text,16,Umwandlung,0
@@ -3819,7 +3819,7 @@ sid,task_id,new_task_id,KEs,Score
 78117,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 78117,p_ls2_ea6_104_text,38,Thermische Energie,1
 78117,p_ls2_ea6_104_text,38,Umwandlung,1
-78117,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78117,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78117,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78117,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78117,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -3858,13 +3858,13 @@ sid,task_id,new_task_id,KEs,Score
 78117,p_ls2_ea7_506_text,52,Umwandlung,0
 78117,p_ls2_ea7_506_text,52,Thermische Energie,1
 78117,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-78117,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78117,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78117,p_ls2_ea7_507_text,53,Elektrische Energie,1
 78117,p_ls2_ea7_507_text,53,Umwandlung,1
 78117,p_ls2_ea7_507_text,53,Thermische Energie,1
-78117,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78117,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78117,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+78117,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78117,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78117,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 78117,p_ls2_ea7_604_text,57,Umwandlung,1
 78117,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 78118,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -3892,7 +3892,7 @@ sid,task_id,new_task_id,KEs,Score
 78118,p_ls1_ea2_506_text,13,Umwandlung,0
 78118,p_ls1_ea2_506_text,13,Thermische Energie,0
 78118,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-78118,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+78118,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 78118,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 78118,p_ls2_ea3_501_text,16,Umwandlung,0
 78118,p_ls2_ea3_501_text,16,Strahlungsenergie,1
@@ -3937,7 +3937,7 @@ sid,task_id,new_task_id,KEs,Score
 78118,p_ls2_ea6_104_text,38,Umwandlung,1
 78118,p_ls2_ea6_104_text,38,Thermische Energie,1
 78118,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-78118,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78118,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78118,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78118,p_ls2_ea6_203_text,41,Chemische Energie,1
 78118,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -3976,12 +3976,12 @@ sid,task_id,new_task_id,KEs,Score
 78118,p_ls2_ea7_506_text,52,Thermische Energie,1
 78118,p_ls2_ea7_506_text,52,Umwandlung,1
 78118,p_ls2_ea7_507_text,53,Thermische Energie,0
-78118,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78118,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78118,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78118,p_ls2_ea7_507_text,53,Umwandlung,1
-78118,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78118,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
-78118,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),0
+78118,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78118,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
+78118,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),0
 78118,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 78118,p_ls2_ea7_604_text,57,Umwandlung,0
 78119,p_ls1_ea1_201_text,2,Elektrische Energie,1
@@ -4051,7 +4051,7 @@ sid,task_id,new_task_id,KEs,Score
 78119,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 78119,p_ls2_ea6_104_text,38,Thermische Energie,1
 78119,p_ls2_ea6_104_text,38,Umwandlung,1
-78119,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+78119,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 78119,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 78119,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 78119,p_ls2_ea6_203_text,41,Elektrische Energie,1
@@ -4089,12 +4089,12 @@ sid,task_id,new_task_id,KEs,Score
 78119,p_ls2_ea7_505_text,51,Chemische Energie,1
 78119,p_ls2_ea7_506_text,52,Umwandlung,0
 78119,p_ls2_ea7_506_text,52,Thermische Energie,1
-78119,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+78119,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 78119,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 78119,p_ls2_ea7_507_text,53,Umwandlung,1
 78119,p_ls2_ea7_507_text,53,Thermische Energie,1
-78119,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-78119,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),1
+78119,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+78119,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),1
 79101,p_ls1_ea1_101_text,1,Chemische Energie,0
 79101,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 79101,p_ls1_ea1_201_text,2,Thermische Energie,0
@@ -4131,7 +4131,7 @@ sid,task_id,new_task_id,KEs,Score
 79101,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79101,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79101,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79101,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79101,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79101,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79101,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79101,p_ls2_ea7_101_text,44,Chemische Energie,1
@@ -4153,7 +4153,7 @@ sid,task_id,new_task_id,KEs,Score
 79101,p_ls2_ea7_504_text,50,Chemische Energie,0
 79101,p_ls2_ea7_504_text,50,Umwandlung,0
 79101,p_ls2_ea7_505_text,51,Chemische Energie,1
-79101,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79101,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79102,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 79102,p_ls1_ea1_101_text,1,Chemische Energie,1
 79102,p_ls1_ea1_601_text,3,Elektrische Energie,1
@@ -4223,7 +4223,7 @@ sid,task_id,new_task_id,KEs,Score
 79103,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79103,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79103,p_ls2_ea6_301_text,42,Energieversorgung (Gesellschaft),0
-79103,p_ls2_ea6_301_text,42,Energieversorgung (Ökologie),0
+79103,p_ls2_ea6_301_text,42,Energieversorgung (Oekologie),0
 79103,p_ls2_ea7_101_text,44,Thermische Energie,0
 79103,p_ls2_ea7_101_text,44,Kinetische Energie,0
 79103,p_ls2_ea7_101_text,44,Elektrische Energie,0
@@ -4291,7 +4291,7 @@ sid,task_id,new_task_id,KEs,Score
 79104,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79104,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79104,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79104,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79104,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79104,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79104,p_ls2_ea6_203_text,41,Chemische Energie,1
 79104,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -4323,13 +4323,13 @@ sid,task_id,new_task_id,KEs,Score
 79104,p_ls2_ea7_505_text,51,Chemische Energie,1
 79104,p_ls2_ea7_506_text,52,Thermische Energie,1
 79104,p_ls2_ea7_506_text,52,Umwandlung,1
-79104,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79104,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79104,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
 79104,p_ls2_ea7_507_text,53,Umwandlung,1
 79104,p_ls2_ea7_507_text,53,Thermische Energie,1
-79104,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79104,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79104,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79104,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79104,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79104,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79104,p_ls2_ea7_604_text,57,Umwandlung,0
 79104,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79105,p_ls1_ea1_201_text,2,Elektrische Energie,0
@@ -4361,7 +4361,7 @@ sid,task_id,new_task_id,KEs,Score
 79105,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79105,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79105,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79105,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79105,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79105,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79105,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79105,p_ls2_ea7_101_text,44,Chemische Energie,1
@@ -4384,8 +4384,8 @@ sid,task_id,new_task_id,KEs,Score
 79105,p_ls2_ea7_504_text,50,Chemische Energie,1
 79105,p_ls2_ea7_504_text,50,Umwandlung,1
 79105,p_ls2_ea7_505_text,51,Chemische Energie,0
-79105,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-79105,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79105,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+79105,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79105,p_ls2_ea7_604_text,57,Umwandlung,0
 79105,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79106,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -4451,7 +4451,7 @@ sid,task_id,new_task_id,KEs,Score
 79106,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79106,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79106,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79106,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79106,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79106,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79106,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79106,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -4489,18 +4489,18 @@ sid,task_id,new_task_id,KEs,Score
 79106,p_ls2_ea7_505_text,51,Chemische Energie,1
 79106,p_ls2_ea7_506_text,52,Thermische Energie,1
 79106,p_ls2_ea7_506_text,52,Umwandlung,1
-79106,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79106,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79106,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79106,p_ls2_ea7_507_text,53,Umwandlung,0
 79106,p_ls2_ea7_507_text,53,Thermische Energie,1
-79106,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79106,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79106,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79106,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79106,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79106,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79106,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79106,p_ls2_ea7_604_text,57,Umwandlung,1
 79106,p_ls3_ea9_201_text,58,Umwandlung,0
 79106,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
-79106,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+79106,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 79106,p_ls3_ea9_201_text,58,Thermische Energie,0
 79106,p_ls3_ea9_201_text,58,Elektrische Energie,0
 79106,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -4559,7 +4559,7 @@ sid,task_id,new_task_id,KEs,Score
 79107,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79107,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79107,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79107,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79107,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79107,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79107,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 79107,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -4586,22 +4586,22 @@ sid,task_id,new_task_id,KEs,Score
 79107,p_ls2_ea7_505_text,51,Chemische Energie,0
 79107,p_ls2_ea7_506_text,52,Thermische Energie,1
 79107,p_ls2_ea7_506_text,52,Umwandlung,1
-79107,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79107,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79107,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79107,p_ls2_ea7_507_text,53,Umwandlung,1
 79107,p_ls2_ea7_507_text,53,Thermische Energie,1
-79107,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79107,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79107,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79107,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79107,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79107,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79107,p_ls2_ea7_604_text,57,Umwandlung,0
 79107,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
-79107,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+79107,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 79107,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 79107,p_ls3_ea9_201_text,58,Umwandlung,0
 79107,p_ls3_ea9_201_text,58,Thermische Energie,0
 79107,p_ls3_ea9_201_text,58,Elektrische Energie,0
 79107,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
-79107,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+79107,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 79108,p_ls1_ea1_101_text,1,Chemische Energie,0
 79108,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 79108,p_ls1_ea1_201_text,2,Thermische Energie,1
@@ -4637,7 +4637,7 @@ sid,task_id,new_task_id,KEs,Score
 79108,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79108,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79108,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79108,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79108,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79108,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79108,p_ls2_ea6_301_text,42,Kinetische Energie,0
 79108,p_ls2_ea6_301_text,42,Elektrische Energie,0
@@ -4667,12 +4667,12 @@ sid,task_id,new_task_id,KEs,Score
 79108,p_ls2_ea7_506_text,52,Thermische Energie,1
 79108,p_ls2_ea7_506_text,52,Umwandlung,1
 79108,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-79108,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79108,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79108,p_ls2_ea7_507_text,53,Umwandlung,1
 79108,p_ls2_ea7_507_text,53,Thermische Energie,1
-79108,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79108,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79108,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79108,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79108,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79108,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79108,p_ls2_ea7_604_text,57,Umwandlung,1
 79108,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79109,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -4687,7 +4687,7 @@ sid,task_id,new_task_id,KEs,Score
 79109,p_ls1_ea2_102_text,6,Umwandlung (Wirkungsgrad),1
 79109,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 79109,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-79109,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+79109,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 79109,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 79109,p_ls2_ea3_501_text,16,Umwandlung,0
 79109,p_ls2_ea3_501_text,16,Elektrische Energie,1
@@ -4724,7 +4724,7 @@ sid,task_id,new_task_id,KEs,Score
 79109,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79109,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79109,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79109,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79109,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79109,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79109,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79109,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -4757,13 +4757,13 @@ sid,task_id,new_task_id,KEs,Score
 79109,p_ls2_ea7_506_text,52,Thermische Energie,0
 79109,p_ls2_ea7_506_text,52,Chemische Energie,1
 79109,p_ls2_ea7_506_text,52,Umwandlung,1
-79109,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79109,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79109,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79109,p_ls2_ea7_507_text,53,Umwandlung,1
 79109,p_ls2_ea7_507_text,53,Thermische Energie,1
-79109,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79109,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79109,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79109,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79109,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79109,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79109,p_ls2_ea7_604_text,57,Umwandlung,1
 79109,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79110,p_ls1_ea2_401_text,7,Strahlungsenergie,0
@@ -4794,7 +4794,7 @@ sid,task_id,new_task_id,KEs,Score
 79110,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79110,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79110,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79110,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79110,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79110,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79110,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79110,p_ls2_ea7_101_text,44,Umwandlung,0
@@ -4814,7 +4814,7 @@ sid,task_id,new_task_id,KEs,Score
 79110,p_ls2_ea7_505_text,51,Chemische Energie,1
 79110,p_ls2_ea7_506_text,52,Umwandlung,1
 79110,p_ls2_ea7_506_text,52,Thermische Energie,1
-79110,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79110,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79110,p_ls2_ea7_604_text,57,Umwandlung,0
 79110,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79111,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -4877,7 +4877,7 @@ sid,task_id,new_task_id,KEs,Score
 79111,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79111,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79111,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79111,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79111,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79111,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79111,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79111,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -4908,9 +4908,9 @@ sid,task_id,new_task_id,KEs,Score
 79111,p_ls2_ea7_504_text,50,Chemische Energie,1
 79111,p_ls2_ea7_504_text,50,Umwandlung,1
 79111,p_ls2_ea7_505_text,51,Chemische Energie,0
-79111,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79111,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79111,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79111,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79111,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79111,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79111,p_ls2_ea7_604_text,57,Umwandlung,0
 79111,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79112,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -4958,7 +4958,7 @@ sid,task_id,new_task_id,KEs,Score
 79112,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79112,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79112,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79112,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79112,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79112,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79112,p_ls2_ea6_203_text,41,Umwandlung,0
 79112,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -4980,11 +4980,11 @@ sid,task_id,new_task_id,KEs,Score
 79112,p_ls2_ea7_505_text,51,Chemische Energie,1
 79112,p_ls2_ea7_506_text,52,Thermische Energie,1
 79112,p_ls2_ea7_506_text,52,Umwandlung,1
-79112,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79112,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79112,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79112,p_ls2_ea7_507_text,53,Thermische Energie,0
 79112,p_ls2_ea7_507_text,53,Thermische Energie,1
-79112,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79112,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79112,p_ls2_ea7_604_text,57,Umwandlung,0
 79112,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79113,p_ls1_ea1_601_text,3,Kinetische Energie,0
@@ -5045,18 +5045,18 @@ sid,task_id,new_task_id,KEs,Score
 79113,p_ls2_ea7_505_text,51,Chemische Energie,1
 79113,p_ls2_ea7_506_text,52,Umwandlung,0
 79113,p_ls2_ea7_506_text,52,Thermische Energie,0
-79113,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79113,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79113,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79113,p_ls2_ea7_507_text,53,Umwandlung,0
 79113,p_ls2_ea7_507_text,53,Thermische Energie,1
-79113,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79113,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79113,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79113,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79113,p_ls3_ea9_201_text,58,Elektrische Energie,0
 79113,p_ls3_ea9_201_text,58,Thermische Energie,0
 79113,p_ls3_ea9_201_text,58,Umwandlung,0
 79113,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 79113,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-79113,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+79113,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 79114,p_ls1_ea2_102_text,6,Elektrische Energie,0
 79114,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
 79114,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -5092,7 +5092,7 @@ sid,task_id,new_task_id,KEs,Score
 79114,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79114,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79114,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79114,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+79114,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 79114,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79114,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79114,p_ls2_ea7_101_text,44,Elektrische Energie,0
@@ -5123,17 +5123,17 @@ sid,task_id,new_task_id,KEs,Score
 79114,p_ls2_ea7_506_text,52,Thermische Energie,1
 79114,p_ls2_ea7_507_text,53,Umwandlung,0
 79114,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-79114,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79114,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79114,p_ls2_ea7_507_text,53,Thermische Energie,1
-79114,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79114,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79114,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79114,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79114,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79114,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79114,p_ls2_ea7_604_text,57,Umwandlung,0
 79114,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 79114,p_ls3_ea9_201_text,58,Elektrische Energie,0
 79114,p_ls3_ea9_201_text,58,Thermische Energie,0
 79114,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-79114,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+79114,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 79114,p_ls3_ea9_201_text,58,Umwandlung,0
 79114,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 79115,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5177,7 +5177,7 @@ sid,task_id,new_task_id,KEs,Score
 79115,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79115,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79115,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79115,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79115,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79115,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79115,p_ls2_ea6_203_text,41,Chemische Energie,0
 79115,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -5202,13 +5202,13 @@ sid,task_id,new_task_id,KEs,Score
 79115,p_ls2_ea7_505_text,51,Chemische Energie,1
 79115,p_ls2_ea7_506_text,52,Thermische Energie,1
 79115,p_ls2_ea7_506_text,52,Umwandlung,1
-79115,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79115,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79115,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79115,p_ls2_ea7_507_text,53,Thermische Energie,1
 79115,p_ls2_ea7_507_text,53,Umwandlung,1
-79115,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79115,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79115,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79115,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79115,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79115,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79116,p_ls1_ea1_101_text,1,Chemische Energie,0
 79116,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 79116,p_ls1_ea1_201_text,2,Thermische Energie,0
@@ -5256,7 +5256,7 @@ sid,task_id,new_task_id,KEs,Score
 79116,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79116,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79116,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79116,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79116,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79116,p_ls2_ea6_301_text,42,Umwandlung,0
 79116,p_ls2_ea6_301_text,42,Kinetische Energie,1
 79116,p_ls2_ea6_301_text,42,Elektrische Energie,1
@@ -5273,9 +5273,9 @@ sid,task_id,new_task_id,KEs,Score
 79116,p_ls2_ea7_504_text,50,Umwandlung,1
 79116,p_ls2_ea7_505_text,51,Chemische Energie,1
 79116,p_ls2_ea7_506_text,52,Thermische Energie,1
-79116,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79116,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79116,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79116,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79116,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79116,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79116,p_ls2_ea7_604_text,57,Umwandlung,1
 79116,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79117,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5338,7 +5338,7 @@ sid,task_id,new_task_id,KEs,Score
 79117,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 79117,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79117,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-79117,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79117,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79117,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 79117,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79117,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -5372,9 +5372,9 @@ sid,task_id,new_task_id,KEs,Score
 79117,p_ls2_ea7_506_text,52,Thermische Energie,0
 79117,p_ls2_ea7_506_text,52,Chemische Energie,1
 79117,p_ls2_ea7_506_text,52,Umwandlung,1
-79117,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79117,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79117,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79117,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79117,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79117,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79117,p_ls2_ea7_604_text,57,Umwandlung,1
 79117,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79118,p_ls1_ea1_601_text,3,Elektrische Energie,1
@@ -5424,7 +5424,7 @@ sid,task_id,new_task_id,KEs,Score
 79118,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79118,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79118,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79118,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79118,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79118,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79118,p_ls2_ea6_301_text,42,Kinetische Energie,1
 79118,p_ls2_ea6_301_text,42,Elektrische Energie,1
@@ -5499,13 +5499,13 @@ sid,task_id,new_task_id,KEs,Score
 79119,p_ls2_ea7_505_text,51,Chemische Energie,1
 79119,p_ls2_ea7_506_text,52,Thermische Energie,1
 79119,p_ls2_ea7_506_text,52,Umwandlung,1
-79119,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79119,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79119,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 79119,p_ls2_ea7_507_text,53,Thermische Energie,1
 79119,p_ls2_ea7_507_text,53,Umwandlung,1
-79119,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79119,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79119,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79119,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79119,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79119,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79119,p_ls2_ea7_604_text,57,Umwandlung,0
 79119,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79120,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5548,7 +5548,7 @@ sid,task_id,new_task_id,KEs,Score
 79120,p_ls2_ea7_504_text,50,Chemische Energie,1
 79120,p_ls2_ea7_504_text,50,Umwandlung,1
 79120,p_ls2_ea7_505_text,51,Chemische Energie,0
-79120,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79120,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79120,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 79120,p_ls2_ea7_604_text,57,Umwandlung,0
 79121,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5598,7 +5598,7 @@ sid,task_id,new_task_id,KEs,Score
 79121,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79121,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79121,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79121,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79121,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79121,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79121,p_ls2_ea7_101_text,44,Chemische Energie,0
 79121,p_ls2_ea7_101_text,44,Thermische Energie,0
@@ -5617,11 +5617,11 @@ sid,task_id,new_task_id,KEs,Score
 79121,p_ls2_ea7_506_text,52,Thermische Energie,1
 79121,p_ls2_ea7_506_text,52,Umwandlung,1
 79121,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-79121,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79121,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79121,p_ls2_ea7_507_text,53,Thermische Energie,1
 79121,p_ls2_ea7_507_text,53,Umwandlung,1
-79121,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79121,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79121,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79121,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79121,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 79121,p_ls2_ea7_604_text,57,Umwandlung,0
 79122,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -5669,7 +5669,7 @@ sid,task_id,new_task_id,KEs,Score
 79122,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79122,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79122,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79122,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79122,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79122,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79122,p_ls2_ea6_301_text,42,Kinetische Energie,1
 79122,p_ls2_ea6_301_text,42,Elektrische Energie,1
@@ -5694,12 +5694,12 @@ sid,task_id,new_task_id,KEs,Score
 79122,p_ls2_ea7_506_text,52,Thermische Energie,1
 79122,p_ls2_ea7_506_text,52,Umwandlung,1
 79122,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-79122,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79122,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79122,p_ls2_ea7_507_text,53,Thermische Energie,1
 79122,p_ls2_ea7_507_text,53,Umwandlung,1
-79122,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79122,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79122,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79122,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79122,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79122,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79122,p_ls2_ea7_604_text,57,Umwandlung,0
 79122,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79123,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5755,7 +5755,7 @@ sid,task_id,new_task_id,KEs,Score
 79123,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 79123,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 79123,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-79123,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+79123,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 79123,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 79123,p_ls2_ea6_203_text,41,Chemische Energie,0
 79123,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -5782,12 +5782,12 @@ sid,task_id,new_task_id,KEs,Score
 79123,p_ls2_ea7_506_text,52,Thermische Energie,1
 79123,p_ls2_ea7_506_text,52,Umwandlung,1
 79123,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-79123,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+79123,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 79123,p_ls2_ea7_507_text,53,Thermische Energie,1
 79123,p_ls2_ea7_507_text,53,Umwandlung,1
-79123,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-79123,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-79123,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+79123,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+79123,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+79123,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 79123,p_ls2_ea7_604_text,57,Umwandlung,1
 79123,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 79124,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -5863,7 +5863,7 @@ sid,task_id,new_task_id,KEs,Score
 79124,p_ls2_ea7_504_text,50,Umwandlung,1
 79124,p_ls2_ea7_504_text,50,Chemische Energie,1
 79124,p_ls2_ea7_505_text,51,Chemische Energie,0
-79124,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+79124,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 79124,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 79124,p_ls2_ea7_604_text,57,Umwandlung,0
 79126,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -5922,7 +5922,7 @@ sid,task_id,new_task_id,KEs,Score
 80101,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),1
 80101,p_ls2_ea6_102_dad,36,Elektrische Energie,1
 80101,p_ls2_ea6_102_dad,36,Kinetische Energie,1
-80101,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80101,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80101,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80101,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80101,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -5956,7 +5956,7 @@ sid,task_id,new_task_id,KEs,Score
 80101,p_ls2_ea7_506_text,52,Thermische Energie,1
 80101,p_ls2_ea7_506_text,52,Umwandlung,1
 80101,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-80101,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80101,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80101,p_ls2_ea7_507_text,53,Thermische Energie,0
 80101,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
 80102,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -6016,7 +6016,7 @@ sid,task_id,new_task_id,KEs,Score
 80102,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),1
 80102,p_ls2_ea6_102_dad,36,Elektrische Energie,1
 80102,p_ls2_ea6_102_dad,36,Kinetische Energie,1
-80102,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80102,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80102,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80102,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80102,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -6050,7 +6050,7 @@ sid,task_id,new_task_id,KEs,Score
 80102,p_ls2_ea7_506_text,52,Thermische Energie,1
 80102,p_ls2_ea7_506_text,52,Umwandlung,1
 80102,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-80102,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80102,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80102,p_ls2_ea7_507_text,53,Thermische Energie,0
 80102,p_ls2_ea7_507_text,53,Chemische Energie,1
 80102,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
@@ -6092,7 +6092,7 @@ sid,task_id,new_task_id,KEs,Score
 80103,p_ls2_ea6_102_dad,36,Kinetische Energie,0
 80103,p_ls2_ea6_104_text,38,Umwandlung,1
 80103,p_ls2_ea6_104_text,38,Thermische Energie,1
-80103,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80103,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80103,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80103,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80103,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -6131,10 +6131,10 @@ sid,task_id,new_task_id,KEs,Score
 80103,p_ls2_ea7_506_text,52,Umwandlung,1
 80103,p_ls2_ea7_506_text,52,Thermische Energie,1
 80103,p_ls2_ea7_507_text,53,Thermische Energie,0
-80103,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80103,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80103,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80103,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80103,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
+80103,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
 80104,p_ls1_ea1_101_text,1,Chemische Energie,0
 80104,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80104,p_ls1_ea1_601_text,3,Elektrische Energie,0
@@ -6173,7 +6173,7 @@ sid,task_id,new_task_id,KEs,Score
 80104,p_ls2_ea6_102_dad,36,Kinetische Energie,0
 80104,p_ls2_ea6_104_text,38,Thermische Energie,1
 80104,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80104,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80104,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80104,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80104,p_ls2_ea6_203_text,41,Chemische Energie,0
 80104,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -6213,7 +6213,7 @@ sid,task_id,new_task_id,KEs,Score
 80104,p_ls2_ea7_506_text,52,Thermische Energie,1
 80104,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80104,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-80104,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
+80104,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
 80104,p_ls2_ea7_507_text,53,Thermische Energie,1
 80105,p_ls1_ea1_601_text,3,Elektrische Energie,0
 80105,p_ls1_ea1_601_text,3,Thermische Energie,0
@@ -6263,7 +6263,7 @@ sid,task_id,new_task_id,KEs,Score
 80105,p_ls2_ea6_104_text,38,Thermische Energie,1
 80105,p_ls2_ea6_104_text,38,Umwandlung,1
 80105,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80105,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80105,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80105,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80105,p_ls2_ea6_203_text,41,Chemische Energie,1
 80105,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -6297,11 +6297,11 @@ sid,task_id,new_task_id,KEs,Score
 80105,p_ls2_ea7_506_text,52,Umwandlung,1
 80105,p_ls2_ea7_506_text,52,Thermische Energie,1
 80105,p_ls2_ea7_507_text,53,Thermische Energie,0
-80105,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80105,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80105,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80105,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80105,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-80105,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+80105,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+80105,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 80106,p_ls1_ea1_101_text,1,Chemische Energie,1
 80106,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80106,p_ls1_ea1_201_text,2,Elektrische Energie,1
@@ -6365,7 +6365,7 @@ sid,task_id,new_task_id,KEs,Score
 80106,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 80106,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 80106,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80106,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80106,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80106,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80106,p_ls2_ea6_203_text,41,Chemische Energie,1
 80106,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -6448,7 +6448,7 @@ sid,task_id,new_task_id,KEs,Score
 80107,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80107,p_ls2_ea6_104_text,38,Thermische Energie,0
 80107,p_ls2_ea6_104_text,38,Umwandlung,0
-80107,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80107,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80107,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80107,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80107,p_ls2_ea6_301_text,42,Kinetische Energie,1
@@ -6484,7 +6484,7 @@ sid,task_id,new_task_id,KEs,Score
 80107,p_ls2_ea7_507_text,53,Thermische Energie,0
 80107,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),1
 80107,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80107,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
+80107,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
 80108,p_ls1_ea1_101_text,1,Chemische Energie,0
 80108,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80108,p_ls1_ea2_401_text,7,Strahlungsenergie,0
@@ -6500,7 +6500,7 @@ sid,task_id,new_task_id,KEs,Score
 80108,p_ls1_ea2_506_text,13,Strahlungsenergie,1
 80108,p_ls1_ea2_506_text,13,Thermische Energie,1
 80108,p_ls1_ea2_506_text,13,Elektrische Energie,1
-80108,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+80108,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 80108,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
 80108,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 80108,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
@@ -6538,7 +6538,7 @@ sid,task_id,new_task_id,KEs,Score
 80108,p_ls2_ea6_104_text,38,Thermische Energie,1
 80108,p_ls2_ea6_104_text,38,Umwandlung,1
 80108,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80108,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80108,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80108,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80108,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 80108,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -6578,10 +6578,10 @@ sid,task_id,new_task_id,KEs,Score
 80108,p_ls2_ea7_506_text,52,Umwandlung,1
 80108,p_ls2_ea7_507_text,53,Thermische Energie,0
 80108,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
-80108,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80108,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80108,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80108,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-80108,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+80108,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+80108,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 80109,p_ls1_ea1_101_text,1,Chemische Energie,0
 80109,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80109,p_ls1_ea1_701_text,4,Elektrische Energie,0
@@ -6630,7 +6630,7 @@ sid,task_id,new_task_id,KEs,Score
 80109,p_ls2_ea6_104_text,38,Umwandlung,1
 80109,p_ls2_ea6_104_text,38,Thermische Energie,1
 80109,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80109,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80109,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80109,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80109,p_ls2_ea6_203_text,41,Chemische Energie,1
 80109,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -6664,7 +6664,7 @@ sid,task_id,new_task_id,KEs,Score
 80109,p_ls2_ea7_506_text,52,Thermische Energie,1
 80109,p_ls2_ea7_506_text,52,Umwandlung,1
 80109,p_ls2_ea7_507_text,53,Thermische Energie,0
-80109,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80109,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80109,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80109,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
 80110,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -6725,7 +6725,7 @@ sid,task_id,new_task_id,KEs,Score
 80110,p_ls2_ea6_104_text,38,Umwandlung,1
 80110,p_ls2_ea6_104_text,38,Thermische Energie,1
 80110,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-80110,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80110,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80110,p_ls2_ea7_301_text,45,Thermische Energie,1
 80110,p_ls2_ea7_301_text,45,Elektrische Energie,1
 80110,p_ls2_ea7_301_text,45,Chemische Energie,1
@@ -6749,7 +6749,7 @@ sid,task_id,new_task_id,KEs,Score
 80110,p_ls2_ea7_506_text,52,Thermische Energie,1
 80110,p_ls2_ea7_506_text,52,Umwandlung,1
 80110,p_ls2_ea7_507_text,53,Thermische Energie,0
-80110,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80110,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80110,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80110,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
 80111,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -6774,7 +6774,7 @@ sid,task_id,new_task_id,KEs,Score
 80111,p_ls1_ea2_506_text,13,Umwandlung,0
 80111,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 80111,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-80111,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+80111,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 80111,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 80111,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
 80111,p_ls2_ea3_601_mc,17,Umwandlung,NA
@@ -6811,7 +6811,7 @@ sid,task_id,new_task_id,KEs,Score
 80111,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80111,p_ls2_ea6_104_text,38,Thermische Energie,1
 80111,p_ls2_ea6_104_text,38,Umwandlung,1
-80111,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80111,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80111,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80111,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80111,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -6851,11 +6851,11 @@ sid,task_id,new_task_id,KEs,Score
 80111,p_ls2_ea7_506_text,52,Thermische Energie,1
 80111,p_ls2_ea7_506_text,52,Umwandlung,1
 80111,p_ls2_ea7_507_text,53,Thermische Energie,0
-80111,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80111,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80111,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80111,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80111,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-80111,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+80111,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+80111,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 80112,p_ls1_ea1_101_text,1,Chemische Energie,0
 80112,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80112,p_ls1_ea1_601_text,3,Elektrische Energie,0
@@ -6899,7 +6899,7 @@ sid,task_id,new_task_id,KEs,Score
 80112,p_ls2_ea6_104_text,38,Thermische Energie,1
 80112,p_ls2_ea6_104_text,38,Umwandlung,1
 80112,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-80112,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80112,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80112,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80112,p_ls2_ea6_301_text,42,Elektrische Energie,0
 80112,p_ls2_ea6_301_text,42,Kinetische Energie,0
@@ -6974,7 +6974,7 @@ sid,task_id,new_task_id,KEs,Score
 80113,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 80113,p_ls2_ea6_104_text,38,Thermische Energie,1
 80113,p_ls2_ea6_104_text,38,Umwandlung,1
-80113,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80113,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80113,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80113,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80113,p_ls2_ea7_101_text,44,Elektrische Energie,0
@@ -7022,7 +7022,7 @@ sid,task_id,new_task_id,KEs,Score
 80114,p_ls1_ea2_506_text,13,Umwandlung,0
 80114,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 80114,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-80114,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+80114,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 80114,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 80114,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
 80114,p_ls2_ea3_601_mc,17,Umwandlung,NA
@@ -7051,7 +7051,7 @@ sid,task_id,new_task_id,KEs,Score
 80114,p_ls2_ea6_102_dad,36,Kinetische Energie,0
 80114,p_ls2_ea6_104_text,38,Umwandlung,1
 80114,p_ls2_ea6_104_text,38,Thermische Energie,1
-80114,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80114,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80114,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80114,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80114,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -7091,10 +7091,10 @@ sid,task_id,new_task_id,KEs,Score
 80114,p_ls2_ea7_506_text,52,Umwandlung,1
 80114,p_ls2_ea7_506_text,52,Thermische Energie,1
 80114,p_ls2_ea7_507_text,53,Thermische Energie,0
-80114,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80114,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80114,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80114,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-80114,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
+80114,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
 80115,p_ls1_ea1_101_text,1,Chemische Energie,0
 80115,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80115,p_ls1_ea1_601_text,3,Elektrische Energie,1
@@ -7181,11 +7181,11 @@ sid,task_id,new_task_id,KEs,Score
 80115,p_ls2_ea7_506_text,52,Umwandlung,1
 80115,p_ls2_ea7_506_text,52,Thermische Energie,1
 80115,p_ls2_ea7_507_text,53,Thermische Energie,0
-80115,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80115,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80115,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80115,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80115,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
-80115,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+80115,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
+80115,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 80116,p_ls1_ea1_101_text,1,Chemische Energie,0
 80116,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80116,p_ls1_ea1_601_text,3,Elektrische Energie,0
@@ -7208,7 +7208,7 @@ sid,task_id,new_task_id,KEs,Score
 80116,p_ls1_ea2_506_text,13,Umwandlung,0
 80116,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 80116,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-80116,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+80116,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 80116,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 80116,p_ls2_ea3_501_text,16,Umwandlung,1
 80116,p_ls2_ea3_501_text,16,Elektrische Energie,1
@@ -7249,7 +7249,7 @@ sid,task_id,new_task_id,KEs,Score
 80116,p_ls2_ea6_103_text,37,Elektrische Energie,0
 80116,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 80116,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80116,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80116,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80116,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80116,p_ls2_ea6_203_text,41,Chemische Energie,1
 80116,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -7322,7 +7322,7 @@ sid,task_id,new_task_id,KEs,Score
 80117,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80117,p_ls2_ea6_104_text,38,Thermische Energie,1
 80117,p_ls2_ea6_104_text,38,Umwandlung,1
-80117,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80117,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80117,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80117,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80117,p_ls2_ea6_301_text,42,Kinetische Energie,1
@@ -7358,7 +7358,7 @@ sid,task_id,new_task_id,KEs,Score
 80117,p_ls2_ea7_507_text,53,Thermische Energie,0
 80117,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80117,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80117,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
+80117,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
 80118,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 80118,p_ls1_ea1_101_text,1,Chemische Energie,1
 80118,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -7410,7 +7410,7 @@ sid,task_id,new_task_id,KEs,Score
 80118,p_ls2_ea6_103_text,37,Kinetische Energie,0
 80118,p_ls2_ea6_103_text,37,Elektrische Energie,0
 80118,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
-80118,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80118,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80118,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80118,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80118,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),1
@@ -7447,7 +7447,7 @@ sid,task_id,new_task_id,KEs,Score
 80118,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),1
 80118,p_ls2_ea7_504_text,50,Chemische Energie,1
 80118,p_ls2_ea7_505_text,51,Chemische Energie,1
-80118,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80118,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80118,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80118,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
 80118,p_ls2_ea7_507_text,53,Thermische Energie,1
@@ -7472,7 +7472,7 @@ sid,task_id,new_task_id,KEs,Score
 80119,p_ls1_ea2_506_text,13,Umwandlung,1
 80119,p_ls1_ea2_506_text,13,Strahlungsenergie,1
 80119,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-80119,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+80119,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 80119,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 80119,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
 80119,p_ls2_ea3_601_mc,17,Umwandlung,NA
@@ -7510,7 +7510,7 @@ sid,task_id,new_task_id,KEs,Score
 80119,p_ls2_ea6_102_dad,36,Kinetische Energie,0
 80119,p_ls2_ea6_104_text,38,Thermische Energie,1
 80119,p_ls2_ea6_104_text,38,Umwandlung,1
-80119,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80119,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80119,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80119,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),0
 80119,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -7552,7 +7552,7 @@ sid,task_id,new_task_id,KEs,Score
 80120,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 80120,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 80120,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-80120,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+80120,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 80120,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 80120,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 80120,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -7661,7 +7661,7 @@ sid,task_id,new_task_id,KEs,Score
 80121,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80121,p_ls2_ea6_104_text,38,Thermische Energie,1
 80121,p_ls2_ea6_104_text,38,Umwandlung,1
-80121,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80121,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80121,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80121,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80121,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -7743,7 +7743,7 @@ sid,task_id,new_task_id,KEs,Score
 80122,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 80122,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 80122,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-80122,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80122,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80122,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80122,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 80122,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -7766,7 +7766,7 @@ sid,task_id,new_task_id,KEs,Score
 80122,p_ls2_ea7_506_text,52,Umwandlung,1
 80122,p_ls2_ea7_506_text,52,Thermische Energie,1
 80122,p_ls2_ea7_507_text,53,Thermische Energie,0
-80122,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80122,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80122,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80122,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
 80123,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -7827,7 +7827,7 @@ sid,task_id,new_task_id,KEs,Score
 80123,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80123,p_ls2_ea6_104_text,38,Thermische Energie,1
 80123,p_ls2_ea6_104_text,38,Umwandlung,1
-80123,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80123,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80123,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80123,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80123,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -7866,13 +7866,13 @@ sid,task_id,new_task_id,KEs,Score
 80123,p_ls2_ea7_505_text,51,Chemische Energie,1
 80123,p_ls2_ea7_506_text,52,Umwandlung,1
 80123,p_ls2_ea7_506_text,52,Thermische Energie,1
-80123,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+80123,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 80123,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80123,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
 80123,p_ls2_ea7_507_text,53,Thermische Energie,1
-80123,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-80123,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-80123,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+80123,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+80123,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+80123,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 80123,p_ls2_ea7_604_text,57,Umwandlung,0
 80123,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),1
 80124,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -7910,7 +7910,7 @@ sid,task_id,new_task_id,KEs,Score
 80124,p_ls2_ea6_102_dad,36,Kinetische Energie,0
 80124,p_ls2_ea6_104_text,38,Thermische Energie,1
 80124,p_ls2_ea6_104_text,38,Umwandlung,1
-80124,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80124,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80124,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80124,p_ls2_ea6_203_text,41,Chemische Energie,1
 80124,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -7984,7 +7984,7 @@ sid,task_id,new_task_id,KEs,Score
 80125,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 80125,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 80125,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-80125,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+80125,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 80125,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80125,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80125,p_ls2_ea6_301_text,42,Kinetische Energie,1
@@ -8043,7 +8043,7 @@ sid,task_id,new_task_id,KEs,Score
 80126,p_ls2_ea6_102_dad,36,Kinetische Energie,1
 80126,p_ls2_ea6_104_text,38,Umwandlung,1
 80126,p_ls2_ea6_104_text,38,Thermische Energie,1
-80126,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+80126,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 80126,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 80126,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 80126,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -8083,7 +8083,7 @@ sid,task_id,new_task_id,KEs,Score
 80126,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 80126,p_ls2_ea7_507_text,53,Thermische Energie,1
 80126,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
-80126,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),1
+80126,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),1
 80127,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 80127,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 80127,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -8430,7 +8430,7 @@ sid,task_id,new_task_id,KEs,Score
 88101,p_ls1_ea1_701_text,4,Thermische Energie,0
 88101,p_ls1_ea1_801_text,5,Elektrische Energie,1
 88101,p_ls1_ea1_801_text,5,Thermische Energie,1
-88101,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88101,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88101,p_ls1_ea2_102_text,6,Umwandlung,0
 88101,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 88101,p_ls1_ea2_102_text,6,Elektrische Energie,1
@@ -8449,7 +8449,7 @@ sid,task_id,new_task_id,KEs,Score
 88101,p_ls1_ea2_506_text,13,Umwandlung,0
 88101,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 88101,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-88101,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+88101,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 88101,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 88101,p_ls2_ea3_501_text,16,Elektrische Energie,0
 88101,p_ls2_ea3_501_text,16,Umwandlung,0
@@ -8499,7 +8499,7 @@ sid,task_id,new_task_id,KEs,Score
 88102,p_ls1_ea1_601_text,3,Elektrische Energie,0
 88102,p_ls1_ea1_601_text,3,Thermische Energie,0
 88102,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88102,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),1
+88102,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),1
 88102,p_ls1_ea2_102_text,6,Elektrische Energie,1
 88102,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 88102,p_ls1_ea2_102_text,6,Umwandlung,1
@@ -8542,12 +8542,12 @@ sid,task_id,new_task_id,KEs,Score
 88103,p_ls1_ea2_102_text,6,Elektrische Energie,0
 88103,p_ls1_ea2_102_text,6,Umwandlung,0
 88103,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88103,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88103,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88103,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 88103,p_ls1_ea2_401_text,7,Strahlungsenergie,0
 88103,p_ls1_ea2_402_dad,8,Elektrische Energie,1
 88103,p_ls1_ea2_501_text,NA,Energieversorgung (Gesellschaft),0
-88103,p_ls1_ea2_501_text,NA,Energieversorgung (Ökologie),0
+88103,p_ls1_ea2_501_text,NA,Energieversorgung (Oekologie),0
 88103,p_ls1_ea2_502_text,9,Elektrische Energie,1
 88103,p_ls1_ea2_503_text,10,Umwandlung (Wirkungsgrad),1
 88103,p_ls1_ea2_506_text,13,Elektrische Energie,0
@@ -8601,7 +8601,7 @@ sid,task_id,new_task_id,KEs,Score
 88104,p_ls1_ea2_102_text,6,Elektrische Energie,0
 88104,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 88104,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88104,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88104,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88104,p_ls1_ea2_102_text,6,Umwandlung,0
 88104,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 88104,p_ls1_ea2_402_dad,8,Elektrische Energie,0
@@ -8663,7 +8663,7 @@ sid,task_id,new_task_id,KEs,Score
 88105,p_ls1_ea1_801_text,5,Elektrische Energie,1
 88105,p_ls1_ea1_801_text,5,Thermische Energie,1
 88105,p_ls1_ea2_102_text,6,Elektrische Energie,0
-88105,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88105,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88105,p_ls1_ea2_102_text,6,Umwandlung,0
 88105,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 88105,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -8719,7 +8719,7 @@ sid,task_id,new_task_id,KEs,Score
 88106,p_ls1_ea1_701_text,4,Elektrische Energie,0
 88106,p_ls1_ea1_701_text,4,Thermische Energie,0
 88106,p_ls1_ea2_102_text,6,Elektrische Energie,0
-88106,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88106,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88106,p_ls1_ea2_102_text,6,Umwandlung,0
 88106,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 88106,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -8737,7 +8737,7 @@ sid,task_id,new_task_id,KEs,Score
 88106,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 88106,p_ls1_ea2_506_text,13,Thermische Energie,1
 88106,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-88106,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+88106,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 88106,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 88106,p_ls2_ea3_601_mc,17,Elektrische Energie,0
 88106,p_ls2_ea3_601_mc,17,Strahlungsenergie,0
@@ -8783,7 +8783,7 @@ sid,task_id,new_task_id,KEs,Score
 88107,p_ls1_ea1_801_text,5,Elektrische Energie,1
 88107,p_ls1_ea1_801_text,5,Thermische Energie,1
 88107,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88107,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88107,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88107,p_ls1_ea2_102_text,6,Umwandlung,0
 88107,p_ls1_ea2_102_text,6,Elektrische Energie,1
 88107,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -8801,7 +8801,7 @@ sid,task_id,new_task_id,KEs,Score
 88107,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 88107,p_ls1_ea2_506_text,13,Elektrische Energie,1
 88107,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-88107,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+88107,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 88107,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 88107,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 88107,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -8851,7 +8851,7 @@ sid,task_id,new_task_id,KEs,Score
 88108,p_ls1_ea1_801_text,5,Thermische Energie,1
 88108,p_ls1_ea2_102_text,6,Elektrische Energie,0
 88108,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88108,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88108,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88108,p_ls1_ea2_102_text,6,Umwandlung,0
 88108,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 88108,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -8907,7 +8907,7 @@ sid,task_id,new_task_id,KEs,Score
 88109,p_ls1_ea2_102_text,6,Elektrische Energie,0
 88109,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 88109,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-88109,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88109,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88109,p_ls1_ea2_102_text,6,Umwandlung,0
 88109,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 88109,p_ls2_ea3_101_text,15,Strahlungsenergie,1
@@ -8947,7 +8947,7 @@ sid,task_id,new_task_id,KEs,Score
 88110,p_ls1_ea1_701_text,4,Thermische Energie,0
 88110,p_ls1_ea1_801_text,5,Elektrische Energie,1
 88110,p_ls1_ea1_801_text,5,Thermische Energie,1
-88110,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+88110,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 88110,p_ls1_ea2_102_text,6,Umwandlung,0
 88110,p_ls1_ea2_102_text,6,Elektrische Energie,1
 88110,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -8966,7 +8966,7 @@ sid,task_id,new_task_id,KEs,Score
 88110,p_ls1_ea2_506_text,13,Umwandlung,0
 88110,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 88110,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-88110,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+88110,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 88110,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 88110,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
 88110,p_ls2_ea3_601_mc,17,Umwandlung,NA
@@ -9500,7 +9500,7 @@ sid,task_id,new_task_id,KEs,Score
 95101,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95101,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95101,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95101,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95101,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95101,p_ls1_ea2_102_text,6,Umwandlung,1
 95101,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 95101,p_ls1_ea2_402_dad,8,Elektrische Energie,1
@@ -9515,7 +9515,7 @@ sid,task_id,new_task_id,KEs,Score
 95101,p_ls1_ea2_506_text,13,Umwandlung,1
 95101,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 95101,p_ls1_ea2_506_text,13,Thermische Energie,1
-95101,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95101,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95101,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95101,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 95101,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -9563,7 +9563,7 @@ sid,task_id,new_task_id,KEs,Score
 95101,p_ls2_ea6_104_text,38,Thermische Energie,1
 95101,p_ls2_ea6_104_text,38,Umwandlung,1
 95101,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95101,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95101,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95101,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),0
 95101,p_ls2_ea6_203_text,41,Chemische Energie,0
 95101,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -9597,24 +9597,24 @@ sid,task_id,new_task_id,KEs,Score
 95101,p_ls2_ea7_505_text,51,Chemische Energie,0
 95101,p_ls2_ea7_506_text,52,Thermische Energie,1
 95101,p_ls2_ea7_507_text,53,Thermische Energie,0
-95101,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+95101,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 95101,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
 95101,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),1
-95101,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95101,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+95101,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95101,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 95101,p_ls2_ea7_603_text,56,Energieversorgung (Gesellschaft),0
 95101,p_ls2_ea7_604_text,57,Umwandlung,0
 95101,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
-95101,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+95101,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 95101,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95101,p_ls3_ea9_201_text,58,Thermische Energie,0
 95101,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95101,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95101,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95101,p_ls3_ea9_201_text,58,Umwandlung,0
 95101,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95101,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95101,p_ls3_ea9_701_text,59,Thermische Energie,0
-95101,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95101,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95101,p_ls3_ea9_701_text,59,Umwandlung,0
 95101,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95101,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),1
@@ -9628,7 +9628,7 @@ sid,task_id,new_task_id,KEs,Score
 95102,p_ls1_ea1_701_text,4,Thermische Energie,0
 95102,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95102,p_ls1_ea2_102_text,6,Strahlungsenergie,0
-95102,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95102,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95102,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95102,p_ls1_ea2_102_text,6,Umwandlung,1
 95102,p_ls1_ea2_401_text,7,Strahlungsenergie,0
@@ -9644,7 +9644,7 @@ sid,task_id,new_task_id,KEs,Score
 95102,p_ls1_ea2_506_text,13,Umwandlung,0
 95102,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 95102,p_ls1_ea2_506_text,13,Thermische Energie,1
-95102,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95102,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95102,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95102,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95102,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -9695,12 +9695,12 @@ sid,task_id,new_task_id,KEs,Score
 95102,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),0
 95102,p_ls2_ea7_505_text,51,Chemische Energie,0
 95102,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95102,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95102,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95102,p_ls3_ea9_201_text,58,Umwandlung,0
 95102,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95102,p_ls3_ea9_201_text,58,Elektrische Energie,1
 95102,p_ls3_ea9_201_text,58,Thermische Energie,1
-95102,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95102,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95102,p_ls3_ea9_701_text,59,Umwandlung,0
 95102,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95102,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),1
@@ -9714,7 +9714,7 @@ sid,task_id,new_task_id,KEs,Score
 95103,p_ls1_ea1_801_text,5,Thermische Energie,1
 95103,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95103,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95103,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95103,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95103,p_ls1_ea2_102_text,6,Umwandlung,0
 95103,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95103,p_ls1_ea2_401_text,7,Strahlungsenergie,0
@@ -9778,14 +9778,14 @@ sid,task_id,new_task_id,KEs,Score
 95103,p_ls2_ea7_506_text,52,Thermische Energie,0
 95103,p_ls2_ea7_506_text,52,Umwandlung,0
 95103,p_ls2_ea7_507_text,53,Thermische Energie,0
-95103,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+95103,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 95103,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 95103,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-95103,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95103,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-95103,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),0
+95103,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95103,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+95103,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),0
 95103,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
-95103,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),0
+95103,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),0
 95103,p_ls2_ea7_604_text,57,Umwandlung,0
 95104,p_ls1_ea1_101_text,1,Chemische Energie,0
 95104,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
@@ -9794,7 +9794,7 @@ sid,task_id,new_task_id,KEs,Score
 95104,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95104,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95104,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95104,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95104,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95104,p_ls1_ea2_102_text,6,Umwandlung,1
 95104,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 95104,p_ls1_ea2_402_dad,8,Elektrische Energie,0
@@ -9842,7 +9842,7 @@ sid,task_id,new_task_id,KEs,Score
 95104,p_ls2_ea6_103_text,37,Elektrische Energie,0
 95104,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 95104,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95104,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95104,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95104,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95104,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 95104,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -9858,12 +9858,12 @@ sid,task_id,new_task_id,KEs,Score
 95104,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 95104,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 95104,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-95104,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95104,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+95104,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95104,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 95104,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95104,p_ls3_ea9_201_text,58,Thermische Energie,0
 95104,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95104,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95104,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95104,p_ls3_ea9_201_text,58,Umwandlung,0
 95104,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95105,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -9875,7 +9875,7 @@ sid,task_id,new_task_id,KEs,Score
 95105,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95105,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95105,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95105,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95105,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95105,p_ls1_ea2_102_text,6,Umwandlung,0
 95105,p_ls1_ea2_401_text,7,Strahlungsenergie,1
 95105,p_ls1_ea2_402_dad,8,Elektrische Energie,1
@@ -9890,7 +9890,7 @@ sid,task_id,new_task_id,KEs,Score
 95105,p_ls1_ea2_506_text,13,Thermische Energie,0
 95105,p_ls1_ea2_506_text,13,Umwandlung,0
 95105,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
-95105,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95105,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95105,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95105,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95105,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -9968,7 +9968,7 @@ sid,task_id,new_task_id,KEs,Score
 95105,p_ls2_ea7_502_dad,48,Chemische Energie,NA
 95105,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95105,p_ls3_ea9_201_text,58,Thermische Energie,0
-95105,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95105,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95105,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95105,p_ls3_ea9_201_text,58,Umwandlung,0
 95105,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -9984,7 +9984,7 @@ sid,task_id,new_task_id,KEs,Score
 95106,p_ls1_ea1_701_text,4,Elektrische Energie,0
 95106,p_ls1_ea1_701_text,4,Thermische Energie,0
 95106,p_ls1_ea2_102_text,6,Elektrische Energie,0
-95106,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95106,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95106,p_ls1_ea2_102_text,6,Umwandlung,0
 95106,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95106,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -10033,7 +10033,7 @@ sid,task_id,new_task_id,KEs,Score
 95106,p_ls2_ea6_104_text,38,Thermische Energie,0
 95106,p_ls2_ea6_104_text,38,Umwandlung,1
 95106,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95106,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95106,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95106,p_ls2_ea6_202_text,40,Umwandlung (Wirkungsgrad),1
 95106,p_ls2_ea7_101_text,44,Chemische Energie,0
 95106,p_ls2_ea7_101_text,44,Elektrische Energie,0
@@ -10061,12 +10061,12 @@ sid,task_id,new_task_id,KEs,Score
 95106,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95106,p_ls3_ea9_201_text,58,Thermische Energie,0
 95106,p_ls3_ea9_201_text,58,Umwandlung,0
-95106,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95106,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95106,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95106,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 95106,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95106,p_ls3_ea9_701_text,59,Thermische Energie,0
-95106,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95106,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95106,p_ls3_ea9_701_text,59,Umwandlung,0
 95106,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95106,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),1
@@ -10077,7 +10077,7 @@ sid,task_id,new_task_id,KEs,Score
 95107,p_ls1_ea1_801_text,5,Elektrische Energie,1
 95107,p_ls1_ea1_801_text,5,Thermische Energie,1
 95107,p_ls1_ea2_102_text,6,Elektrische Energie,0
-95107,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95107,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95107,p_ls1_ea2_102_text,6,Umwandlung,0
 95107,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95107,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -10149,7 +10149,7 @@ sid,task_id,new_task_id,KEs,Score
 95108,p_ls1_ea1_801_text,5,Thermische Energie,0
 95108,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95108,p_ls1_ea2_102_text,6,Umwandlung,0
-95108,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95108,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95108,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95108,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95108,p_ls1_ea2_402_dad,8,Elektrische Energie,0
@@ -10164,7 +10164,7 @@ sid,task_id,new_task_id,KEs,Score
 95108,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 95108,p_ls1_ea2_506_text,13,Strahlungsenergie,1
 95108,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-95108,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95108,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95108,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 95108,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 95108,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -10198,18 +10198,18 @@ sid,task_id,new_task_id,KEs,Score
 95108,p_ls2_ea7_504_text,50,Chemische Energie,0
 95108,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),0
 95108,p_ls2_ea7_505_text,51,Chemische Energie,0
-95108,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95108,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+95108,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95108,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 95108,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95108,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
 95108,p_ls3_ea9_201_text,58,Thermische Energie,0
 95108,p_ls3_ea9_201_text,58,Umwandlung,0
 95108,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
-95108,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),1
+95108,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),1
 95108,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95108,p_ls3_ea9_701_text,59,Thermische Energie,0
 95108,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),0
-95108,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95108,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95108,p_ls3_ea9_701_text,59,Umwandlung,0
 95108,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95109,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -10224,7 +10224,7 @@ sid,task_id,new_task_id,KEs,Score
 95109,p_ls1_ea1_801_text,5,Thermische Energie,0
 95109,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95109,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95109,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95109,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95109,p_ls1_ea2_102_text,6,Umwandlung,0
 95109,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95109,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -10289,7 +10289,7 @@ sid,task_id,new_task_id,KEs,Score
 95110,p_ls1_ea2_506_text,13,Umwandlung,0
 95110,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 95110,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-95110,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95110,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95110,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95110,p_ls2_ea3_501_text,16,Elektrische Energie,0
 95110,p_ls2_ea3_501_text,16,Strahlungsenergie,0
@@ -10335,7 +10335,7 @@ sid,task_id,new_task_id,KEs,Score
 95110,p_ls2_ea6_103_text,37,Elektrische Energie,0
 95110,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 95110,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95110,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95110,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95110,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),0
 95110,p_ls2_ea6_203_text,41,Chemische Energie,0
 95110,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -10374,30 +10374,30 @@ sid,task_id,new_task_id,KEs,Score
 95110,p_ls2_ea7_506_text,52,Thermische Energie,0
 95110,p_ls2_ea7_506_text,52,Umwandlung,0
 95110,p_ls2_ea7_507_text,53,Thermische Energie,0
-95110,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+95110,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 95110,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 95110,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-95110,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95110,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-95110,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),0
+95110,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95110,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+95110,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),0
 95110,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
-95110,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),0
+95110,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),0
 95110,p_ls2_ea7_604_text,57,Umwandlung,0
 95110,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95110,p_ls3_ea9_201_text,58,Thermische Energie,0
 95110,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95110,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95110,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95110,p_ls3_ea9_201_text,58,Umwandlung,0
 95110,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95110,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95110,p_ls3_ea9_701_text,59,Thermische Energie,0
 95110,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),0
-95110,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95110,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95110,p_ls3_ea9_701_text,59,Umwandlung,0
 95110,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95111,p_ls1_ea1_801_text,5,Elektrische Energie,0
 95111,p_ls1_ea1_801_text,5,Thermische Energie,0
-95111,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95111,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95111,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95111,p_ls1_ea2_102_text,6,Elektrische Energie,1
 95111,p_ls1_ea2_102_text,6,Strahlungsenergie,1
@@ -10414,7 +10414,7 @@ sid,task_id,new_task_id,KEs,Score
 95111,p_ls1_ea2_506_text,13,Thermische Energie,0
 95111,p_ls1_ea2_506_text,13,Umwandlung,0
 95111,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
-95111,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95111,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95111,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95111,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95111,p_ls2_ea3_601_mc,17,Elektrische Energie,0
@@ -10465,7 +10465,7 @@ sid,task_id,new_task_id,KEs,Score
 95112,p_ls1_ea1_201_text,2,Thermische Energie,1
 95112,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95112,p_ls1_ea2_102_text,6,Umwandlung,0
-95112,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95112,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95112,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95112,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95112,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -10502,7 +10502,7 @@ sid,task_id,new_task_id,KEs,Score
 95112,p_ls2_ea6_102_dad,36,Umwandlung (Wirkungsgrad),NA
 95112,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 95112,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
-95112,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95112,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95112,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 95112,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95112,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -10535,11 +10535,11 @@ sid,task_id,new_task_id,KEs,Score
 95112,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 95112,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 95112,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-95112,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95112,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+95112,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95112,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 95112,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95112,p_ls3_ea9_201_text,58,Thermische Energie,0
-95112,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95112,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95112,p_ls3_ea9_201_text,58,Umwandlung,0
 95112,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95112,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -10549,7 +10549,7 @@ sid,task_id,new_task_id,KEs,Score
 95113,p_ls1_ea1_201_text,2,Thermische Energie,1
 95113,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95113,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95113,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95113,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95113,p_ls1_ea2_102_text,6,Umwandlung,0
 95113,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95113,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -10616,13 +10616,13 @@ sid,task_id,new_task_id,KEs,Score
 95113,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 95113,p_ls2_ea7_502_dad,48,Chemische Energie,NA
 95113,p_ls2_ea7_503_text,49,Elektrische Energie,0
-95113,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95113,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-95113,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
-95113,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+95113,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95113,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+95113,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
+95113,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 95113,p_ls2_ea7_604_text,57,Umwandlung,1
 95113,p_ls3_ea9_201_text,58,Thermische Energie,0
-95113,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95113,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95113,p_ls3_ea9_201_text,58,Umwandlung,0
 95113,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95113,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -10630,7 +10630,7 @@ sid,task_id,new_task_id,KEs,Score
 95113,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95113,p_ls3_ea9_701_text,59,Thermische Energie,0
 95113,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),0
-95113,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95113,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95113,p_ls3_ea9_701_text,59,Umwandlung,0
 95113,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95114,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -10691,7 +10691,7 @@ sid,task_id,new_task_id,KEs,Score
 95114,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 95114,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 95114,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95114,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95114,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95114,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95114,p_ls2_ea6_203_text,41,Chemische Energie,1
 95114,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -10727,7 +10727,7 @@ sid,task_id,new_task_id,KEs,Score
 95114,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95114,p_ls3_ea9_701_text,59,Thermische Energie,0
 95114,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),0
-95114,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95114,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95114,p_ls3_ea9_701_text,59,Umwandlung,0
 95114,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95115,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -10736,7 +10736,7 @@ sid,task_id,new_task_id,KEs,Score
 95115,p_ls1_ea1_201_text,2,Elektrische Energie,1
 95115,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95115,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95115,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95115,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95115,p_ls1_ea2_102_text,6,Umwandlung,1
 95115,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95115,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
@@ -10782,7 +10782,7 @@ sid,task_id,new_task_id,KEs,Score
 95115,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 95115,p_ls2_ea6_104_text,38,Thermische Energie,0
 95115,p_ls2_ea6_104_text,38,Umwandlung,0
-95115,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95115,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95115,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 95115,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95115,p_ls2_ea6_203_text,41,Chemische Energie,0
@@ -10818,10 +10818,10 @@ sid,task_id,new_task_id,KEs,Score
 95115,p_ls2_ea7_504_text,50,Chemische Energie,0
 95115,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),0
 95115,p_ls2_ea7_505_text,51,Chemische Energie,0
-95115,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),1
+95115,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),1
 95115,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95115,p_ls3_ea9_201_text,58,Thermische Energie,0
-95115,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95115,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95115,p_ls3_ea9_201_text,58,Umwandlung,0
 95115,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95115,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -10882,7 +10882,7 @@ sid,task_id,new_task_id,KEs,Score
 95116,p_ls2_ea6_104_text,38,Thermische Energie,0
 95116,p_ls2_ea6_104_text,38,Umwandlung,0
 95116,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95116,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95116,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95116,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95116,p_ls2_ea6_203_text,41,Chemische Energie,0
 95116,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -10906,14 +10906,14 @@ sid,task_id,new_task_id,KEs,Score
 95116,p_ls2_ea7_503_text,49,Elektrische Energie,0
 95116,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95116,p_ls3_ea9_201_text,58,Thermische Energie,0
-95116,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95116,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95116,p_ls3_ea9_201_text,58,Umwandlung,0
 95116,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95116,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 95116,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95116,p_ls3_ea9_701_text,59,Thermische Energie,0
 95116,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),0
-95116,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95116,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95116,p_ls3_ea9_701_text,59,Umwandlung,0
 95116,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95117,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -10925,7 +10925,7 @@ sid,task_id,new_task_id,KEs,Score
 95117,p_ls1_ea2_503_text,10,Umwandlung (Wirkungsgrad),0
 95117,p_ls1_ea2_504_text,11,Umwandlung (Wirkungsgrad),1
 95117,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
-95117,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+95117,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 95117,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95117,p_ls2_ea3_601_mc,17,Elektrische Energie,NA
 95117,p_ls2_ea3_601_mc,17,Strahlungsenergie,NA
@@ -10956,7 +10956,7 @@ sid,task_id,new_task_id,KEs,Score
 95117,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 95117,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 95117,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95117,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95117,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95117,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95117,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 95117,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -10995,7 +10995,7 @@ sid,task_id,new_task_id,KEs,Score
 95117,p_ls2_ea7_505_text,51,Chemische Energie,0
 95117,p_ls2_ea7_506_text,52,Thermische Energie,1
 95117,p_ls2_ea7_506_text,52,Umwandlung,1
-95117,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+95117,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 95117,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 95117,p_ls2_ea7_507_text,53,Thermische Energie,1
 95117,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),1
@@ -11010,7 +11010,7 @@ sid,task_id,new_task_id,KEs,Score
 95118,p_ls1_ea1_801_text,5,Thermische Energie,0
 95118,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95118,p_ls1_ea2_102_text,6,Strahlungsenergie,0
-95118,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95118,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95118,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
 95118,p_ls1_ea2_102_text,6,Umwandlung,1
 95118,p_ls1_ea2_401_text,7,Strahlungsenergie,1
@@ -11026,7 +11026,7 @@ sid,task_id,new_task_id,KEs,Score
 95118,p_ls1_ea2_506_text,13,Thermische Energie,0
 95118,p_ls1_ea2_506_text,13,Umwandlung,0
 95118,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
-95118,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95118,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95118,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95118,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95118,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -11083,7 +11083,7 @@ sid,task_id,new_task_id,KEs,Score
 95118,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),1
 95118,p_ls2_ea6_104_text,38,Umwandlung,1
 95118,p_ls2_ea6_104_text,38,Thermische Energie,1
-95118,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+95118,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 95118,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 95118,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95118,p_ls2_ea6_203_text,41,Umwandlung,1
@@ -11101,7 +11101,7 @@ sid,task_id,new_task_id,KEs,Score
 95118,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 95118,p_ls2_ea7_502_dad,48,Chemische Energie,NA
 95118,p_ls3_ea9_701_text,59,Elektrische Energie,0
-95118,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95118,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95118,p_ls3_ea9_701_text,59,Thermische Energie,0
 95118,p_ls3_ea9_701_text,59,Umwandlung,0
 95118,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
@@ -11113,7 +11113,7 @@ sid,task_id,new_task_id,KEs,Score
 95119,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95119,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95119,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95119,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95119,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95119,p_ls1_ea2_102_text,6,Umwandlung,1
 95119,p_ls1_ea2_402_dad,8,Elektrische Energie,1
 95119,p_ls1_ea2_502_text,9,Elektrische Energie,1
@@ -11171,7 +11171,7 @@ sid,task_id,new_task_id,KEs,Score
 95119,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 95119,p_ls2_ea6_104_text,38,Thermische Energie,0
 95119,p_ls2_ea6_104_text,38,Umwandlung,0
-95119,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95119,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95119,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
 95119,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95119,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
@@ -11210,7 +11210,7 @@ sid,task_id,new_task_id,KEs,Score
 95119,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95119,p_ls3_ea9_201_text,58,Thermische Energie,0
 95119,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95119,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95119,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95119,p_ls3_ea9_201_text,58,Umwandlung,0
 95119,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95120,p_ls1_ea1_101_text,1,Chemische Energie,0
@@ -11220,13 +11220,13 @@ sid,task_id,new_task_id,KEs,Score
 95120,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95120,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95120,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95120,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95120,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95120,p_ls1_ea2_102_text,6,Umwandlung,0
 95120,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 95120,p_ls1_ea2_502_text,9,Elektrische Energie,0
 95120,p_ls1_ea2_503_text,10,Umwandlung (Wirkungsgrad),0
 95120,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-95120,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95120,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95120,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95120,p_ls2_ea3_601_mc,17,Elektrische Energie,0
 95120,p_ls2_ea3_601_mc,17,Strahlungsenergie,0
@@ -11299,11 +11299,11 @@ sid,task_id,new_task_id,KEs,Score
 95120,p_ls2_ea7_504_text,50,Umwandlung (Wirkungsgrad),0
 95120,p_ls2_ea7_505_text,51,Chemische Energie,0
 95120,p_ls2_ea7_506_text,52,Umwandlung,0
-95120,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95120,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
+95120,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95120,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
 95120,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95120,p_ls3_ea9_201_text,58,Thermische Energie,0
-95120,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95120,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95120,p_ls3_ea9_201_text,58,Umwandlung,0
 95120,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95120,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
@@ -11312,7 +11312,7 @@ sid,task_id,new_task_id,KEs,Score
 95121,p_ls1_ea1_201_text,2,Thermische Energie,1
 95121,p_ls1_ea1_201_text,2,Elektrische Energie,1
 95121,p_ls1_ea2_102_text,6,Elektrische Energie,0
-95121,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95121,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95121,p_ls1_ea2_102_text,6,Umwandlung,1
 95121,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95121,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -11394,7 +11394,7 @@ sid,task_id,new_task_id,KEs,Score
 95122,p_ls1_ea2_506_text,13,Umwandlung,0
 95122,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),0
 95122,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-95122,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95122,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95122,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95122,p_ls2_ea3_501_text,16,Elektrische Energie,0
 95122,p_ls2_ea3_501_text,16,Strahlungsenergie,0
@@ -11450,7 +11450,7 @@ sid,task_id,new_task_id,KEs,Score
 95122,p_ls2_ea6_103_text,37,Elektrische Energie,0
 95122,p_ls2_ea6_103_text,37,Umwandlung (Wirkungsgrad),0
 95122,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95122,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95122,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95122,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95122,p_ls2_ea6_203_text,41,Chemische Energie,0
 95122,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -11475,7 +11475,7 @@ sid,task_id,new_task_id,KEs,Score
 95123,p_ls1_ea1_701_text,4,Elektrische Energie,0
 95123,p_ls1_ea1_701_text,4,Thermische Energie,0
 95123,p_ls1_ea2_102_text,6,Elektrische Energie,0
-95123,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95123,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95123,p_ls1_ea2_102_text,6,Umwandlung,0
 95123,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95123,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
@@ -11493,7 +11493,7 @@ sid,task_id,new_task_id,KEs,Score
 95123,p_ls1_ea2_506_text,13,Umwandlung (Wirkungsgrad),1
 95123,p_ls1_ea2_506_text,13,Umwandlung,1
 95123,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),0
-95123,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),1
+95123,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),1
 95123,p_ls2_ea3_101_text,15,Strahlungsenergie,1
 95123,p_ls2_ea3_501_text,16,Umwandlung,0
 95123,p_ls2_ea3_501_text,16,Strahlungsenergie,1
@@ -11551,7 +11551,7 @@ sid,task_id,new_task_id,KEs,Score
 95123,p_ls2_ea6_104_text,38,Thermische Energie,0
 95123,p_ls2_ea6_104_text,38,Umwandlung,0
 95123,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),0
-95123,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),0
+95123,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),0
 95123,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95123,p_ls2_ea6_203_text,41,Energieversorgung (Gesellschaft),0
 95123,p_ls2_ea6_203_text,41,Chemische Energie,1
@@ -11591,27 +11591,27 @@ sid,task_id,new_task_id,KEs,Score
 95123,p_ls2_ea7_506_text,52,Thermische Energie,1
 95123,p_ls2_ea7_506_text,52,Umwandlung,1
 95123,p_ls2_ea7_507_text,53,Thermische Energie,0
-95123,p_ls2_ea7_507_text,53,Energieversorgung (Ökologie),0
+95123,p_ls2_ea7_507_text,53,Energieversorgung (Oekologie),0
 95123,p_ls2_ea7_507_text,53,Energieversorgung (Gesellschaft),0
 95123,p_ls2_ea7_507_text,53,Umwandlung (Wirkungsgrad),0
-95123,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95123,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-95123,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+95123,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95123,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+95123,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 95123,p_ls2_ea7_604_text,57,Umwandlung,0
 95123,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
-95123,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+95123,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 95123,p_ls3_ea9_201_text,58,Elektrische Energie,0
 95123,p_ls3_ea9_201_text,58,Thermische Energie,0
-95123,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95123,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95123,p_ls3_ea9_201_text,58,Umwandlung,0
 95123,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95123,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),1
 95123,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95123,p_ls3_ea9_701_text,59,Thermische Energie,0
-95123,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95123,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95123,p_ls3_ea9_701_text,59,Umwandlung,0
 95123,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
-95123,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),1
+95123,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),1
 95124,p_ls1_ea1_101_text,1,Chemische Energie,0
 95124,p_ls1_ea1_101_text,1,Energieversorgung (Gesellschaft),1
 95124,p_ls1_ea1_201_text,2,Thermische Energie,1
@@ -11620,13 +11620,13 @@ sid,task_id,new_task_id,KEs,Score
 95124,p_ls1_ea1_601_text,3,Thermische Energie,0
 95124,p_ls1_ea1_701_text,4,Elektrische Energie,0
 95124,p_ls1_ea1_701_text,4,Thermische Energie,0
-95124,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95124,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95124,p_ls1_ea2_102_text,6,Umwandlung,0
 95124,p_ls1_ea2_102_text,6,Strahlungsenergie,1
 95124,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),1
 95124,p_ls1_ea2_102_text,6,Elektrische Energie,1
 95124,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
-95124,p_ls1_ea2_701_text,14,Energieversorgung (Ökologie),0
+95124,p_ls1_ea2_701_text,14,Energieversorgung (Oekologie),0
 95124,p_ls1_ea2_701_text,14,Energieversorgung (Gesellschaft),1
 95124,p_ls2_ea3_101_text,15,Strahlungsenergie,0
 95124,p_ls2_ea3_501_text,16,Elektrische Energie,0
@@ -11678,7 +11678,7 @@ sid,task_id,new_task_id,KEs,Score
 95124,p_ls2_ea6_102_dad,36,Elektrische Energie,NA
 95124,p_ls2_ea6_102_dad,36,Kinetische Energie,NA
 95124,p_ls2_ea6_201_text,39,Energieversorgung (Gesellschaft),1
-95124,p_ls2_ea6_201_text,39,Energieversorgung (Ökologie),1
+95124,p_ls2_ea6_201_text,39,Energieversorgung (Oekologie),1
 95124,p_ls2_ea6_202_text,40,Energieversorgung (Gesellschaft),1
 95124,p_ls2_ea6_203_text,41,Chemische Energie,0
 95124,p_ls2_ea6_203_text,41,Umwandlung,0
@@ -11711,16 +11711,16 @@ sid,task_id,new_task_id,KEs,Score
 95124,p_ls2_ea7_502_dad,48,Umwandlung (Wirkungsgrad),NA
 95124,p_ls2_ea7_502_dad,48,Elektrische Energie,NA
 95124,p_ls2_ea7_502_dad,48,Chemische Energie,NA
-95124,p_ls2_ea7_601_text,54,Energieversorgung (Ökologie),0
-95124,p_ls2_ea7_602_text,55,Energieversorgung (Ökologie),0
-95124,p_ls2_ea7_603_text,56,Energieversorgung (Ökologie),1
+95124,p_ls2_ea7_601_text,54,Energieversorgung (Oekologie),0
+95124,p_ls2_ea7_602_text,55,Energieversorgung (Oekologie),0
+95124,p_ls2_ea7_603_text,56,Energieversorgung (Oekologie),1
 95124,p_ls2_ea7_604_text,57,Energieversorgung (Gesellschaft),0
 95124,p_ls2_ea7_604_text,57,Umwandlung,0
-95124,p_ls2_ea7_604_text,57,Energieversorgung (Ökologie),1
+95124,p_ls2_ea7_604_text,57,Energieversorgung (Oekologie),1
 95125,p_ls1_ea2_102_text,6,Elektrische Energie,0
 95125,p_ls1_ea2_102_text,6,Strahlungsenergie,0
 95125,p_ls1_ea2_102_text,6,Energieversorgung (Gesellschaft),0
-95125,p_ls1_ea2_102_text,6,Energieversorgung (Ökologie),0
+95125,p_ls1_ea2_102_text,6,Energieversorgung (Oekologie),0
 95125,p_ls1_ea2_102_text,6,Umwandlung,1
 95125,p_ls1_ea2_402_dad,8,Elektrische Energie,NA
 95125,p_ls2_ea3_101_text,15,Strahlungsenergie,1
@@ -11764,13 +11764,13 @@ sid,task_id,new_task_id,KEs,Score
 95125,p_ls2_ea7_502_dad,48,Chemische Energie,NA
 95125,p_ls3_ea9_201_text,58,Thermische Energie,0
 95125,p_ls3_ea9_201_text,58,Energieversorgung (Gesellschaft),0
-95125,p_ls3_ea9_201_text,58,Energieversorgung (Ökologie),0
+95125,p_ls3_ea9_201_text,58,Energieversorgung (Oekologie),0
 95125,p_ls3_ea9_201_text,58,Umwandlung,0
 95125,p_ls3_ea9_201_text,58,Umwandlung (Wirkungsgrad),0
 95125,p_ls3_ea9_201_text,58,Elektrische Energie,1
 95125,p_ls3_ea9_701_text,59,Elektrische Energie,0
 95125,p_ls3_ea9_701_text,59,Thermische Energie,0
-95125,p_ls3_ea9_701_text,59,Energieversorgung (Ökologie),0
+95125,p_ls3_ea9_701_text,59,Energieversorgung (Oekologie),0
 95125,p_ls3_ea9_701_text,59,Umwandlung,0
 95125,p_ls3_ea9_701_text,59,Umwandlung (Wirkungsgrad),0
 95125,p_ls3_ea9_701_text,59,Energieversorgung (Gesellschaft),1
