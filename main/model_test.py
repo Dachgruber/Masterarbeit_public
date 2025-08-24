@@ -158,16 +158,17 @@ if __name__ == "__main__":
     mdl4 = models.MLR(lenOfDataset, reCompute=False)
     mdl4.prep()
 
-    mdl5 = models.BKT()
-    mdl5.prep()
+    # mdl5 = models.BKT()
+    # mdl5.prep()
     
 
     sim = TestSimulation(pdf)
-    sim.evaluateModel([
-        ('MLR', mdl4)
-    ],10)
     # sim.evaluateModel([
-        # ('Identity of 0', mdl1),
-        # ('D6 Dice Throw',mdl2),
-        # ('Jaccard Indices',mdl3)]
-        # ,10)
+    #     ('MLR', mdl4)
+    # ],10)
+    sim.evaluateModel([
+        ('Identity of 0', mdl1),
+        ('D6 Dice Throw',mdl2),
+        ('Jaccard Indices',mdl3),
+        ('MLR', mdl4)
+        ],10)

@@ -75,7 +75,7 @@ class MLR(Model):
         print(self.df.head(10))
 
     def _load_mlr(self):
-        self.df = pd.read_csv('out.csv')
+        self.df = pd.read_csv('mlr_table.csv')
 
     def prep(self):
         if self.reCompute:
