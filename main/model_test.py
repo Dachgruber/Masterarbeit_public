@@ -148,24 +148,24 @@ if __name__ == "__main__":
     prepper = utils.DataPrepper(PATH)
     pdf = prepper.get_wide_scores() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
-    # print(pdf.head(20))
-    mdl1 = identityModel(lenOfDataset)
-    mdl2 = diceThrow(lenOfDataset)
+    print(pdf.head(20))
+    # mdl1 = identityModel(lenOfDataset)
+    # mdl2 = diceThrow(lenOfDataset)
 
-    mdl3 = models.JaccardModel(lenOfDataset)
-    mdl3.prep()
+    # mdl3 = models.JaccardModel(lenOfDataset)
+    # mdl3.prep()
 
-    mdl4 = models.MLR(lenOfDataset, reCompute=False)
-    mdl4.prep()
+    # mdl4 = models.MLR(lenOfDataset, reCompute=False)
+    # mdl4.prep()
 
-    mdl5 = models.BKT()
-    mdl5.prep()
+    # mdl5 = models.BKT()
+    # mdl5.prep()
     
 
-    sim = TestSimulation(pdf)
-    sim.evaluateModel([
-        ('MLR', mdl4)
-    ],10)
+    # sim = TestSimulation(pdf)
+    # sim.evaluateModel([
+    #     ('MLR', mdl4)
+    # ],10)
     # sim.evaluateModel([
         # ('Identity of 0', mdl1),
         # ('D6 Dice Throw',mdl2),
