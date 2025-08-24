@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 from sklearn.model_selection import train_test_split
 
 # load the csv into a df
-df = pd.read_csv("Masterarbeit/data/student_kes.csv")
+df = pd.read_csv('Masterarbeit/data/student_kes.csv')
 
 # everything above 0 indicates that the knowledge gets applied
 df['correct'] = (df['Score'] >= 1).astype(int) # fill in a correct 0/1 param for the BKT
