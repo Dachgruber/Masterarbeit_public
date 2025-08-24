@@ -11,7 +11,7 @@ def build_ke_network(thresh: float, inverted: bool, drop_zero: bool):
         thresh: specifies the threshhold of indices included in the network
         inverted: True if network should include the indices lower then the threshhold 
         drop_zero: True if network should drop connections with index 0 '''
-    PATH = 'data/student_kes.csv'
+    PATH = 'Masterarbeit/data/student_kes.csv'
     prep = dp.DataPrepper(PATH)
     df = prep.get_jaccards('KEs')
     print(df.head(5))
@@ -35,4 +35,4 @@ def build_ke_network(thresh: float, inverted: bool, drop_zero: bool):
     vis.showNetwork()
 
 if __name__ == "__main__":
-    build_ke_network(0.0, True, False)
+    build_ke_network(0.6, False, True)

@@ -23,3 +23,6 @@
 
 # also do not sync the venv
 .venv/*
+
+# no need for syncing these temporary files
+*.pyc

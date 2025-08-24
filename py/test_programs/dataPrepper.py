@@ -14,7 +14,7 @@ class DataPrepper:
 
     # calculate for every possible combination of ids the jaccard index of the requested column 
     def get_jaccards(self, column_of_interest: str) -> pd.DataFrame:
-        ids_with_kes = self._group_by_ids(column_of_interest)
+        ids_with_kes = self.group_by_ids(column_of_interest)
         jaccard_list = []
 
         # iterate over the whole dataframe, finding every possible combination of two task_ids to compare
