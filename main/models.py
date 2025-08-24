@@ -56,6 +56,16 @@ class JaccardModel(Model):
 
         return pd.DataFrame([predictions], columns=all_tasks)
 
+class KE_Tracing(Model):
+    def __init__(self, lenOfDataset):
+        self.len = lenOfDataset
+        self.df = None
+
+    def prep(self):
+        
+        prep = utils.DataPrepper(PATH)
+        self.df = prep.get_jaccard_matrix()
+
 class MLR(Model):
     def __init__(self, lenOfDataset, reCompute = False ):
         self.reCompute = reCompute
