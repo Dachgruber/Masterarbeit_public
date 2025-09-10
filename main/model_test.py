@@ -60,9 +60,17 @@ class TestSimulation:
         
         return results
 
+    # same logic as above, but only for i = currentTask
+    def scoreOnlyNextPrediction(self, predictedTruth):
+        truth = self.groundTruth.iloc[0][self.currentTask ]
+        pred = predictedTruth.iloc[0][self.currentTask]
+
+        return self.errorFunction(truth,pred)
+
+
     # takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
     # the resulting performance over time.
-    def evaluateModel(self, modelList, numOfTestStudents):
+    def evaluateModel(self, modelList, numOfTestStudents, predOnlyNextTask = False):
 
         self.prepareTheSimulation()
 
@@ -90,8 +98,12 @@ class TestSimulation:
                     # print("Expected columns:", len(self.groundTruth.columns))
                     # print("Predicted columns:", len(prediction.columns))
 
-                    # score the predictions, give out every error for every future task
-                    error_list = self.scorePredictions(prediction)
+                    # if only the next task should be considered, score accordingly
+                    if predOnlyNextTask:
+                        error_list = self.scoreOnlyNextPrediction(prediction)
+                    else:
+                        # score the predictions, give out every error for every future task
+                        error_list = self.scorePredictions(prediction)
 
                     # save the result for every step in the prediction. 
                     # calculate the mean of the error list to get the average error of the prediction
@@ -144,7 +156,7 @@ class diceThrow:
         return pd.DataFrame([[random.randint(0,6)] * self.len])
 
 if __name__ == "__main__":
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
     pdf = prepper.get_wide_scores() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
@@ -161,14 +173,16 @@ if __name__ == "__main__":
     # mdl5 = models.BKT()
     # mdl5.prep()
     
+    mdl6 = models.newJaccardModel(lenOfDataset)
+    mdl6.prep()
 
     sim = TestSimulation(pdf)
-    # sim.evaluateModel([
-    #     ('MLR', mdl4)
-    # ],10)
     sim.evaluateModel([
-        ('Identity of 0', mdl1),
-        ('D6 Dice Throw',mdl2),
-        ('Jaccard Indices',mdl3),
-        ('MLR', mdl4)
-        ],10)
+        ('new Jaccard', mdl6)
+    ],10, True)
+    # sim.evaluateModel([
+    #     ('Identity of 0', mdl1),
+    #     ('D6 Dice Throw',mdl2),
+    #     ('Jaccard Indices',mdl3),
+    #     ('MLR', mdl4)
+    #     ],10)
