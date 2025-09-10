@@ -98,6 +98,23 @@ class DataPrepper:
         return df_wide
 
 
+    # generates a mapping of {task: [KEs]} to look up which KEs are in which task
+    def get_task2KE_map(self) -> dict:
+        task_df = self._group_by_ids("KEs")
+        mapping = {}
+
+        for _, row in task_df.iterrows():
+            task = row["task_id"]
+            kes_dict = row["KEs"]
+            if isinstance(kes_dict, set):
+                kes = list(kes_dict)
+            else:
+                kes = []
+            mapping[task] = kes
+        return mapping
+
+
+
 '''
 Visualizes a graph from manual input or CSV-data using pyvis (visjs). 
 '''
@@ -354,9 +371,12 @@ def compute_mlr():
 main program. Loads in the data, performs all necessary steps on it and outputs it into a interpretable diagram
 '''
 if __name__ == "__main__":
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
     dp = DataPrepper(PATH)
     df = dp.get_scores('Score')
-    stat = StatisticHelper(df)
+    # stat = StatisticHelper(df)
     #df = dp.get_jaccards('KEs')
-    stat.describeWideDf()
+    #stat.describeWideDf()
+    mapping = dp.task2KEs()
+
+    print(mapping)

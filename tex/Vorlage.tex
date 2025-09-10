@@ -57,6 +57,8 @@
 \usepackage{cancel}					% Zum Durchstreichen in Formeln
 \usepackage{xparse}					% Wird für das Physik-Paket benOetigt
 \usepackage{physics}				% Physik Formeln
+\usepackage{algorithm}				% nötig für Algorithmen
+\usepackage{algpseudocode}			% macht aus Algorithmen Pseudocode
 
 % ============================Floats============================
 
@@ -90,11 +92,11 @@
 
 \usepackage[
 	backend = biber, 
-	style = apa6, 
+	style = apa, 
 	%urldate = comp,
 	url=true,
 	sortcites]{biblatex}
-\addbibresource{masterarbeit.bib}
+\addbibresource{masterarbeit_references.bib}
 
 %\usepackage{url}					% URLs im Literaturverzeichnis
 %\usepackage{hyperref}				% URLs im Literaturverzeichnis
@@ -129,20 +131,123 @@
 
 %\chapter{Abstract}
 \chapter{Einleitung}
+Energie und das Energiekonzept gehört zu den zentralen Ideen der Physik. Es erlaubt, unterschiedliche physikalische Fachgebiete zu verknüpfen und Verhalten und Entwicklung von unterschiedlichsten Phänomenen vorherzusagen \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022, Chen.2014}. Über die Fachphysik hinaus bietet das Verständnis von Energie eine wichtige Grundlage, um am gesellschaftlichen Diskurs über Klimawandel, Atomkraft oder der globalen Energieversorgung sinnvoll teilhaben zu können \parencite{Martins.2020}. Es ist damit unabdingbar, dass Lernende im Verlaufe ihrer Schulkarriere ein tiefgehendes, fundiertes Verständnis über Energie entwickeln. Der aktuelle Forschungsstand belegt aber, dass nur ein Bruchteil der Schüler und Schülerinnen (SuS) ein hinreichendes Verständnis für Energie entwickeln, um gesellschaftliche Probleme adäquat beantworten zu können \parencite{DeWaters.2011,HerrmannAbell.2018,Kubsch.2019}. Dabei tauchen insbesondere Schwierigkeiten bei dem Transfer und der Anwendung des gelernten Wissens auf \parencite{Chabalengula.2012,Liu.2015}. Im Sinne des Erziehungsauftrags \parencite{MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007} ist es somit kritisch zu sehen, dass SuS durch die schulische Ausbildung nicht genügend auf den gesellschaftlichen Diskurs - inbesondere für Energie-bezogene Fragen - vorbereitet werden. Somit ist es wichtig, ein tiefergehendes Verständnis dafür zu entwickeln, wie SuS ein fundiertes Wissen über Energie aufbauen und wie Lehrkräfte diesen Prozess ideal unterstützen können.\\
+
+Als ein vielversprechenden Ansatz wird in der aktuellen Forschung die \textit{Learning Progression (LPs)} angeführt \parencite{RavitGolanDuncan.2018}. Anhand von einzelnen \textit{Core Ideas} versuchen LPs den schrittweisen Aufbau von Wissen abzubilden und damit die Aufgabenauswahl für ein effizienteres Lernen zu unterstützen. Über die Analyse von LPs konnte Einsicht in den Wissenserwerb zum Energiekonzept gewonnen werden \parencite{HerrmannAbell.2018,Neumann.2013,Yao.2017}. Zentrale Erkenntnis ist hier der strukturierte Aufbau des Wissens: Aus vier grundlegenden Konzepten (Energieformen, -umwandlung, -entwertung und -erhaltung) lässt sich eine Reihenfolge bilden, bei der Lernende startend bei den Energieformen ein immer abstrakteres und versatileres Verständnis von Energie erhalten.\\
+Basierend auf die Modellierung der LPs zeigten sich vor allem Lerntrajektorien vielversprechend, um Leistung in Abschlusstests vorherzusagen \parencite{Wyrwich.2025,Wyrwich.Inpress}. Hierfür wurden unter Anderem zusätzlich metakognitive sowie affektive Variablen hinzugezogen, um die Lernstandsfortschritt tiefergehend zu untersuchen \parencite{CamachoMorles.2021, Sweller.2019}.\\
+
+
+Eine andere Perspektive bietet das Forschungsfeld rund um den Einsatz von künstlicher Intelligenz (KI). Intelligente Tutoren-Systeme (ITS) versuchen, unter Einsatz von lernenden Algorithmen eine personalisierte Lernumgebung für Lernende zu schaffen. Ein Überblick findet sich in \textcite{Li.2021}
+
+
+
+-, automatische Lernstandsüberprüfung? Modellierung von Wissensentwicklung
+
+
 %\cleardoubleoddpage
 \setcounter{page}{1}
 \chapter{Theoretischer Hintergrund}
-\section{Wissensnetze}
-- Was sind Wissensnetze?
-- Wie bauen SuS Wissensnetze auf?
-- Alice Projekt aufgreifen
-\section{Die Unterrichtseinheit}
-Unterrichtseinheit vorstellen
+Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen zum Energiekonzept erlernen sollten: 1) Energie manifestiert sich in verschiedenen Formen, 2) Energie kann zwischen diesen Formen umgewandelt werden, 3) Bei der Umwandlung findet immer eine gewissen Entwertung statt und 4) die Gesamtenergie wird erhalten \parencite{Duit.1986,Neumann.2013,Chen.2014}. Dabei ist die Reihenfolge entscheidend: viele Studien haben bestätigt, dass Lernende zunächst mehrere Energieformen unterscheiden lernen, bevor sie Umwandlung und Entwertung verstehen können. Die Energieerhaltung wird, wenn überhaupt, erst am Ende der Schulkarriere durchdrungen und verstanden \parencite{HerrmannAbell.2018,Neumann.2013,Lee.2010}.\\
+
+\textcite{Neumann.2013} postulieren, dass die Progression über diese vier Stufen am besten als \textit{Knowledge integration}, also Integration von Wissen, aufgefasst werden kann. Nach der \textit{Knowledge Integration Theory (KIT)} von \textcite{Clark.2013} erhalten Lernende ein tiefergehendes Verständnis innerhalb einer Domäne durch erbauen eines komplexen Wissensnetzes. Ein Netz enthält dabei viele einzelne, untereinander vernetzte Bausteine, die sogenannten \textit{Ideas}. Diese Bausteine  unterschiedlichen Typs können Beobachtungen, Modellvorstellungen, Fakten uvm sowohl aus Alltagserfahrungen als auch Schulunterricht sein. Über die Zeit erlernen die SuS neue Ideen und Verknüpfungen, bauen alte Verknüpfungen ab oder restrukturieren ihre bestehende Wissensbasis in ein neues, verbessertes Netz. Außerdem können Verknüpfungen zwischen zwei zunächst disjunkten Netzen entstehen, welche durch fortschreitender Vernüpfung zusammenwachsen können. \textit{KIT} beschreibt außerdem das Phänomen, dass einige Bausteine, sogenannte \textit{Core Ideas}, für die Vernetzung in und über Netze hinweg eine größere Rolle spielen als andere. Außerdem wird beschrieben, dass Fehlvorstellungen in den Wissensnetzen als isolierte Inseln auftreten, in denen zentrale Verknüpfungen fehlen oder wissenschaftlich falsch gezogen wurden. Ziel einer Bildungseinrichtung sollte es also sein, den Lernenden die Konstruktion eines komplexen, Domänen-übergreifenden Wissensnetzes zu ermöglichen. \textit{KIT} beschreibt aber auch den Gegenfall: bei mangelnder Unterstützung entwickeln SuS nur kleine, fragmentierte Wissensinseln, welche nur wenige Bausteine beinhalten. Letzteres deckt sich mit der Beschreibung von \textcite{diSessa.1988}: \textit{Knowledge in pieces}.
+
+
+In den Schulcurricula findet sich Energie zentral entweder als Basiskonzept \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} oder als \textit{Core Idea} \parencite{NationalResearchCouncil.2012} wieder.
+
+- Bedeutung für die Schule erklären, Bogen schlagen zur Leistungsvorhersage. Problem: man kann nicht in den Schädel hineinschauen
+
+- Knowledge Tracing erklären, ,,naiver Ansatz`` mit Mengenüberschneidung vielleicht auch denkbar? 
+
+
+\section{Forschungsfragen}
+
+-Forschungsfragen: 
+	- Wie kann man Wissensentwicklung als Modell auffassen? (Insbesondere mit begrenzten Daten?)
+	- Ist es möglich, Performanz mit diesem Modell vorherzusagen?
+- Vergleich von drei Modellen: Ähnlichkeitsmodell, BKT, DKT
 
 \chapter{Methoden}
+\section{Daten}
+Um die Forschungsfrage sinnvoll bearbeiten zu können, benötigt es im ersten Schritt eine Unterrichtseinheit. Für die Analyse im Rahmen dieser Arbeit wurden Daten des ,,ALICE``-Projekts herangezogen. Unter dem Thema ,,\textbf{A}nalyzing \textbf{L}earning for a more \textbf{I}ndividualized development of \textbf{C}ompetence in mathematics and science \textbf{E}ducation`` wurde eine zehn-wöchige Unterrichtseinheit zum Basiskonzept Energie entwickelt, welche von den Lernenden digital gestützt bearbeitet wurden \parencite{DIPF.2024}. Diese Unterrichtseinheit wurde von 165 Schülern und Schülerinnen aus Norddeutschland bearbeitet. 42\% der Lernenden absolvierten zu dem Zeitpunkt der Datenerhebung die 9. Klassenstufe, 58\% die 10. Stufe. 41.8\% der Lernende besuchten ein Gymnasium, während 29.7\% eine Gemeinschaftsschule ohne Oberstufe und 28.5\% mit Oberstufe besuchten. In einer Selbstauskunft gaben 21\% der Lernenden an, sich dem weiblichen Geschlecht zugehörig zu fühlen, 36\% dem männlichen Geschlecht, 5\% divers und die übrigen 38\% gaben keine Angabe an \parencite{Wyrwich.2025}.\\
+
+Die Daten, welche aus der Bearbeitung der Aufgaben entstanden sind, wurden aufbereitet und mithilfe Python-Bibliotheken pandas und pytorch analysiert \parencite{McKinney.2010, Thepandasdevelopmentteam.2025,Paszke.2019}. Es wurden drei Ansätze zur Modellierung verfolgt: Ein selbstwentwickeltes Modell, welches auf den Koeffizienten nach \textcite{Jaccard.1902} basiert, sowie zwei vielversprechende Algorithmen der in der Literatur als \textit{Knowledge Tracing}-Familie bekannten Algorithmengruppe \parencite{Abdelrahman.2023,Corbett.1995,Piech.2015}
+
+\section{Die Unterrichtseinheit}
+Die Unterrichtseinheit ist für die Sekundarstufe I (9./10. Jahrgang) entwickelt und behandelt die Entwicklung der Energiekompetenz. Über den Verlauf von ca 20 vorbereiteten Unterrichtsstunden werden zentrale Aspekte wie Effizienz, Energietransport und -speicherung vermittelt und diskutiert. Die gesamte Unterrichtseinheit besteht aus drei Untereinheiten, den sogennanten \textit{Lesson-Sets}. Jedes dieser Sets wird in die einzelnen Unterrichtsstunden von jeweilsd 90-180 Minuten gegliedert, in denen eine oder mehrere Aufgaben bearbeitet werden. Diese strukturierte Unterteilung folgt dem Prinzip des ECD4LPA-Frameworks nach \textcite{Kubsch.2022}, welches eine Erweiterung des klassischen ECD-Frameworks darstellt \parencite{Mislevy.2003}. Die gesamte Unterrichtseinheit ist mit einem Prä- und Posttest eingerahmt, dessen Ergebnisse aber nicht für diese Arbeit herangezogen werden.\\
+Grundlage für diese Strukturierung ist zusätzlich die Projektorientierung nach \textcite{Krajcik.2014}, zu der die Orientierung des Unterrichtsflusses an einer sogennanten \textit{Driving Questions} gehört. Diese Leitfrage: ,,Was ist die beste Energieversorgung unserer Schule?" stellt damit das Fundament für mehrere \textit{Sub-Driving Questions}, die die einzelnen \textit{Lesson-Sets} strukturieren und ein phänomenologisches Lernen ermöglichen. Diese \textit{Sub-Driving Questions} lauten: ,,Welche Energieformen benötigen wir in unserer Schule und wie können diese verglichen werden?``, ,, Welche Eigenschaften besitzen Energieformen?`` und ,,Welche Energieformen bieten sich für unsere Schule an?``. Eine Übersicht über diese Strukturierung findet sich in Abbildung \ref{fig:uebersicht_ue}
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/uebersicht_ue.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die Unterrichtseinheit ist rekursiv in kleinere Subeinheiten gegliedert. Nach eine Post-Test bearbeiten die Lernenden drei \textit{Lesson-Sets (LS)}, welche einzelne \textit{Lessons (L)} mit mehreren \textit{Tasks(T)} beinhalten. Die Einheit schließt mit einem Post-Test ab. Die Grafik ist übersetzt entnommen aus \textcite{Wyrwich.2025}}
+	\label{fig:uebersicht_ue}
+	\end{figure}
+
+Über den Verlauf der Unterrichtsstunden werden Aufgaben im Multiple-Choice- oder Freitext-Format im digitalen Arbeitsbuch bearbeitet, welche über die Lernplattform Moodle bereitgestellt werden \parencite{Dougiamas.2003}. Eine Aufgabe verfolgt dabei eine für die Aufgabe einzigartige \textit{Learning Performance (LP)}, welche vollständing (Score 2), teilweise (1) oder gar nicht (0) gezeigt werden kann. Weiter sind in der Aufgabe die Anwendung von wissenschaftlichen Arbeitsweisen, sogennanten \textit{Scientific Practicies} \parencite{Krajcik.2014} sowie die Arbeit in inhaltlichen Domänen, den \textit{Knowledge Elements}, gefordert. Pro \textit{Knowledge Element} oder \textit{Scientific Practice} kann in der Auswertung der Lösungen ein Score von 0-2 ähnlich der \textit{Learning Performance} vergeben werden.
+
+Die genaue Strukturierung sowie die Inhalte der Unterrichtsstunden sind in einem Leitfaden für Lehrkräfte zusammengefasst \parencite{Wyrwich.n.d.}. Für Bewertung der Lösungen der Schüler und Schülerinnen ist für jede Aufgabe ein \textit{Scoring Guide} vorbereitet worden, welcher den Erwartungshorizont für die \textit{Knowledge Elements} sowie \textit{Scientific Practicies} vorgibt.
+
+\section{Simulation}
+Um Vorhersagemodelle sinnvoll und praxisnah evaluieren zu können, wurde ein Simulationsprogramm für die vorliegende Unterrichtseinheit entwickelt. Hierfür wird der Bearbeitungsprozess der Lernenden nachgebildet. Ein Schüler oder eine Schülerin bearbeitet Aufgaben der Anzahl $n$ nacheinander in aufsteigender Reihenfolge. Da nur die Zeitpunkte interessant sind, an denen eine Aufgabe vollständig gelöst wurde, kann der kontinuerliche Zeitstrahl in einige, distinkte Zeitpunkte $t$ geteilt werden. Zum Zeitpuntk $t=1$ ist nur Aufgabe 1 bearbeitet worden<, zum Zeitpunkt $t=2$ Aufgabe 1 und 2 etc. Zum Zeitpunkt $t=n$ wurden folglich alle Aufgaben bearbeitet. Ein Modell soll nun, basierend auf den bereits bearbeiteten Aufgaben, zu jedem Zeitpunkt $t$ vorhersagen können, welche Performanz der Schüler oder die Schülerin zum Zeitpunkt $t=t+1$ (oder sogar für alle Zeitpunkte bis $t=n$) zeigen werden.\\
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/beispiel_sim.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die Lösungen eines simulierten Schülers werden schrittweise übernommen und einem Vorhersagemodell übergeben. Dieses errechnet eine Prognose für zukünftige Aufgaben.}
+	\label{fig:beispiel_sim}
+	\end{figure}
+
+Um dies technisch umzusetzen, wird zufällig ein Datensatz aus den vorliegenden Bearbeitungsdaten herausgezogen und als ,,Sim-Schüler $S$`` hinterlegt. Der ,,Sim-Schüler $S$`` besitzt für jede Aufgabe $a$ eine definierte und gescorte Lösung $S(a)$, im Programm als \textit{ground truth} betitelt, die sich aus den beobachteten Schülerlösungen des Datensatzes ergibt. Die Simulation erfolgt nun schrittweise in sogenannten \textit{steps}, die die distinkten Zeitpunkte $t$ nach Bearbeitung einer Aufgabe $a$ abbilden. Damit gilt $a=t$, wobei $0 \le step \le n$ den aktuellen Zeitschritt beschreibt. Zu einem bestimmten \textit{step} werden die Lösungen $S(0)$ bis $S(t=step)$ der bereits bearbeiteten Aufgaben als \textit{present} gespeichert. Dies simuliert den Fall, dass der ,,Sim-Schüler`` alle Aufgaben bis $t=step$ bearbeitet hat. Basierend auf diesen Aufgabenlösungen wird eine Vorhersage $P(t = step)$, die \textit{predicition}, des Modells errechnet. Die Abweichung zwischen der Vorhersage und der tatsächlich gezeigten Performanz wird als \textit{error} gespeichert und zur Auswertung für jeden \textit{step} getrennt abgespeichert. Dieser Prozess wiederholt sich, bis die Simulation beim \textit{step $ = |groundTruth|$} angekommen ist - in diesem Falle hat der ,,Sim-Schüler`` alle Aufgaben bearbeitet und es kann keine weitere Aufgabe vorhergesagt werden.  \\
+Die Simulation wird für $n = numOfTestStudents$ ,,Sim-Schüler`` durchgeführt und die Ergebnisse gemittelt. Die nun entstandende Liste aus Abweichungen für jeden Zeitpunkt $t$ kann als Kurvendiagramm geplottet und ausgewertet werden.
+
+\begin{algorithm}
+\caption{Simulation}
+\begin{algorithmic}
+	\Function{evaluateModel}{$model, numOfTestStudents$}
+		\State performancePerStep $\gets$ Array der Länge $|\,$groundTruth.columns$|$ mit Nullen
+
+		\For{$n\_std \gets 1$ bis numOfTestStudents}
+			\State groundTruth $=$ loadGroundTruth()
+
+			\For{$stp \gets 1$ bis $|\,$groundTruth.columns$|$}
+				\State present $=$ getCurrentResults()
+				\State prediction $=$ model.predict(present)
+
+				\State error  $=$ scorePredictions(groundTruth, prediction)
+				
+
+				\State performancePerStep[stp] $=$ performancePerStep[stp] + error
+				\State step()
+			\EndFor
+		\EndFor
+
+		\State performancePerStep $=$  performancePerStep / numOfTestStudents
+		\State \Return performancePerStep
+	\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+
+\section{Jaccard-Index-Modell oder IoU}
+
+Das Jaccard-Index-Modell versucht auf Basis von strukturellen Gemeinsamkeiten zwischen den Aufgaben Vorhersagen über zukünftige Leistung zu erstellen. Dafür merkt sich das Modell, welche \textit{Knowledge Elements} ein Lernender bereits zeigen konnte und wie erfolgreich er sie gezeigt hat. Über Zusammenhänge der \textit{KEs} über Aufgaben hinweg kann eine begründete Annahme gemacht werden, zu welchem Ergebnis der Lernende in der folgenden Aufgabe kommt.\\
+Jede Aufgabe $A$ beinhaltet eine Menge $M$ an \textit{Knowledge Elements}, die in dieser Aufgabe gefordert werden. Diese Information kann aus den vorliegendem Datensatz abgeleitet werden: Jeder Lernende erhielt für jedes \textit{Knowledge Elements} jeder Aufgabe einen \textit{Score}, selbst bei fehlerhafter oder fehlender Bearbeitung (\textit{Score} $=0$). Aus einem Datensatz können also für jede Aufgabe $A$ die notwendigen \textit{Knowledge Elements} gezählt und als Menge gespeichert werden. Diese Mengen liegen dem Modell zur weitere Berechnung vor. Zusätzlich wird basierend auf diesen Mengen eine Jaccard-Matrix erstellt. Werden nun zwei Aufgaben $A_1$ und $A_2$ miteinander verglichen, so wird die Überschneidung dieser Mengen mit dem Jaccard-Index bestimmt. Die Jaccard-Matrix enthält nun für jede dieser Kombinationen aus zwei Aufgaben einen Wert für den Jaccard-Index.\\
+
+Während der Simulation wird dem Modell eine Liste \textit{present} an Aufgabenlösungen präsentiert.\footnote{Der Score müsste noch nach KEs aufgeteilt werden} Eine Lösung besteht dabei aus mehreren \textit{KE-Scores}, die für jedes \textit{KE} der Aufgabe einzeln übergeben werden. Das Modell fässt zunächst die einzelnen \textit{Scores} pro \textit{KE} zusammen und ermittelt einen durchschnittlichen Wert, welcher als \textit{mastery} abgespeichert wird. Außerdem erfasst das Modell als \textit{exposure}, wie oft das \textit{KE} bereits vorgekommen ist. \footnote{Hier ist noch ein Fehler im Programm, wie diese Werte nun zusammengerechnet werden sollten.}
+
+\section{Knowledge Tracing}
+ Funktionsweise als Klassifikator erklären
 \chapter{Ergebnisse}
+- Vergleichsgraphen des Jaccard-Modells anführen
+- Tabellen vom BKT und DKT anführen
 \chapter{Diskussion}
-\chapter{Konklusion}
+Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen?
+\chapter{Konklusion und Aussicht}
+Zusammenfassung und Heranführen von Ansätzen, wie die Modellierung verbessert werden kann. Hier Zukunftsvisionen von DKT aufgreifen.
 \chapter{Anhang}
 \printbibliography
 \newpage

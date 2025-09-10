@@ -5,7 +5,7 @@ import ast # for parsing stringified lists
 from pyBKT.models import Model as BKTBase
 
 
-PATH = 'Masterarbeit/data/student_kes.csv'
+PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
 class Model:
 
     def prep(self):
@@ -52,6 +52,82 @@ class JaccardModel(Model):
                 numer = np.dot(weights, values)
                 denom = np.sum(weights)
                 pred = numer / denom if denom > 0 else 0.5
+            predictions.append(pred)
+
+        return pd.DataFrame([predictions], columns=all_tasks)
+
+class newJaccardModel(Model):
+    def __init__(self, lenOfDataset):
+        self.len = lenOfDataset
+        self.df = None
+
+    def prep(self):
+        
+        prep = utils.DataPrepper(PATH)
+        self.df = prep.get_jaccard_matrix()
+        self.task2KEs = prep.get_task2KE_map()
+        
+    def predict(self, present) -> pd.DataFrame:
+        all_tasks = self.df.columns.tolist()
+
+        if present.shape[1] == 0:
+            # No known data yet — return neutral prediction
+            return pd.DataFrame([[0.5] * len(all_tasks)], columns=all_tasks)
+
+        known_tasks = present.columns
+        known_values = present.iloc[0]
+
+
+        ke_scores = {}
+        ke_counts = {}
+
+        # count the occurences
+        for t, val in zip(known_tasks, known_values):
+            for ke in self.task2KEs[t]:
+                ke_scores.setdefault(ke, []).append(val)
+                ke_counts[ke] = ke_counts.get(ke, 0) + 1
+
+        # Aggregate student knowledge per KE
+        ke_mastery = {ke: np.mean(vals) for ke, vals in ke_scores.items()}
+        ke_exposures = ke_counts  # how often each KE was shown
+
+
+        predictions = []
+        for target in all_tasks:
+            # most simple case: the target task is already solved
+            if target in known_tasks:
+                pred = known_values[target]
+            else:
+                # Weighted average using Jaccard similarities
+                # We expect a high Jaccard stands for high regression
+                sims = self.df.loc[known_tasks, target]
+                weights = sims.values
+                values = known_values.values
+
+                # This is the vanilla prediction
+                numer = np.dot(weights, values)
+                denom = np.sum(weights)
+                base_pred = numer / denom if denom > 0 else 0.5
+
+                # Adjust with KE knowledge confidence
+                target_kes = self.task2KEs[target]
+                ke_contribs = []
+                for ke in target_kes: # iterate over each KE needed for target
+                    if ke in ke_mastery: # If KE hasnt been seen, skip it
+
+                        # Confidence weighting (more exposures -> more reliable)
+                        exposure = ke_exposures[ke]
+                        confidence = exposure / (exposure + 2)  # Laplace-style smoothing
+
+                        # blend students mastery of KE with neutral baseline
+                        ke_contribs.append(confidence * ke_mastery[ke] + (1-confidence) * 0.5)
+
+                if ke_contribs:
+                    ke_adjusted = np.mean(ke_contribs)
+                    pred = (0.5 * base_pred + 0.5 * ke_adjusted)  # blend Jaccard & KE signal
+                else:
+                    pred = base_pred
+
             predictions.append(pred)
 
         return pd.DataFrame([predictions], columns=all_tasks)

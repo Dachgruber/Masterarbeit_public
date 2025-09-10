@@ -8,6 +8,9 @@ class DataPrepper:
         self.PATH = path 
         self.df = pd.read_csv(self.PATH)
 
+    def countOccurences(self):
+        print(self.df['sid'].nunique())
+
     # group the table by the task_ids and collect every entry in column of interest in a set
     def group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
         return self.df.groupby('task_id')[column_of_interest].apply(set).reset_index()
@@ -57,6 +60,7 @@ if __name__ == "__main__":
     prep1 = DataPrepper('Masterarbeit/data/student_kes.csv')
     prep2 = DataPrepper('Masterarbeit/data/student_lps.csv')
 
+    prep1.countOccurences()
     # pdf = prep1.get_jaccards('KEs')
     pdf = prep1.get_scores('Score')
     pdf = prep1.get_wide_scores()

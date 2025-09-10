@@ -1,0 +1,3993 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{Abdelrahman.2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=73c1bd826713a5c42d044cafde1d5d32}{%
+           family={Abdelrahman},
+           familyi={A\bibinitperiod},
+           given={Ghodai},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=07a750250bc37c9181998579542af8c2}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Qing},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5063ea3e070aafb9382a13d89b4f1722}{%
+           family={Nunes},
+           familyi={N\bibinitperiod},
+           given={Bernardo},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
+      \strng{fullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{fullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{bibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authorbibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authornamehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
+      \strng{authorfullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authorfullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0360-0300}
+      \field{journaltitle}{ACM Computing Surveys}
+      \field{number}{11}
+      \field{pagination}{page}
+      \field{shortjournal}{ACM Comput. Surv.}
+      \field{title}{Knowledge Tracing: A Survey}
+      \field{volume}{55}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 37}
+      \range{pages}{37}
+      \verb{doi}
+      \verb 10.1145/3569576
+      \endverb
+      \verb{file}
+      \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{CamachoMorles.2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=1434f17af34ca10dc63b2ebf3209b266}{%
+           family={Camacho-Morles},
+           familyi={C\bibinithyphendelim M\bibinitperiod},
+           given={Jesús},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0799d31e1d74e5919e500403d1149593}{%
+           family={Slemp},
+           familyi={S\bibinitperiod},
+           given={Gavin\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3091ca32ef7b0f930e4af4506a5bde9}{%
+           family={Pekrun},
+           familyi={P\bibinitperiod},
+           given={Reinhard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=890e9b9a043b758c585e67225731c374}{%
+           family={Loderer},
+           familyi={L\bibinitperiod},
+           given={Kristina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca029123a0c54895040d24e3de063745}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Hanchao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25cb1ae6c0f5c4474bf7ba389ff083d5}{%
+           family={Oades},
+           familyi={O\bibinitperiod},
+           given={Lindsay\bibnamedelima G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{b5ba4e2ad30a587182be7ed0c6fcef72}
+      \strng{fullhash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{fullhashraw}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{bibnamehash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authorbibnamehash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authornamehash}{b5ba4e2ad30a587182be7ed0c6fcef72}
+      \strng{authorfullhash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authorfullhashraw}{388675c16b05a2f4f76209c296a96e9d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Achievement emotions are emotions linked to academic, work, or sports achievement activities (activity emotions) and their success and failure outcomes (outcome emotions). Recent evidence suggests that achievement emotions are linked to motivational, self-regulatory, and cognitive processes that are crucial for academic success. Despite the importance of these emotions, syntheses of empirical findings investigating their relation with student achievement are scarce. We broadly review the literature on achievement emotions with a focus on activity-related emotions including enjoyment, anger, frustration, and boredom, and their links to educational outcomes with two specific aims: to aggregate all studies and determine how strongly related those emotions are to academic performance, and to examine moderators of those effects. A meta-analytical review was conducted using a systematic database of 68 studies. The 68 studies included 57 independent samples for enjoyment (N = 31,868), 25 for anger (N = 11,153), 9 for frustration (N = 1418), and 66 for boredom (N = 28,410). Results indicated a positive relation between enjoyment of learning and academic performance (\textgreek{r} = .27), whereas the relations were negative for both anger (\textgreek{r} = $-$ .35) and boredom (\textgreek{r} = $-$ .25). For frustration, the relation with performance was near zero (\textgreek{r} = $-$ .02). Moderator tests revealed that relations of activity emotions with academic performance are stronger when (a) students are in secondary school compared with both primary school and college, and (b) the emotions are measured by the Achievement Emotions Questionnaires -- Mathematics (AEQ-M). Theoretical and practical implications are discussed.}
+      \field{issn}{1573-336X}
+      \field{journaltitle}{Educational Psychology Review}
+      \field{note}{PII: 9585}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{shortjournal}{Educ Psychol Rev}
+      \field{title}{Activity Achievement Emotions and Academic Performance: A Meta-analysis}
+      \field{volume}{33}
+      \field{year}{2021}
+      \field{pages}{1051\bibrangedash 1095}
+      \range{pages}{45}
+      \verb{doi}
+      \verb 10.1007/s10648-020-09585-3
+      \endverb
+      \verb{file}
+      \verb Camacho-Morles, Slemp et al. 2021 - Activity Achievement Emotions and Academic:Attachments/Camacho-Morles, Slemp et al. 2021 - Activity Achievement Emotions and Academic.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10648-020-09585-3
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10648-020-09585-3
+      \endverb
+    \endentry
+    \entry{Chabalengula.2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=34f1c1371a19bf6f07a9b9c7f3c6d873}{%
+           family={Chabalengula},
+           familyi={C\bibinitperiod},
+           given={Vivien\bibnamedelima Mweene},
+           giveni={V\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68681adcf894cc79ec0196f086710acf}{%
+           family={Sanders},
+           familyi={S\bibinitperiod},
+           given={Martie},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd58e2ef92fe1cf7f0ea5c6af9ef3ac1}{%
+           family={Mumba},
+           familyi={M\bibinitperiod},
+           given={Frackson},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1dbc38b734d1971a2f74adb8b47743cc}
+      \strng{fullhash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{fullhashraw}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{bibnamehash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authorbibnamehash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authornamehash}{1dbc38b734d1971a2f74adb8b47743cc}
+      \strng{authorfullhash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authorfullhashraw}{457c7ce65c6592a3f68349d6516f5d6c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This study diagnosed the understanding about energy and biological-context energy concepts held by 90 first-year South African university biology... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1571-0068}
+      \field{journaltitle}{International Journal of Science and Mathematics Education}
+      \field{note}{PII: 9291}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{Int J of Sci and Math Educ}
+      \field{title}{DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY AND ITS RELATED CONCEPTS IN BIOLOGICAL CONTEXT}
+      \field{volume}{10}
+      \field{year}{2012}
+      \field{pages}{241\bibrangedash 266}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/s10763-011-9291-2
+      \endverb
+      \verb{file}
+      \verb Chabalengula, Sanders et al. 2012 - DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY:Attachments/Chabalengula, Sanders et al. 2012 - DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/225687768_Diagnosing_students%27_understanding_of_energy_and_its_related_concepts_in_biological_context
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/225687768_Diagnosing_students%27_understanding_of_energy_and_its_related_concepts_in_biological_context
+      \endverb
+    \endentry
+    \entry{Chen.2014}{book}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=0b055ba1516efce3a76a9f949a279a70}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c5c3e89115c935435ea97b2d698ff08}{%
+           family={Eisenkraft},
+           familyi={E\bibinitperiod},
+           given={Arthur},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0de5e1686d879891995a20458ffb5245}{%
+           family={Nordine},
+           familyi={N\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb4cbcf9e0d9d4579f50ac5e902d8901}{%
+           family={Scheff},
+           familyi={S\bibinitperiod},
+           given={Allison},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{f26d0d98e1f8fa306a60f807e8f6212f}
+      \strng{fullhash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{fullhashraw}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{bibnamehash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authorbibnamehash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authornamehash}{f26d0d98e1f8fa306a60f807e8f6212f}
+      \strng{authorfullhash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authorfullhashraw}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-319-05016-4}
+      \field{title}{Teaching and Learning of Energy in K -- 12 Education}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.1007/978-3-319-05017-1
+      \endverb
+    \endentry
+    \entry{Clark.2013}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8283a86bc783c55149882175fdd9ac6d}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={Douglas\bibnamedelima B.},
+           giveni={D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a128ff98dd04dc98a1bdfcd1e1791cf}{%
+           family={Linn},
+           familyi={L\bibinitperiod},
+           given={Marcia\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{fullhash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{fullhashraw}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{bibnamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorbibnamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authornamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorfullhash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorfullhashraw}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This chapter highlights the knowledge integration perspective and its implications for education in light of connections to other research on... | Find, read and cite all the research you need on ResearchGate}
+      \field{bookpagination}{page}
+      \field{booktitle}{Handbook of Research on Conceptual Change}
+      \field{isbn}{9780203154472}
+      \field{title}{The Knowledge Integration Perspective: Connections Across Research and Education}
+      \field{year}{2013}
+      \field{pages}{520\bibrangedash 538}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.4324/9780203154472
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
+      \endverb
+    \endentry
+    \entry{Corbett.1995}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1544e910255b6271f1063066e9c13c17}{%
+           family={Corbett},
+           familyi={C\bibinitperiod},
+           given={Albert\bibnamedelima T.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a26a1c29e402f0e1cace7046bf4f05a5}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={John\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{fullhash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{fullhashraw}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{bibnamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorbibnamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authornamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorfullhash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorfullhashraw}{1be0243b0cafec40411c13fdb94dae2c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper describes an effort to model students' changing knowledge state during skill acquisition. Students in this research are learning to write short programs with the ACT Programming Tutor (APT). APT is constructed around a production rule cognitive model of programming knowledge, called theideal student model. This model allows the tutor to solve exercises along with the student and provide assistance as necessary. As the student works, the tutor also maintains an estimate of the probability that the student has learned each of the rules in the ideal model, in a process calledknowledge tracing. The tutor presents an individualized sequence of exercises to the student based on these probability estimates until the student has `mastered' each rule. The programming tutor, cognitive model and learning and performance assumptions are described. A series of studies is reviewed that examine the empirical validity of knowledge tracing and has led to modifications in the process. Currently the model is quite successful in predicting test performance. Further modifications in the modeling process are discussed that may improve performance levels.}
+      \field{issn}{1573-1391}
+      \field{journaltitle}{User Modeling and User-Adapted Interaction}
+      \field{note}{PII: BF01099821}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{shortjournal}{User Model User-Adap Inter}
+      \field{title}{Knowledge tracing: Modeling the acquisition of procedural knowledge}
+      \field{volume}{4}
+      \field{year}{1995}
+      \field{pages}{253\bibrangedash 278}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01099821
+      \endverb
+      \verb{file}
+      \verb Corbett, Anderson 1995 - Knowledge tracing:Attachments/Corbett, Anderson 1995 - Knowledge tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/BF01099821
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/BF01099821
+      \endverb
+    \endentry
+    \entry{DeWaters.2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a301ae975bbfbefdfecbb31b42f8f3ee}{%
+           family={DeWaters},
+           familyi={D\bibinitperiod},
+           given={Jan\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6daa04e9f2216ee0fc4422c39c6bc89b}{%
+           family={Powers},
+           familyi={P\bibinitperiod},
+           given={Susan\bibnamedelima E.},
+           giveni={S\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{fullhash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{fullhashraw}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{bibnamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorbibnamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authornamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorfullhash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorfullhashraw}{5703ef4614260c2b3164234da55f5ab0}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Energy literacy, which encompasses broad content knowledge as well as affective and behavioral characteristics, will empower people to make appropriate energy-related choices and embrace changes in the way we harness and consume energy. Energy literacy was measured with a written questionnaire completed by 3708 secondary students in New York State, USA. Results indicate that students are concerned about energy problems (affective subscale mean 73{\%} of the maximum attainable score), yet relatively low cognitive (42{\%} correct) and behavioral (65{\%} of the maximum) scores suggest that students may lack the knowledge and skills they need to effectively contribute toward solutions. High school (HS) students scored significantly better than middle school (MS) students on the cognitive subscale; gains were greatest on topics included in NY State educational standards, and less on topics related to ``practical'' energy knowledge such as ways to save energy. Despite knowledge gains, there was a significant drop in energy conservation behavior between the MS and HS students. Intercorrelations between groups of questions indicate energy-related behaviors are more strongly related to affect than to knowledge. These findings underscore the need for education that improves energy literacy by impacting student attitudes, values and behaviors, as well as broad content knowledge.}
+      \field{issn}{0301-4215}
+      \field{journaltitle}{Energy Policy}
+      \field{note}{PII: S0301421511000073}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{title}{Energy literacy of secondary students in New York State (USA): A measure of knowledge, affect, and behavior}
+      \field{volume}{39}
+      \field{year}{2011}
+      \field{pages}{1699\bibrangedash 1710}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.enpol.2010.12.049
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0301421511000073
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0301421511000073
+      \endverb
+    \endentry
+    \entry{DIPF.2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=450ae2d825150b08e3250c7b30799eb1}{%
+           family={DIPF},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{fullhash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{fullhashraw}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{bibnamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorbibnamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authornamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorfullhash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorfullhashraw}{450ae2d825150b08e3250c7b30799eb1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{subtitle}{Leibniz-Institut für Bildungsforschung und Bildungsinformation}
+      \field{title}{ALICE -- Analyzing Learning for Individualized Competence Development in Mathematics and Science Education}
+      \field{urlday}{2}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.dipf.de/de/forschung/projekte/analyzing-learning-for-individualized-competence-development-in-mathematics-and-science-education#1
+      \endverb
+      \verb{url}
+      \verb https://www.dipf.de/de/forschung/projekte/analyzing-learning-for-individualized-competence-development-in-mathematics-and-science-education#1
+      \endverb
+    \endentry
+    \entry{diSessa.1988}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a04180e8a28aeb853a34fc7b344474cf}{%
+           family={diSessa},
+           familyi={d\bibinitperiod},
+           given={Andrea\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Psychology Press}%
+      }
+      \strng{namehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{fullhash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{fullhashraw}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{bibnamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorbibnamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authornamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorfullhash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorfullhashraw}{a04180e8a28aeb853a34fc7b344474cf}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Nobody thinks clearly, no matter what they pretend. Thinking's a dizzy business, a matter of catching as many of those foggy glimpses as you can and fitting}
+      \field{bookpagination}{page}
+      \field{booktitle}{Constructivism in the Computer Age}
+      \field{edition}{1}
+      \field{title}{Knowledge in Pieces}
+      \field{year}{1988}
+      \field{pages}{49\bibrangedash 70}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.4324/9780203771242-6
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9780203771242-6/knowledge-pieces-andrea-disessa
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9780203771242-6/knowledge-pieces-andrea-disessa
+      \endverb
+    \endentry
+    \entry{Dougiamas.2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8add1c695ce4324dcb5aacee15c5b439}{%
+           family={Dougiamas},
+           familyi={D\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a26e9d9486ab50f4f11328a630eb83b3}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Association for the Advancement of Computing in Education (AACE)}%
+      }
+      \strng{namehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{fullhash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{fullhashraw}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{bibnamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorbibnamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authornamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorfullhash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorfullhashraw}{860ecc710ff1ab7d0f2de1183628bf02}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{eventtitle}{EdMedia}
+      \field{isbn}{978-1-880094-48-8}
+      \field{title}{Moodle: Using Learning Communities to Create an Open Source Course Management System}
+      \field{year}{2003}
+      \field{pages}{171\bibrangedash 178}
+      \range{pages}{8}
+      \verb{file}
+      \verb Dougiamas, Taylor 2003 - Moodle Using Learning Communities:Attachments/Dougiamas, Taylor 2003 - Moodle Using Learning Communities.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.learntechlib.org/primary/p/13739/
+      \endverb
+      \verb{url}
+      \verb https://www.learntechlib.org/primary/p/13739/
+      \endverb
+    \endentry
+    \entry{Duit.1986}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d2fe7c44c2a618e5e1c9cef6a528bb63}{%
+           family={Duit},
+           familyi={D\bibinitperiod},
+           given={Reinders},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \list{organization}{1}{%
+        {Universität Kiel}%
+      }
+      \list{publisher}{1}{%
+        {Institut für die Pädagogik der Naturwissenschaften an der Universität Kiel}%
+      }
+      \strng{namehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{fullhash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{fullhashraw}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{bibnamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorbibnamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authornamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorfullhash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorfullhashraw}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{3890880037}
+      \field{pagetotal}{xii, 313}
+      \field{title}{Der Energiebegriff im Physikunterricht}
+      \field{year}{1986}
+    \endentry
+    \entry{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022}{book}{}{}
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \list{organization}{1}{%
+        {Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein}%
+      }
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{edition}{3. überarbeitete Auflage}
+      \field{subtitle}{Allgemein bildende Schulen, Sekundarstufe I, Sekundarstufe II}
+      \field{title}{Fachanforderungen Physik}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
+      \endverb
+      \verb{url}
+      \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
+      \endverb
+    \endentry
+    \entry{HerrmannAbell.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9ee46c61e3d675114278ce1df5eb5c48}{%
+           family={Herrmann--Abell},
+           familyi={H\bibinithyphendelim \bibinithyphendelim A\bibinitperiod},
+           given={Cari\bibnamedelima F.},
+           giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=10e1fa68c6260e1f60580f6ab9d71624}{%
+           family={DeBoer},
+           familyi={D\bibinitperiod},
+           given={George\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{fullhash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{fullhashraw}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{bibnamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorbibnamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authornamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorfullhash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorfullhashraw}{8f32fcbddf24c45a39199a0e31b985d2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Request PDF | Investigating a learning progression for energy ideas from upper elementary through high school: LEARNING PROGRESSION FOR ENERGY IDEAS | This study tests a hypothesized learning progression for the concept of energy. It looks at 14 specific ideas under the categories of (i) Energy... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{shortjournal}{J Res Sci Teach}
+      \field{title}{Investigating a learning progression for energy ideas from upper elementary through high school}
+      \field{volume}{55}
+      \field{year}{2018}
+      \field{pages}{68\bibrangedash 93}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1002/tea.21411
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/318249478_Investigating_a_learning_progression_for_energy_ideas_from_upper_elementary_through_high_school_LEARNING_PROGRESSION_FOR_ENERGY_IDEAS
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/318249478_Investigating_a_learning_progression_for_energy_ideas_from_upper_elementary_through_high_school_LEARNING_PROGRESSION_FOR_ENERGY_IDEAS
+      \endverb
+    \endentry
+    \entry{Jaccard.1902}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c4a98c7a2913792b5501ecdcb067315d}{%
+           family={Jaccard},
+           familyi={J\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{bibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorbibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authornamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Lois de distribution florale dans la zone alpine}
+      \field{year}{1902}
+      \verb{doi}
+      \verb 10.5169/SEALS-266762
+      \endverb
+      \verb{file}
+      \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Krajcik.2014}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6187a16ad41267fc6f73e7bce5d189}{%
+           family={Shin},
+           familyi={S\bibinitperiod},
+           given={Namsoo},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=44563e21b035e455226560722e025ded}{%
+           family={Sawyer},
+           familyi={S\bibinitperiod},
+           given={R.Keith},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{fullhash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{fullhashraw}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{bibnamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorbibnamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authornamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorfullhash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorfullhashraw}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{editorbibnamehash}{44563e21b035e455226560722e025ded}
+      \strng{editornamehash}{44563e21b035e455226560722e025ded}
+      \strng{editorfullhash}{44563e21b035e455226560722e025ded}
+      \strng{editorfullhashraw}{44563e21b035e455226560722e025ded}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The Cambridge Handbook of the Learning Sciences - November 2014}
+      \field{bookpagination}{page}
+      \field{booktitle}{The Cambridge Handbook of the Learning Sciences}
+      \field{title}{Project-Based Learning}
+      \field{year}{2014}
+      \field{pages}{275\bibrangedash 297}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/CBO9781139519526.018
+      \endverb
+    \endentry
+    \entry{Kubsch.2019}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0de5e1686d879891995a20458ffb5245}{%
+           family={Nordine},
+           familyi={N\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{fullhashraw}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{bibnamehash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authorbibnamehash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authorfullhashraw}{944cccdfadc96e7424ab1ecc178e5027}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Modern science standards emphasize knowledge-in-use, i.e., connecting scientific practices with content. For knowledge to become usable in... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1305-8215}
+      \field{journaltitle}{Eurasia Journal of Mathematics, Science and Technology Education}
+      \field{note}{PII: 7688}
+      \field{number}{8}
+      \field{shortjournal}{EURASIA J MATH SCI T}
+      \field{title}{Probing the Relation between Students' Integrated Knowledge and Knowledge-in-Use about Energy using Network Analysis}
+      \field{volume}{15}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.29333/ejmste/104404
+      \endverb
+      \verb{file}
+      \verb Kubsch, Nordine et al. 2019 - Probing the Relation between Students':Attachments/Kubsch, Nordine et al. 2019 - Probing the Relation between Students'.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/332313147_Probing_the_Relation_between_Students'_Integrated_Knowledge_and_Knowledge-in-Use_about_Energy_using_Network_Analysis
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/332313147_Probing_the_Relation_between_Students'_Integrated_Knowledge_and_Knowledge-in-Use_about_Energy_using_Network_Analysis
+      \endverb
+    \endentry
+    \entry{Kubsch.2022}{article}{}{}
+      \name{author}{12}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46728aaf43e1b20a593481f59526bbe1}{%
+           family={Czinczel},
+           familyi={C\bibinitperiod},
+           given={Berrit},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=334766c5f010e46a18af355a08be55f0}{%
+           family={Lossjew},
+           familyi={L\bibinitperiod},
+           given={Jannik},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac29084a2f172c00bb6dd9cbd8a8ee4f}{%
+           family={Bednorz},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
+           family={Bernholt},
+           familyi={B\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=783b3a37a161e215c46685ac909c42a0}{%
+           family={Fiedler},
+           familyi={F\bibinitperiod},
+           given={Daniela},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=12cd877ad99d5ef6e44229a7a401048c}{%
+           family={Strau{ß}},
+           familyi={S\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c662d6146a8af32c55f7d3be31a311b}{%
+           family={Cress},
+           familyi={C\bibinitperiod},
+           given={Ulrike},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcd16bd09f5a72ad96d43ca7d776b2ab}{%
+           family={Rummel},
+           familyi={R\bibinitperiod},
+           given={Nikol},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{fullhashraw}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{bibnamehash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authorbibnamehash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authorfullhashraw}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Education}
+      \field{shortjournal}{Front. Educ.}
+      \field{title}{Toward learning progression analytics --- Developing learning environments for the automated analysis of learning using evidence centered design}
+      \field{volume}{7}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.3389/feduc.2022.981910
+      \endverb
+      \verb{file}
+      \verb Kubsch, Czinczel et al. 2022 - Toward learning progression analytics:Attachments/Kubsch, Czinczel et al. 2022 - Toward learning progression analytics.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Lee.2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=dc4f275f7792a960234602fc2220e230}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Hee--Sun},
+           giveni={H\bibinithyphendelim \bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f123a96177981faaca63301f2445c679}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Ou\bibnamedelima Lydia},
+           giveni={O\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{fullhash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{fullhashraw}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{bibnamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorbibnamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authornamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorfullhash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorfullhashraw}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We use a construct-based assessment approach to measure learning progression of energy concepts across physical, life, and earth science contexts in middle school grades. We model the knowledge integ...}
+      \field{issn}{1098-237X}
+      \field{journaltitle}{Science Education}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{Assessing learning progression of energy concepts across middle school grades: The knowledge integration perspective}
+      \field{volume}{94}
+      \field{year}{2010}
+      \field{pages}{665\bibrangedash 688}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1002/sce.20382
+      \endverb
+      \verb{file}
+      \verb Lee, Liu 2010 - Assessing learning progression of energy:Attachments/Lee, Liu 2010 - Assessing learning progression of energy.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/sce.20382
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/sce.20382
+      \endverb
+    \endentry
+    \entry{Li.2021}{inbook}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=fb8d9c08414e4767696f84f7f34e86be}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Sen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2b11509d294f133049280048e06be71}{%
+           family={Tong},
+           familyi={T\bibinitperiod},
+           given={Ying},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77ce481e9930f4f218b3e406330582f5}{%
+           family={Tembo},
+           familyi={T\bibinitperiod},
+           given={Simbarashe},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1db43f4453a7cf35c7d20f00f27d093c}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Baozhu},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Singapore}%
+      }
+      \strng{namehash}{5903fc8d41d46c70bd6904dda013f4f7}
+      \strng{fullhash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{fullhashraw}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{bibnamehash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authorbibnamehash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authornamehash}{5903fc8d41d46c70bd6904dda013f4f7}
+      \strng{authorfullhash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authorfullhashraw}{2d1e95a246ca3233dec60ebf3916c53f}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{An intelligent tutoring system is an adaptive support system that uses artificial intelligenceArtificial Intelligence to allow computers to act as virtual tutors to impart knowledge to learners. How to better realize the application of artificial...}
+      \field{bookpagination}{page}
+      \field{booktitle}{Artificial Intelligence in Education and Teaching Assessment}
+      \field{isbn}{978-981-16-6502-8}
+      \field{title}{Overview of Intelligent Tutoring System}
+      \field{year}{2021}
+      \field{pages}{281\bibrangedash 291}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/978-981-16-6502-8_25
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-981-16-6502-8_25?fromPaywallRec=true
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-981-16-6502-8_25?fromPaywallRec=true
+      \endverb
+    \endentry
+    \entry{Liu.2015}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=f123a96177981faaca63301f2445c679}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Ou\bibnamedelima Lydia},
+           giveni={O\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc1be3cd4642bf80531841a465d56924}{%
+           family={Ryoo},
+           familyi={R\bibinitperiod},
+           given={Kihyun},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a128ff98dd04dc98a1bdfcd1e1791cf}{%
+           family={Linn},
+           familyi={L\bibinitperiod},
+           given={Marcia\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=94c9126e3e91d02a8d81bd2384fe5311}{%
+           family={Sato},
+           familyi={S\bibinitperiod},
+           given={Elissa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28c3c35a189d7bef03eeefdb86830ff6}{%
+           family={Svihla},
+           familyi={S\bibinitperiod},
+           given={Vanessa},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5b7131f42b2fc8c89363beae76d7a291}
+      \strng{fullhash}{36f06328b05f5e2aaab262de42812537}
+      \strng{fullhashraw}{36f06328b05f5e2aaab262de42812537}
+      \strng{bibnamehash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authorbibnamehash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authornamehash}{5b7131f42b2fc8c89363beae76d7a291}
+      \strng{authorfullhash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authorfullhashraw}{36f06328b05f5e2aaab262de42812537}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This article is about resettled Afghan Hazaras in Australia, many of whom are currently undergoing a complex process of transition (from... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{0950-0693}
+      \field{journaltitle}{International Journal of Science Education}
+      \field{number}{7}
+      \field{pagination}{page}
+      \field{title}{Measuring Knowledge Integration Learning of Energy Topics: A two-year longitudinal study}
+      \field{volume}{37}
+      \field{year}{2015}
+      \field{pages}{1044\bibrangedash 1066}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1080/09500693.2015.1016470
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
+      \endverb
+    \endentry
+    \entry{Martins.2020}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8b037d9a04e738139509ad94a1af06a1}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Ana},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fd0240ac94727fdf33a466ac26e0842}{%
+           family={Madaleno},
+           familyi={M\bibinitperiod},
+           given={Mara},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b31237c06e17ef33fd0617a07d44392f}{%
+           family={Dias},
+           familyi={D\bibinitperiod},
+           given={Marta\bibnamedelima Ferreira},
+           giveni={M\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e4598af3d14706add5e097ba07e2268f}
+      \strng{fullhash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{fullhashraw}{46b27855442aa30cc1ace68672c6546b}
+      \strng{bibnamehash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authorbibnamehash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authornamehash}{e4598af3d14706add5e097ba07e2268f}
+      \strng{authorfullhash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authorfullhashraw}{46b27855442aa30cc1ace68672c6546b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Viewed as an essential tool, which sensitizes citizens to create sustainable energy consumption habits, energy literacy has attained a growing interest among researchers and policy makers in recent years. Energy literacy encompasses not only the cognitive domain, but also the affective and behavioral characteristics, enabling citizens to make appropriate decisions regarding energy. Considering its relevance, several studies have been carried out on this topic. In this paper, we seek to gather the main contributions of the existing literature on the subject, in order to concentrate and organize them. Most of the existent research seeks to assess the levels of literacy of the population, in the three dimensions -- knowledge, affectivity and behavior --, to perceive the relationships between them, and which factors influence literacy levels. Recently another concept has emerged that relates energy literacy to financial literacy. Conciliating these two views, we present a proposal for a more comprehensive assessment of energy literacy levels, which includes the evaluation of financial and energy knowledge, without neglecting the evaluation of attitudes and behavior. This study will provide useful pointers to researchers and policy makers.}
+      \field{issn}{2352-4847}
+      \field{journaltitle}{Energy Reports}
+      \field{note}{PII: S2352484719305244}
+      \field{pagination}{page}
+      \field{title}{Energy literacy: What is out there to know?}
+      \field{volume}{6}
+      \field{year}{2020}
+      \field{pages}{454\bibrangedash 459}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.egyr.2019.09.007
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2352484719305244
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2352484719305244
+      \endverb
+    \endentry
+    \entry{McKinney.2010}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=27ca77940a5e8c07c5d89d0f3fb11d75}{%
+           family={McKinney},
+           familyi={M\bibinitperiod},
+           given={Wes},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {SciPy}%
+      }
+      \strng{namehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{bibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorbibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authornamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{eventtitle}{Python in Science Conference}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{series}{Proceedings of the Python in Science Conference}
+      \field{title}{Data Structures for Statistical Computing in Python}
+      \field{venue}{Austin, Texas}
+      \field{year}{2010}
+      \field{pages}{56\bibrangedash 61}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.25080/Majora-92bf1922-00a
+      \endverb
+      \warn{\item article entry 'McKinney.2010' (masterarbeit_references.bib): Invalid format 'June 28 - July 3 2010' of date field 'eventdate' - ignoring}
+    \endentry
+    \entry{MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cb536cc06bf3d45e2682a47eef2441ce}{%
+           family={{Ministeriums für Bildung und Wissenschaft des Landes Schleswig-Holstein}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{fullhash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{fullhashraw}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{bibnamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorbibnamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authornamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorfullhash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorfullhashraw}{cb536cc06bf3d45e2682a47eef2441ce}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{24}
+      \field{month}{1}
+      \field{title}{Schleswig-Holsteinisches Schulgesetz - {§}4 Abs. 3 Satz 4}
+      \field{titleaddon}{SchulG}
+      \field{year}{2007}
+      \field{dateera}{ce}
+      \warn{\item Overwriting field 'year' with year value from field 'date' for entry 'MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007'}
+    \endentry
+    \entry{Mislevy.2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2221e65c1b6ae8357aa55b4682e2f0fe}{%
+           family={Mislevy},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16b8c10727252183084fa165f2a25f9e}{%
+           family={Almond},
+           familyi={A\bibinitperiod},
+           given={Russell\bibnamedelima G.},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=890b85cc8dc3156d3c67cf235d27aead}{%
+           family={Lukas},
+           familyi={L\bibinitperiod},
+           given={Janice\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8df9967e474140eb1d995dd2d9544cbf}
+      \strng{fullhash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{fullhashraw}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{bibnamehash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authorbibnamehash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authornamehash}{8df9967e474140eb1d995dd2d9544cbf}
+      \strng{authorfullhash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authorfullhashraw}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2330-8516}
+      \field{journaltitle}{ETS Research Report Series}
+      \field{number}{1}
+      \field{title}{A brief introduction to evidence-centered design}
+      \field{volume}{2003}
+      \field{year}{2003}
+      \verb{doi}
+      \verb 10.1002/j.2333-8504.2003.tb01908.x
+      \endverb
+      \verb{file}
+      \verb Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED:Attachments/Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{NationalResearchCouncil.2012}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=542dbf807c6825455f75670116436ebd}{%
+           family={{National Research Council}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington D.C.}%
+      }
+      \list{publisher}{1}{%
+        {The National Academies Press}%
+      }
+      \strng{namehash}{542dbf807c6825455f75670116436ebd}
+      \strng{fullhash}{542dbf807c6825455f75670116436ebd}
+      \strng{fullhashraw}{542dbf807c6825455f75670116436ebd}
+      \strng{bibnamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorbibnamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authornamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorfullhash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorfullhashraw}{542dbf807c6825455f75670116436ebd}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Read online, download a free PDF, or order a copy in print or as an eBook.}
+      \field{isbn}{978-0-309-21742-2}
+      \field{pagetotal}{xiv, 385 pages ;}
+      \field{subtitle}{Practices, crosscutting concepts, and core ideas}
+      \field{title}{A framework for K-12 science education}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.17226/13165
+      \endverb
+      \verb{urlraw}
+      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
+      \endverb
+      \verb{url}
+      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
+      \endverb
+    \endentry
+    \entry{Neumann.2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee5b4b10288e8b589cde6401b48a3e49}{%
+           family={Viering},
+           familyi={V\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc147eb161a5d20d7e53d5fc1bafd757}{%
+           family={Boone},
+           familyi={B\bibinitperiod},
+           given={William\bibnamedelima J.},
+           giveni={W\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c40227b2dc4f9a6bff396ddaa96b697d}{%
+           family={Fischer},
+           familyi={F\bibinitperiod},
+           given={Hans\bibnamedelima E.},
+           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{e11f148dc6164eb77229033aed40b980}
+      \strng{fullhash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{fullhashraw}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{bibnamehash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authorbibnamehash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authornamehash}{e11f148dc6164eb77229033aed40b980}
+      \strng{authorfullhash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authorfullhashraw}{3351749a8f1e601f2f1a29a85d63fa39}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This article presents an empirical study on an initial learning progression of energy, a concept of central importance to the understanding of science. Learning progressions have been suggested as on...}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{J Res Sci Teach}
+      \field{title}{Towards a learning progression of energy}
+      \field{volume}{50}
+      \field{year}{2013}
+      \field{pages}{162\bibrangedash 188}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1002/tea.21061
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+    \endentry
+    \entry{Paszke.2019}{article}{}{}
+      \name{author}{21}{}{%
+        {{un=0,uniquepart=base,hash=56bf0b340039cf8594436a624ff548a9}{%
+           family={Paszke},
+           familyi={P\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4ba5062e5919c814aceec188d54c01f2}{%
+           family={Gross},
+           familyi={G\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5dfae4582081d649e3a0d5342050016}{%
+           family={Massa},
+           familyi={M\bibinitperiod},
+           given={Francisco},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5815e1692fa2d0c1f44eecf509bd7c4}{%
+           family={Lerer},
+           familyi={L\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b75383e6b48c8360c7a60031424c85cf}{%
+           family={Bradbury},
+           familyi={B\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f897ed422c34d95af2e22778dfc2607e}{%
+           family={Chanan},
+           familyi={C\bibinitperiod},
+           given={Gregory},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=046269e070246feb6f394141db80ed87}{%
+           family={Killeen},
+           familyi={K\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c40352c194e60a3ef458ee7e8685afb5}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Zeming},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e45f49ec618e619efad90c8e8a61f0c}{%
+           family={Gimelshein},
+           familyi={G\bibinitperiod},
+           given={Natalia},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f65a80959d520337ae99a0798515036c}{%
+           family={Antiga},
+           familyi={A\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=954cf7680b6ce14813973eccdca3c4bc}{%
+           family={Desmaison},
+           familyi={D\bibinitperiod},
+           given={Alban},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c1b8f8db68d6667b9f2f9a9a3567721b}{%
+           family={Kopf},
+           familyi={K\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b9e701339e56fd0b171145b08288a1b7}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f9535be511fd2fa346093e63b8e61a0}{%
+           family={DeVito},
+           familyi={D\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d814afaa50b9e22ab92cc9f8f9a9e43a}{%
+           family={Raison},
+           familyi={R\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3feeeebee8583ecc208f7fb3e0a55068}{%
+           family={Tejani},
+           familyi={T\bibinitperiod},
+           given={Alykhan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e18536d5cb7543731fbf2ca1a4908732}{%
+           family={Chilamkurthy},
+           familyi={C\bibinitperiod},
+           given={Sasank},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a0b028c6b85c46f368317d0c5bfe3a0}{%
+           family={Steiner},
+           familyi={S\bibinitperiod},
+           given={Benoit},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=998a001f16bb57c079c1d5afb1cb02c8}{%
+           family={Fang},
+           familyi={F\bibinitperiod},
+           given={Lu},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f19c633bbfb847db6a0e71d3659eacd}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Junjie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ef51a0906e47d2b4472c4e714ed598f}{%
+           family={Chintala},
+           familyi={C\bibinitperiod},
+           given={Soumith},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{724e74fc18651eb78eb82fbcd1d9dfb1}
+      \strng{fullhash}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{fullhashraw}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{bibnamehash}{d70fe5a0f7d0ab2f3539cdbb2a6cbebd}
+      \strng{authorbibnamehash}{d70fe5a0f7d0ab2f3539cdbb2a6cbebd}
+      \strng{authornamehash}{724e74fc18651eb78eb82fbcd1d9dfb1}
+      \strng{authorfullhash}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{authorfullhashraw}{ba1e2da270d08cb8de2856498a028fed}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Advances in Neural Information Processing Systems}
+      \field{title}{PyTorch: An Imperative Style, High-Performance Deep Learning Library}
+      \field{volume}{32}
+      \field{year}{2019}
+      \verb{file}
+      \verb Paszke, Gross et al. 2019 - PyTorch An Imperative Style:Attachments/Paszke, Gross et al. 2019 - PyTorch An Imperative Style.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Piech.2015}{misc}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=329b34d0a2be175814c185a16c2314fc}{%
+           family={Piech},
+           familyi={P\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8acf3ed5a3e96c52f04f3ba372afd42e}{%
+           family={Spencer},
+           familyi={S\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2472734a998686dff10960f16dd12e9}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05b3e391388084df874ede60f2210c12}{%
+           family={Ganguli},
+           familyi={G\bibinitperiod},
+           given={Surya},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03d7c039edad82103bc272d037128f69}{%
+           family={Sahami},
+           familyi={S\bibinitperiod},
+           given={Mehran},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d4e5ccdf2edc6a547ab14d5b0113a71}{%
+           family={Guibas},
+           familyi={G\bibinitperiod},
+           given={Leonidas},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=529bdf392a3471f000ce33ec88c41bd5}{%
+           family={Sohl-Dickstein},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={Jascha},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ae6f6d4d247cbddc7e4c2259d4ef2ded}
+      \strng{fullhash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{fullhashraw}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{bibnamehash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authorbibnamehash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authornamehash}{ae6f6d4d247cbddc7e4c2259d4ef2ded}
+      \strng{authorfullhash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authorfullhashraw}{fb1e5ade32feb299c17fb5e25834c463}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing---where a machine models the knowledge of a student as they interact with coursework---is a well established problem in computer supported education. Though effectively modeling student knowledge would have high educational impact, the task has many inherent challenges. In this paper we explore the utility of using Recurrent Neural Networks (RNNs) to model student learning. The RNN family of models have important advantages over previous methods in that they do not require the explicit encoding of human domain knowledge, and can capture more complex representations of student knowledge. Using neural networks results in substantial improvements in prediction performance on a range of knowledge tracing datasets. Moreover the learned model can be used for intelligent curriculum design and allows straightforward interpretation and discovery of structure in student tasks. These results suggest a promising new line of research for knowledge tracing and an exemplary application task for RNNs.}
+      \field{title}{Deep Knowledge Tracing}
+      \field{year}{2015}
+      \verb{file}
+      \verb Piech, Spencer et al. 19 06 2015 - Deep Knowledge Tracing:Attachments/Piech, Spencer et al. 19 06 2015 - Deep Knowledge Tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+    \endentry
+    \entry{RavitGolanDuncan.2018}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c54a83765069fef72a5dfe82835a439b}{%
+           family={{Ravit Golan Duncan}},
+           familyi={R\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=af04b6728e97c8f499180a4624296744}{%
+           family={{Ann E. Rivet}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{fullhash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{fullhashraw}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{bibnamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorbibnamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authornamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorfullhash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorfullhashraw}{d8bf325053e2fc030b0711b791734fa8}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Learning progressions (LPs) are hypothetical models of learning developed with the aim of informing the design of standards, curriculum, instruction, and}
+      \field{bookpagination}{page}
+      \field{booktitle}{International Handbook of the Learning Sciences}
+      \field{title}{Learning Progressions}
+      \field{year}{2018}
+      \field{pages}{422\bibrangedash 432}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.4324/9781315617572-41
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781315617572-41/learning-progressions-ravit-golan-duncan-ann-rivet
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781315617572-41/learning-progressions-ravit-golan-duncan-ann-rivet
+      \endverb
+    \endentry
+    \entry{Sweller.2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9612a12907a8ce45293ceed61ce5e09b}{%
+           family={Sweller},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75c37dfcec3633365fa70647168f2d39}{%
+           family={{van Merriënboer}},
+           familyi={v\bibinitperiod},
+           given={Jeroen\bibnamedelimb J.\bibnamedelimi G.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b59fe7fc7aeae995737b9ab15f6fe2f}{%
+           family={Paas},
+           familyi={P\bibinitperiod},
+           given={Fred},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{fullhash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{fullhashraw}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{bibnamehash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authorbibnamehash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authornamehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{authorfullhash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authorfullhashraw}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Cognitive load theory was introduced in the 1980s as an instructional design theory based on several uncontroversial aspects of human cognitive architecture. Our knowledge of many of the characteristics of working memory, long-term memory and the relations between them had been well-established for many decades prior to the introduction of the theory. Curiously, this knowledge had had a limited impact on the field of instructional design with most instructional design recommendations proceeding as though working memory and long-term memory did not exist. In contrast, cognitive load theory emphasised that all novel information first is processed by a capacity and duration limited working memory and then stored in an unlimited long-term memory for later use. Once information is stored in long-term memory, the capacity and duration limits of working memory disappear transforming our ability to function. By the late 1990s, sufficient data had been collected using the theory to warrant an extended analysis resulting in the publication of Sweller et al. (Educational Psychology Review, 10, 251--296, 1998). Extensive further theoretical and empirical work have been carried out since that time and this paper is an attempt to summarise the last 20{\&}nbsp;years of cognitive load theory and to sketch directions for future research.}
+      \field{issn}{1573-336X}
+      \field{journaltitle}{Educational Psychology Review}
+      \field{note}{PII: 9465}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{Educ Psychol Rev}
+      \field{title}{Cognitive Architecture and Instructional Design: 20 Years Later}
+      \field{volume}{31}
+      \field{year}{2019}
+      \field{pages}{261\bibrangedash 292}
+      \range{pages}{32}
+      \verb{doi}
+      \verb 10.1007/s10648-019-09465-5
+      \endverb
+      \verb{file}
+      \verb Sweller, van Merri{\"e}nboer et al. 2019 - Cognitive Architecture and Instructional Design:Attachments/Sweller, van Merri{\"e}nboer et al. 2019 - Cognitive Architecture and Instructional Design.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10648-019-09465-5
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10648-019-09465-5
+      \endverb
+    \endentry
+    \entry{Thepandasdevelopmentteam.2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a70a34e027eec45fe025cb823facb0d8}{%
+           family={{The pandas development team}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Zenodo}%
+      }
+      \strng{namehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{fullhash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{fullhashraw}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{bibnamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorbibnamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authornamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorfullhash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorfullhashraw}{a70a34e027eec45fe025cb823facb0d8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Pandas is a powerful data structures for data analysis, time series, and statistics. If you use this software, please cite it as below.}
+      \field{title}{pandas-dev/pandas: Pandas}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.5281/zenodo.3509134
+      \endverb
+    \endentry
+    \entry{Wyrwich.2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{f81919b01845195eaa571cb82b208077}
+      \strng{fullhashraw}{f81919b01845195eaa571cb82b208077}
+      \strng{bibnamehash}{f81919b01845195eaa571cb82b208077}
+      \strng{authorbibnamehash}{f81919b01845195eaa571cb82b208077}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{f81919b01845195eaa571cb82b208077}
+      \strng{authorfullhashraw}{f81919b01845195eaa571cb82b208077}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Physics Education Research}
+      \field{number}{1}
+      \field{shortjournal}{Phys. Rev. Phys. Educ. Res.}
+      \field{title}{Tracking students' progression in developing understanding of energy using AI technologies}
+      \field{volume}{21}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1103/PhysRevPhysEducRes.21.010152
+      \endverb
+      \verb{file}
+      \verb Wyrwich, Kubsch et al. 2025 - Tracking students' progression in developing:Attachments/Wyrwich, Kubsch et al. 2025 - Tracking students' progression in developing.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Wyrwich.Inpress}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9900fafd92aa05a2f5c5691919b051d4}{%
+           family={Domenichini},
+           familyi={D\bibinitperiod},
+           given={Diana},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=949acafb8b5afdd9022d075cdcfe5e5e}{%
+           family={Gombert},
+           familyi={G\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{b621e201b50ef1629b45d8a204617318}
+      \strng{fullhashraw}{b621e201b50ef1629b45d8a204617318}
+      \strng{bibnamehash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authorbibnamehash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authorfullhashraw}{b621e201b50ef1629b45d8a204617318}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Disciplinary and Interdisciplinary Science Education Research (DISER)}
+      \field{title}{Characterizing Students Energy Learning Trajectories}
+      \field{year}{[In press]}
+    \endentry
+    \entry{Wyrwich.n.d.}{book}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf80a7f6c346a5c93141385658ae5be9}{%
+           family={Hott},
+           familyi={H\bibinitperiod},
+           given={Jaika},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d0b813f0e6399d30a30101cb9c54c53}{%
+           family={Sorge},
+           familyi={S\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{fullhashraw}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{bibnamehash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authorbibnamehash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authorfullhashraw}{0a70d78e09d426a6badfc1df1f246f4a}
+      \field{extraname}{3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Lehrkräfte Leitfaden Physik}
+      \field{year}{n.d.}
+    \endentry
+    \entry{Yao.2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=16daa51911d5b84cc87dc9a752e7945e}{%
+           family={Yao},
+           familyi={Y\bibinitperiod},
+           given={Jian-Xin},
+           giveni={J\bibinithyphendelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c554c862aa7ddfe790c191bb30e1fcd}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={Yu-Ying},
+           giveni={Y\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c5fd9bb0c87d848f54fb473987f15237}
+      \strng{fullhash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{fullhashraw}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{bibnamehash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authorbibnamehash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authornamehash}{c5fd9bb0c87d848f54fb473987f15237}
+      \strng{authorfullhash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authorfullhashraw}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper presents a revised learning progression for the energy concept and initial findings on diverse progressions among subgroups of sample students. The revised learning progression describes how students progress towards an understanding of the energy concept along two progress variables identified from previous studies ? key ideas about energy and levels of conceptual development. To assess students understanding with respect to the revised learning progression, we created a specific instrument, the Energy Concept Progression Assessment (ECPA) based on previous work on assessing students? understanding of energy. After iteratively refining the instrument in two pilot studies, the ECPA was administered to a total of 4550 students (Grades 8?12) from schools in two districts in a major city in Mainland China. Rasch analysis was used to examine the validity of the revised learning progression and explore factors explaining different progressions. Our results confirm the validity of the four conceptual development levels. In addition, we found that although following a similar progression pattern, students? progression rate was significantly influenced by environmental factors such as school type. In the discussion of our findings, we address the non-linear and complex nature of students? progression in understanding energy. We conclude with illuminating our research's implication for curriculum design and energy teaching.}
+      \field{issn}{0950-0693}
+      \field{journaltitle}{International Journal of Science Education}
+      \field{number}{17}
+      \field{pagination}{page}
+      \field{title}{Refining a learning progression of energy}
+      \field{volume}{39}
+      \field{year}{2017}
+      \field{pages}{2361\bibrangedash 2381}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1080/09500693.2017.1381356
+      \endverb
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{Abdelrahman.2023}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=73c1bd826713a5c42d044cafde1d5d32}{%
+           family={Abdelrahman},
+           familyi={A\bibinitperiod},
+           given={Ghodai},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=07a750250bc37c9181998579542af8c2}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Qing},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5063ea3e070aafb9382a13d89b4f1722}{%
+           family={Nunes},
+           familyi={N\bibinitperiod},
+           given={Bernardo},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
+      \strng{fullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{fullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{bibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authorbibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authornamehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
+      \strng{authorfullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \strng{authorfullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0360-0300}
+      \field{journaltitle}{ACM Computing Surveys}
+      \field{number}{11}
+      \field{pagination}{page}
+      \field{shortjournal}{ACM Comput. Surv.}
+      \field{title}{Knowledge Tracing: A Survey}
+      \field{volume}{55}
+      \field{year}{2023}
+      \field{pages}{1\bibrangedash 37}
+      \range{pages}{37}
+      \verb{doi}
+      \verb 10.1145/3569576
+      \endverb
+      \verb{file}
+      \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{CamachoMorles.2021}{article}{}{}
+      \name{author}{6}{}{%
+        {{un=0,uniquepart=base,hash=1434f17af34ca10dc63b2ebf3209b266}{%
+           family={Camacho-Morles},
+           familyi={C\bibinithyphendelim M\bibinitperiod},
+           given={Jesús},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0799d31e1d74e5919e500403d1149593}{%
+           family={Slemp},
+           familyi={S\bibinitperiod},
+           given={Gavin\bibnamedelima R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3091ca32ef7b0f930e4af4506a5bde9}{%
+           family={Pekrun},
+           familyi={P\bibinitperiod},
+           given={Reinhard},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=890e9b9a043b758c585e67225731c374}{%
+           family={Loderer},
+           familyi={L\bibinitperiod},
+           given={Kristina},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ca029123a0c54895040d24e3de063745}{%
+           family={Hou},
+           familyi={H\bibinitperiod},
+           given={Hanchao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=25cb1ae6c0f5c4474bf7ba389ff083d5}{%
+           family={Oades},
+           familyi={O\bibinitperiod},
+           given={Lindsay\bibnamedelima G.},
+           giveni={L\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{b5ba4e2ad30a587182be7ed0c6fcef72}
+      \strng{fullhash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{fullhashraw}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{bibnamehash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authorbibnamehash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authornamehash}{b5ba4e2ad30a587182be7ed0c6fcef72}
+      \strng{authorfullhash}{388675c16b05a2f4f76209c296a96e9d}
+      \strng{authorfullhashraw}{388675c16b05a2f4f76209c296a96e9d}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Achievement emotions are emotions linked to academic, work, or sports achievement activities (activity emotions) and their success and failure outcomes (outcome emotions). Recent evidence suggests that achievement emotions are linked to motivational, self-regulatory, and cognitive processes that are crucial for academic success. Despite the importance of these emotions, syntheses of empirical findings investigating their relation with student achievement are scarce. We broadly review the literature on achievement emotions with a focus on activity-related emotions including enjoyment, anger, frustration, and boredom, and their links to educational outcomes with two specific aims: to aggregate all studies and determine how strongly related those emotions are to academic performance, and to examine moderators of those effects. A meta-analytical review was conducted using a systematic database of 68 studies. The 68 studies included 57 independent samples for enjoyment (N = 31,868), 25 for anger (N = 11,153), 9 for frustration (N = 1418), and 66 for boredom (N = 28,410). Results indicated a positive relation between enjoyment of learning and academic performance (\textgreek{r} = .27), whereas the relations were negative for both anger (\textgreek{r} = $-$ .35) and boredom (\textgreek{r} = $-$ .25). For frustration, the relation with performance was near zero (\textgreek{r} = $-$ .02). Moderator tests revealed that relations of activity emotions with academic performance are stronger when (a) students are in secondary school compared with both primary school and college, and (b) the emotions are measured by the Achievement Emotions Questionnaires -- Mathematics (AEQ-M). Theoretical and practical implications are discussed.}
+      \field{issn}{1573-336X}
+      \field{journaltitle}{Educational Psychology Review}
+      \field{note}{PII: 9585}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{shortjournal}{Educ Psychol Rev}
+      \field{title}{Activity Achievement Emotions and Academic Performance: A Meta-analysis}
+      \field{volume}{33}
+      \field{year}{2021}
+      \field{pages}{1051\bibrangedash 1095}
+      \range{pages}{45}
+      \verb{doi}
+      \verb 10.1007/s10648-020-09585-3
+      \endverb
+      \verb{file}
+      \verb Camacho-Morles, Slemp et al. 2021 - Activity Achievement Emotions and Academic:Attachments/Camacho-Morles, Slemp et al. 2021 - Activity Achievement Emotions and Academic.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10648-020-09585-3
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10648-020-09585-3
+      \endverb
+    \endentry
+    \entry{Chabalengula.2012}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=34f1c1371a19bf6f07a9b9c7f3c6d873}{%
+           family={Chabalengula},
+           familyi={C\bibinitperiod},
+           given={Vivien\bibnamedelima Mweene},
+           giveni={V\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68681adcf894cc79ec0196f086710acf}{%
+           family={Sanders},
+           familyi={S\bibinitperiod},
+           given={Martie},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd58e2ef92fe1cf7f0ea5c6af9ef3ac1}{%
+           family={Mumba},
+           familyi={M\bibinitperiod},
+           given={Frackson},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{1dbc38b734d1971a2f74adb8b47743cc}
+      \strng{fullhash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{fullhashraw}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{bibnamehash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authorbibnamehash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authornamehash}{1dbc38b734d1971a2f74adb8b47743cc}
+      \strng{authorfullhash}{457c7ce65c6592a3f68349d6516f5d6c}
+      \strng{authorfullhashraw}{457c7ce65c6592a3f68349d6516f5d6c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This study diagnosed the understanding about energy and biological-context energy concepts held by 90 first-year South African university biology... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1571-0068}
+      \field{journaltitle}{International Journal of Science and Mathematics Education}
+      \field{note}{PII: 9291}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{Int J of Sci and Math Educ}
+      \field{title}{DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY AND ITS RELATED CONCEPTS IN BIOLOGICAL CONTEXT}
+      \field{volume}{10}
+      \field{year}{2012}
+      \field{pages}{241\bibrangedash 266}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/s10763-011-9291-2
+      \endverb
+      \verb{file}
+      \verb Chabalengula, Sanders et al. 2012 - DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY:Attachments/Chabalengula, Sanders et al. 2012 - DIAGNOSING STUDENTS' UNDERSTANDING OF ENERGY.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/225687768_Diagnosing_students%27_understanding_of_energy_and_its_related_concepts_in_biological_context
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/225687768_Diagnosing_students%27_understanding_of_energy_and_its_related_concepts_in_biological_context
+      \endverb
+    \endentry
+    \entry{Chen.2014}{book}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=0b055ba1516efce3a76a9f949a279a70}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0c5c3e89115c935435ea97b2d698ff08}{%
+           family={Eisenkraft},
+           familyi={E\bibinitperiod},
+           given={Arthur},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0de5e1686d879891995a20458ffb5245}{%
+           family={Nordine},
+           familyi={N\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eb4cbcf9e0d9d4579f50ac5e902d8901}{%
+           family={Scheff},
+           familyi={S\bibinitperiod},
+           given={Allison},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cham}%
+      }
+      \list{publisher}{1}{%
+        {Springer International Publishing}%
+      }
+      \strng{namehash}{f26d0d98e1f8fa306a60f807e8f6212f}
+      \strng{fullhash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{fullhashraw}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{bibnamehash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authorbibnamehash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authornamehash}{f26d0d98e1f8fa306a60f807e8f6212f}
+      \strng{authorfullhash}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \strng{authorfullhashraw}{01bc9e816d6092ae4bd9d8b7a603de14}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-319-05016-4}
+      \field{title}{Teaching and Learning of Energy in K -- 12 Education}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.1007/978-3-319-05017-1
+      \endverb
+    \endentry
+    \entry{Clark.2013}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8283a86bc783c55149882175fdd9ac6d}{%
+           family={Clark},
+           familyi={C\bibinitperiod},
+           given={Douglas\bibnamedelima B.},
+           giveni={D\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a128ff98dd04dc98a1bdfcd1e1791cf}{%
+           family={Linn},
+           familyi={L\bibinitperiod},
+           given={Marcia\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{fullhash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{fullhashraw}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{bibnamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorbibnamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authornamehash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorfullhash}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \strng{authorfullhashraw}{7a14fe7c7a8e20a8f5a81317bea819aa}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This chapter highlights the knowledge integration perspective and its implications for education in light of connections to other research on... | Find, read and cite all the research you need on ResearchGate}
+      \field{bookpagination}{page}
+      \field{booktitle}{Handbook of Research on Conceptual Change}
+      \field{isbn}{9780203154472}
+      \field{title}{The Knowledge Integration Perspective: Connections Across Research and Education}
+      \field{year}{2013}
+      \field{pages}{520\bibrangedash 538}
+      \range{pages}{19}
+      \verb{doi}
+      \verb 10.4324/9780203154472
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
+      \endverb
+    \endentry
+    \entry{Corbett.1995}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1544e910255b6271f1063066e9c13c17}{%
+           family={Corbett},
+           familyi={C\bibinitperiod},
+           given={Albert\bibnamedelima T.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a26a1c29e402f0e1cace7046bf4f05a5}{%
+           family={Anderson},
+           familyi={A\bibinitperiod},
+           given={John\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{fullhash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{fullhashraw}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{bibnamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorbibnamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authornamehash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorfullhash}{1be0243b0cafec40411c13fdb94dae2c}
+      \strng{authorfullhashraw}{1be0243b0cafec40411c13fdb94dae2c}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper describes an effort to model students' changing knowledge state during skill acquisition. Students in this research are learning to write short programs with the ACT Programming Tutor (APT). APT is constructed around a production rule cognitive model of programming knowledge, called theideal student model. This model allows the tutor to solve exercises along with the student and provide assistance as necessary. As the student works, the tutor also maintains an estimate of the probability that the student has learned each of the rules in the ideal model, in a process calledknowledge tracing. The tutor presents an individualized sequence of exercises to the student based on these probability estimates until the student has `mastered' each rule. The programming tutor, cognitive model and learning and performance assumptions are described. A series of studies is reviewed that examine the empirical validity of knowledge tracing and has led to modifications in the process. Currently the model is quite successful in predicting test performance. Further modifications in the modeling process are discussed that may improve performance levels.}
+      \field{issn}{1573-1391}
+      \field{journaltitle}{User Modeling and User-Adapted Interaction}
+      \field{note}{PII: BF01099821}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{shortjournal}{User Model User-Adap Inter}
+      \field{title}{Knowledge tracing: Modeling the acquisition of procedural knowledge}
+      \field{volume}{4}
+      \field{year}{1995}
+      \field{pages}{253\bibrangedash 278}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1007/BF01099821
+      \endverb
+      \verb{file}
+      \verb Corbett, Anderson 1995 - Knowledge tracing:Attachments/Corbett, Anderson 1995 - Knowledge tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/BF01099821
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/BF01099821
+      \endverb
+    \endentry
+    \entry{DeWaters.2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=a301ae975bbfbefdfecbb31b42f8f3ee}{%
+           family={DeWaters},
+           familyi={D\bibinitperiod},
+           given={Jan\bibnamedelima E.},
+           giveni={J\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6daa04e9f2216ee0fc4422c39c6bc89b}{%
+           family={Powers},
+           familyi={P\bibinitperiod},
+           given={Susan\bibnamedelima E.},
+           giveni={S\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{fullhash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{fullhashraw}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{bibnamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorbibnamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authornamehash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorfullhash}{5703ef4614260c2b3164234da55f5ab0}
+      \strng{authorfullhashraw}{5703ef4614260c2b3164234da55f5ab0}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Energy literacy, which encompasses broad content knowledge as well as affective and behavioral characteristics, will empower people to make appropriate energy-related choices and embrace changes in the way we harness and consume energy. Energy literacy was measured with a written questionnaire completed by 3708 secondary students in New York State, USA. Results indicate that students are concerned about energy problems (affective subscale mean 73{\%} of the maximum attainable score), yet relatively low cognitive (42{\%} correct) and behavioral (65{\%} of the maximum) scores suggest that students may lack the knowledge and skills they need to effectively contribute toward solutions. High school (HS) students scored significantly better than middle school (MS) students on the cognitive subscale; gains were greatest on topics included in NY State educational standards, and less on topics related to ``practical'' energy knowledge such as ways to save energy. Despite knowledge gains, there was a significant drop in energy conservation behavior between the MS and HS students. Intercorrelations between groups of questions indicate energy-related behaviors are more strongly related to affect than to knowledge. These findings underscore the need for education that improves energy literacy by impacting student attitudes, values and behaviors, as well as broad content knowledge.}
+      \field{issn}{0301-4215}
+      \field{journaltitle}{Energy Policy}
+      \field{note}{PII: S0301421511000073}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{title}{Energy literacy of secondary students in New York State (USA): A measure of knowledge, affect, and behavior}
+      \field{volume}{39}
+      \field{year}{2011}
+      \field{pages}{1699\bibrangedash 1710}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1016/j.enpol.2010.12.049
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S0301421511000073
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S0301421511000073
+      \endverb
+    \endentry
+    \entry{DIPF.2024}{online}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=450ae2d825150b08e3250c7b30799eb1}{%
+           family={DIPF},
+           familyi={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{fullhash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{fullhashraw}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{bibnamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorbibnamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authornamehash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorfullhash}{450ae2d825150b08e3250c7b30799eb1}
+      \strng{authorfullhashraw}{450ae2d825150b08e3250c7b30799eb1}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{subtitle}{Leibniz-Institut für Bildungsforschung und Bildungsinformation}
+      \field{title}{ALICE -- Analyzing Learning for Individualized Competence Development in Mathematics and Science Education}
+      \field{urlday}{2}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2024}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.dipf.de/de/forschung/projekte/analyzing-learning-for-individualized-competence-development-in-mathematics-and-science-education#1
+      \endverb
+      \verb{url}
+      \verb https://www.dipf.de/de/forschung/projekte/analyzing-learning-for-individualized-competence-development-in-mathematics-and-science-education#1
+      \endverb
+    \endentry
+    \entry{diSessa.1988}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a04180e8a28aeb853a34fc7b344474cf}{%
+           family={diSessa},
+           familyi={d\bibinitperiod},
+           given={Andrea\bibnamedelima A.},
+           giveni={A\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Psychology Press}%
+      }
+      \strng{namehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{fullhash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{fullhashraw}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{bibnamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorbibnamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authornamehash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorfullhash}{a04180e8a28aeb853a34fc7b344474cf}
+      \strng{authorfullhashraw}{a04180e8a28aeb853a34fc7b344474cf}
+      \field{sortinit}{d}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Nobody thinks clearly, no matter what they pretend. Thinking's a dizzy business, a matter of catching as many of those foggy glimpses as you can and fitting}
+      \field{bookpagination}{page}
+      \field{booktitle}{Constructivism in the Computer Age}
+      \field{edition}{1}
+      \field{title}{Knowledge in Pieces}
+      \field{year}{1988}
+      \field{pages}{49\bibrangedash 70}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.4324/9780203771242-6
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9780203771242-6/knowledge-pieces-andrea-disessa
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9780203771242-6/knowledge-pieces-andrea-disessa
+      \endverb
+    \endentry
+    \entry{Dougiamas.2003}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=8add1c695ce4324dcb5aacee15c5b439}{%
+           family={Dougiamas},
+           familyi={D\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a26e9d9486ab50f4f11328a630eb83b3}{%
+           family={Taylor},
+           familyi={T\bibinitperiod},
+           given={Peter},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Association for the Advancement of Computing in Education (AACE)}%
+      }
+      \strng{namehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{fullhash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{fullhashraw}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{bibnamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorbibnamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authornamehash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorfullhash}{860ecc710ff1ab7d0f2de1183628bf02}
+      \strng{authorfullhashraw}{860ecc710ff1ab7d0f2de1183628bf02}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{eventtitle}{EdMedia}
+      \field{isbn}{978-1-880094-48-8}
+      \field{title}{Moodle: Using Learning Communities to Create an Open Source Course Management System}
+      \field{year}{2003}
+      \field{pages}{171\bibrangedash 178}
+      \range{pages}{8}
+      \verb{file}
+      \verb Dougiamas, Taylor 2003 - Moodle Using Learning Communities:Attachments/Dougiamas, Taylor 2003 - Moodle Using Learning Communities.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.learntechlib.org/primary/p/13739/
+      \endverb
+      \verb{url}
+      \verb https://www.learntechlib.org/primary/p/13739/
+      \endverb
+    \endentry
+    \entry{Duit.1986}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d2fe7c44c2a618e5e1c9cef6a528bb63}{%
+           family={Duit},
+           familyi={D\bibinitperiod},
+           given={Reinders},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \list{organization}{1}{%
+        {Universität Kiel}%
+      }
+      \list{publisher}{1}{%
+        {Institut für die Pädagogik der Naturwissenschaften an der Universität Kiel}%
+      }
+      \strng{namehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{fullhash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{fullhashraw}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{bibnamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorbibnamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authornamehash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorfullhash}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \strng{authorfullhashraw}{d2fe7c44c2a618e5e1c9cef6a528bb63}
+      \field{sortinit}{D}
+      \field{sortinithash}{6f385f66841fb5e82009dc833c761848}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{3890880037}
+      \field{pagetotal}{xii, 313}
+      \field{title}{Der Energiebegriff im Physikunterricht}
+      \field{year}{1986}
+    \endentry
+    \entry{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022}{book}{}{}
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \list{organization}{1}{%
+        {Ministerium für Bildung, Wissenschaft und Kultur des Landes Schleswig-Holstein}%
+      }
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labeltitlesource}{title}
+      \field{edition}{3. überarbeitete Auflage}
+      \field{subtitle}{Allgemein bildende Schulen, Sekundarstufe I, Sekundarstufe II}
+      \field{title}{Fachanforderungen Physik}
+      \field{urlday}{5}
+      \field{urlmonth}{9}
+      \field{urlyear}{2025}
+      \field{year}{2022}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
+      \endverb
+      \verb{url}
+      \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
+      \endverb
+    \endentry
+    \entry{HerrmannAbell.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=9ee46c61e3d675114278ce1df5eb5c48}{%
+           family={Herrmann--Abell},
+           familyi={H\bibinithyphendelim \bibinithyphendelim A\bibinitperiod},
+           given={Cari\bibnamedelima F.},
+           giveni={C\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=10e1fa68c6260e1f60580f6ab9d71624}{%
+           family={DeBoer},
+           familyi={D\bibinitperiod},
+           given={George\bibnamedelima E.},
+           giveni={G\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{fullhash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{fullhashraw}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{bibnamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorbibnamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authornamehash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorfullhash}{8f32fcbddf24c45a39199a0e31b985d2}
+      \strng{authorfullhashraw}{8f32fcbddf24c45a39199a0e31b985d2}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Request PDF | Investigating a learning progression for energy ideas from upper elementary through high school: LEARNING PROGRESSION FOR ENERGY IDEAS | This study tests a hypothesized learning progression for the concept of energy. It looks at 14 specific ideas under the categories of (i) Energy... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{shortjournal}{J Res Sci Teach}
+      \field{title}{Investigating a learning progression for energy ideas from upper elementary through high school}
+      \field{volume}{55}
+      \field{year}{2018}
+      \field{pages}{68\bibrangedash 93}
+      \range{pages}{26}
+      \verb{doi}
+      \verb 10.1002/tea.21411
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/318249478_Investigating_a_learning_progression_for_energy_ideas_from_upper_elementary_through_high_school_LEARNING_PROGRESSION_FOR_ENERGY_IDEAS
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/318249478_Investigating_a_learning_progression_for_energy_ideas_from_upper_elementary_through_high_school_LEARNING_PROGRESSION_FOR_ENERGY_IDEAS
+      \endverb
+    \endentry
+    \entry{Jaccard.1902}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=c4a98c7a2913792b5501ecdcb067315d}{%
+           family={Jaccard},
+           familyi={J\bibinitperiod},
+           given={Paul},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{fullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{bibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorbibnamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authornamehash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhash}{c4a98c7a2913792b5501ecdcb067315d}
+      \strng{authorfullhashraw}{c4a98c7a2913792b5501ecdcb067315d}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Lois de distribution florale dans la zone alpine}
+      \field{year}{1902}
+      \verb{doi}
+      \verb 10.5169/SEALS-266762
+      \endverb
+      \verb{file}
+      \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Krajcik.2014}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a6187a16ad41267fc6f73e7bce5d189}{%
+           family={Shin},
+           familyi={S\bibinitperiod},
+           given={Namsoo},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{1}{}{%
+        {{hash=44563e21b035e455226560722e025ded}{%
+           family={Sawyer},
+           familyi={S\bibinitperiod},
+           given={R.Keith},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{fullhash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{fullhashraw}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{bibnamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorbibnamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authornamehash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorfullhash}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{authorfullhashraw}{fcd341825eae8b8e8e875181016e39f1}
+      \strng{editorbibnamehash}{44563e21b035e455226560722e025ded}
+      \strng{editornamehash}{44563e21b035e455226560722e025ded}
+      \strng{editorfullhash}{44563e21b035e455226560722e025ded}
+      \strng{editorfullhashraw}{44563e21b035e455226560722e025ded}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The Cambridge Handbook of the Learning Sciences - November 2014}
+      \field{bookpagination}{page}
+      \field{booktitle}{The Cambridge Handbook of the Learning Sciences}
+      \field{title}{Project-Based Learning}
+      \field{year}{2014}
+      \field{pages}{275\bibrangedash 297}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1017/CBO9781139519526.018
+      \endverb
+    \endentry
+    \entry{Kubsch.2022}{article}{}{}
+      \name{author}{12}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=46728aaf43e1b20a593481f59526bbe1}{%
+           family={Czinczel},
+           familyi={C\bibinitperiod},
+           given={Berrit},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=334766c5f010e46a18af355a08be55f0}{%
+           family={Lossjew},
+           familyi={L\bibinitperiod},
+           given={Jannik},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ac29084a2f172c00bb6dd9cbd8a8ee4f}{%
+           family={Bednorz},
+           familyi={B\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
+           family={Bernholt},
+           familyi={B\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=783b3a37a161e215c46685ac909c42a0}{%
+           family={Fiedler},
+           familyi={F\bibinitperiod},
+           given={Daniela},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=12cd877ad99d5ef6e44229a7a401048c}{%
+           family={Strau{ß}},
+           familyi={S\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c662d6146a8af32c55f7d3be31a311b}{%
+           family={Cress},
+           familyi={C\bibinitperiod},
+           given={Ulrike},
+           giveni={U\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcd16bd09f5a72ad96d43ca7d776b2ab}{%
+           family={Rummel},
+           familyi={R\bibinitperiod},
+           given={Nikol},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{fullhashraw}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{bibnamehash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authorbibnamehash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \strng{authorfullhashraw}{9c88974b2be588cf1a75e01f6cdad2bc}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Frontiers in Education}
+      \field{shortjournal}{Front. Educ.}
+      \field{title}{Toward learning progression analytics --- Developing learning environments for the automated analysis of learning using evidence centered design}
+      \field{volume}{7}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.3389/feduc.2022.981910
+      \endverb
+      \verb{file}
+      \verb Kubsch, Czinczel et al. 2022 - Toward learning progression analytics:Attachments/Kubsch, Czinczel et al. 2022 - Toward learning progression analytics.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Kubsch.2019}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0de5e1686d879891995a20458ffb5245}{%
+           family={Nordine},
+           familyi={N\bibinitperiod},
+           given={Jeffrey},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{fullhashraw}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{bibnamehash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authorbibnamehash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{944cccdfadc96e7424ab1ecc178e5027}
+      \strng{authorfullhashraw}{944cccdfadc96e7424ab1ecc178e5027}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Modern science standards emphasize knowledge-in-use, i.e., connecting scientific practices with content. For knowledge to become usable in... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1305-8215}
+      \field{journaltitle}{Eurasia Journal of Mathematics, Science and Technology Education}
+      \field{note}{PII: 7688}
+      \field{number}{8}
+      \field{shortjournal}{EURASIA J MATH SCI T}
+      \field{title}{Probing the Relation between Students' Integrated Knowledge and Knowledge-in-Use about Energy using Network Analysis}
+      \field{volume}{15}
+      \field{year}{2019}
+      \verb{doi}
+      \verb 10.29333/ejmste/104404
+      \endverb
+      \verb{file}
+      \verb Kubsch, Nordine et al. 2019 - Probing the Relation between Students':Attachments/Kubsch, Nordine et al. 2019 - Probing the Relation between Students'.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/332313147_Probing_the_Relation_between_Students'_Integrated_Knowledge_and_Knowledge-in-Use_about_Energy_using_Network_Analysis
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/332313147_Probing_the_Relation_between_Students'_Integrated_Knowledge_and_Knowledge-in-Use_about_Energy_using_Network_Analysis
+      \endverb
+    \endentry
+    \entry{Lee.2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=dc4f275f7792a960234602fc2220e230}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Hee--Sun},
+           giveni={H\bibinithyphendelim \bibinithyphendelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f123a96177981faaca63301f2445c679}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Ou\bibnamedelima Lydia},
+           giveni={O\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{fullhash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{fullhashraw}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{bibnamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorbibnamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authornamehash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorfullhash}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \strng{authorfullhashraw}{cf4d2eb1da6e2da15275d4daab07eaa0}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We use a construct-based assessment approach to measure learning progression of energy concepts across physical, life, and earth science contexts in middle school grades. We model the knowledge integ...}
+      \field{issn}{1098-237X}
+      \field{journaltitle}{Science Education}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{Assessing learning progression of energy concepts across middle school grades: The knowledge integration perspective}
+      \field{volume}{94}
+      \field{year}{2010}
+      \field{pages}{665\bibrangedash 688}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1002/sce.20382
+      \endverb
+      \verb{file}
+      \verb Lee, Liu 2010 - Assessing learning progression of energy:Attachments/Lee, Liu 2010 - Assessing learning progression of energy.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/sce.20382
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/sce.20382
+      \endverb
+    \endentry
+    \entry{Li.2021}{inbook}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=fb8d9c08414e4767696f84f7f34e86be}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Sen},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c2b11509d294f133049280048e06be71}{%
+           family={Tong},
+           familyi={T\bibinitperiod},
+           given={Ying},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77ce481e9930f4f218b3e406330582f5}{%
+           family={Tembo},
+           familyi={T\bibinitperiod},
+           given={Simbarashe},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1db43f4453a7cf35c7d20f00f27d093c}{%
+           family={Han},
+           familyi={H\bibinitperiod},
+           given={Baozhu},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Singapore}%
+      }
+      \strng{namehash}{5903fc8d41d46c70bd6904dda013f4f7}
+      \strng{fullhash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{fullhashraw}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{bibnamehash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authorbibnamehash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authornamehash}{5903fc8d41d46c70bd6904dda013f4f7}
+      \strng{authorfullhash}{2d1e95a246ca3233dec60ebf3916c53f}
+      \strng{authorfullhashraw}{2d1e95a246ca3233dec60ebf3916c53f}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{An intelligent tutoring system is an adaptive support system that uses artificial intelligenceArtificial Intelligence to allow computers to act as virtual tutors to impart knowledge to learners. How to better realize the application of artificial...}
+      \field{bookpagination}{page}
+      \field{booktitle}{Artificial Intelligence in Education and Teaching Assessment}
+      \field{isbn}{978-981-16-6502-8}
+      \field{title}{Overview of Intelligent Tutoring System}
+      \field{year}{2021}
+      \field{pages}{281\bibrangedash 291}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/978-981-16-6502-8_25
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-981-16-6502-8_25?fromPaywallRec=true
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-981-16-6502-8_25?fromPaywallRec=true
+      \endverb
+    \endentry
+    \entry{Liu.2015}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=f123a96177981faaca63301f2445c679}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Ou\bibnamedelima Lydia},
+           giveni={O\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc1be3cd4642bf80531841a465d56924}{%
+           family={Ryoo},
+           familyi={R\bibinitperiod},
+           given={Kihyun},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6a128ff98dd04dc98a1bdfcd1e1791cf}{%
+           family={Linn},
+           familyi={L\bibinitperiod},
+           given={Marcia\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=94c9126e3e91d02a8d81bd2384fe5311}{%
+           family={Sato},
+           familyi={S\bibinitperiod},
+           given={Elissa},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=28c3c35a189d7bef03eeefdb86830ff6}{%
+           family={Svihla},
+           familyi={S\bibinitperiod},
+           given={Vanessa},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5b7131f42b2fc8c89363beae76d7a291}
+      \strng{fullhash}{36f06328b05f5e2aaab262de42812537}
+      \strng{fullhashraw}{36f06328b05f5e2aaab262de42812537}
+      \strng{bibnamehash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authorbibnamehash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authornamehash}{5b7131f42b2fc8c89363beae76d7a291}
+      \strng{authorfullhash}{36f06328b05f5e2aaab262de42812537}
+      \strng{authorfullhashraw}{36f06328b05f5e2aaab262de42812537}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This article is about resettled Afghan Hazaras in Australia, many of whom are currently undergoing a complex process of transition (from... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{0950-0693}
+      \field{journaltitle}{International Journal of Science Education}
+      \field{number}{7}
+      \field{pagination}{page}
+      \field{title}{Measuring Knowledge Integration Learning of Energy Topics: A two-year longitudinal study}
+      \field{volume}{37}
+      \field{year}{2015}
+      \field{pages}{1044\bibrangedash 1066}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1080/09500693.2015.1016470
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
+      \endverb
+    \endentry
+    \entry{Martins.2020}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=8b037d9a04e738139509ad94a1af06a1}{%
+           family={Martins},
+           familyi={M\bibinitperiod},
+           given={Ana},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fd0240ac94727fdf33a466ac26e0842}{%
+           family={Madaleno},
+           familyi={M\bibinitperiod},
+           given={Mara},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b31237c06e17ef33fd0617a07d44392f}{%
+           family={Dias},
+           familyi={D\bibinitperiod},
+           given={Marta\bibnamedelima Ferreira},
+           giveni={M\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e4598af3d14706add5e097ba07e2268f}
+      \strng{fullhash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{fullhashraw}{46b27855442aa30cc1ace68672c6546b}
+      \strng{bibnamehash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authorbibnamehash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authornamehash}{e4598af3d14706add5e097ba07e2268f}
+      \strng{authorfullhash}{46b27855442aa30cc1ace68672c6546b}
+      \strng{authorfullhashraw}{46b27855442aa30cc1ace68672c6546b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Viewed as an essential tool, which sensitizes citizens to create sustainable energy consumption habits, energy literacy has attained a growing interest among researchers and policy makers in recent years. Energy literacy encompasses not only the cognitive domain, but also the affective and behavioral characteristics, enabling citizens to make appropriate decisions regarding energy. Considering its relevance, several studies have been carried out on this topic. In this paper, we seek to gather the main contributions of the existing literature on the subject, in order to concentrate and organize them. Most of the existent research seeks to assess the levels of literacy of the population, in the three dimensions -- knowledge, affectivity and behavior --, to perceive the relationships between them, and which factors influence literacy levels. Recently another concept has emerged that relates energy literacy to financial literacy. Conciliating these two views, we present a proposal for a more comprehensive assessment of energy literacy levels, which includes the evaluation of financial and energy knowledge, without neglecting the evaluation of attitudes and behavior. This study will provide useful pointers to researchers and policy makers.}
+      \field{issn}{2352-4847}
+      \field{journaltitle}{Energy Reports}
+      \field{note}{PII: S2352484719305244}
+      \field{pagination}{page}
+      \field{title}{Energy literacy: What is out there to know?}
+      \field{volume}{6}
+      \field{year}{2020}
+      \field{pages}{454\bibrangedash 459}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1016/j.egyr.2019.09.007
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2352484719305244
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2352484719305244
+      \endverb
+    \endentry
+    \entry{McKinney.2010}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=27ca77940a5e8c07c5d89d0f3fb11d75}{%
+           family={McKinney},
+           familyi={M\bibinitperiod},
+           given={Wes},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {SciPy}%
+      }
+      \strng{namehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{fullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{bibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorbibnamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authornamehash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhash}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \strng{authorfullhashraw}{27ca77940a5e8c07c5d89d0f3fb11d75}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{eventtitle}{Python in Science Conference}
+      \field{journaltitle}{Proceedings of the 9th Python in Science Conference}
+      \field{series}{Proceedings of the Python in Science Conference}
+      \field{title}{Data Structures for Statistical Computing in Python}
+      \field{venue}{Austin, Texas}
+      \field{year}{2010}
+      \field{pages}{56\bibrangedash 61}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.25080/Majora-92bf1922-00a
+      \endverb
+      \warn{\item article entry 'McKinney.2010' (masterarbeit_references.bib): Invalid format 'June 28 - July 3 2010' of date field 'eventdate' - ignoring}
+    \endentry
+    \entry{MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cb536cc06bf3d45e2682a47eef2441ce}{%
+           family={{Ministeriums für Bildung und Wissenschaft des Landes Schleswig-Holstein}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{fullhash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{fullhashraw}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{bibnamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorbibnamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authornamehash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorfullhash}{cb536cc06bf3d45e2682a47eef2441ce}
+      \strng{authorfullhashraw}{cb536cc06bf3d45e2682a47eef2441ce}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{24}
+      \field{month}{1}
+      \field{title}{Schleswig-Holsteinisches Schulgesetz - {§}4 Abs. 3 Satz 4}
+      \field{titleaddon}{SchulG}
+      \field{year}{2007}
+      \field{dateera}{ce}
+      \warn{\item Overwriting field 'year' with year value from field 'date' for entry 'MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007'}
+    \endentry
+    \entry{Mislevy.2003}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2221e65c1b6ae8357aa55b4682e2f0fe}{%
+           family={Mislevy},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=16b8c10727252183084fa165f2a25f9e}{%
+           family={Almond},
+           familyi={A\bibinitperiod},
+           given={Russell\bibnamedelima G.},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=890b85cc8dc3156d3c67cf235d27aead}{%
+           family={Lukas},
+           familyi={L\bibinitperiod},
+           given={Janice\bibnamedelima F.},
+           giveni={J\bibinitperiod\bibinitdelim F\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{8df9967e474140eb1d995dd2d9544cbf}
+      \strng{fullhash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{fullhashraw}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{bibnamehash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authorbibnamehash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authornamehash}{8df9967e474140eb1d995dd2d9544cbf}
+      \strng{authorfullhash}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \strng{authorfullhashraw}{b3e43e1f351530401d15dd8ca53bc3a9}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2330-8516}
+      \field{journaltitle}{ETS Research Report Series}
+      \field{number}{1}
+      \field{title}{A brief introduction to evidence-centered design}
+      \field{volume}{2003}
+      \field{year}{2003}
+      \verb{doi}
+      \verb 10.1002/j.2333-8504.2003.tb01908.x
+      \endverb
+      \verb{file}
+      \verb Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED:Attachments/Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{NationalResearchCouncil.2012}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=542dbf807c6825455f75670116436ebd}{%
+           family={{National Research Council}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Washington D.C.}%
+      }
+      \list{publisher}{1}{%
+        {The National Academies Press}%
+      }
+      \strng{namehash}{542dbf807c6825455f75670116436ebd}
+      \strng{fullhash}{542dbf807c6825455f75670116436ebd}
+      \strng{fullhashraw}{542dbf807c6825455f75670116436ebd}
+      \strng{bibnamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorbibnamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authornamehash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorfullhash}{542dbf807c6825455f75670116436ebd}
+      \strng{authorfullhashraw}{542dbf807c6825455f75670116436ebd}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Read online, download a free PDF, or order a copy in print or as an eBook.}
+      \field{isbn}{978-0-309-21742-2}
+      \field{pagetotal}{xiv, 385 pages ;}
+      \field{subtitle}{Practices, crosscutting concepts, and core ideas}
+      \field{title}{A framework for K-12 science education}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.17226/13165
+      \endverb
+      \verb{urlraw}
+      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
+      \endverb
+      \verb{url}
+      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
+      \endverb
+    \endentry
+    \entry{Neumann.2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ee5b4b10288e8b589cde6401b48a3e49}{%
+           family={Viering},
+           familyi={V\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc147eb161a5d20d7e53d5fc1bafd757}{%
+           family={Boone},
+           familyi={B\bibinitperiod},
+           given={William\bibnamedelima J.},
+           giveni={W\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c40227b2dc4f9a6bff396ddaa96b697d}{%
+           family={Fischer},
+           familyi={F\bibinitperiod},
+           given={Hans\bibnamedelima E.},
+           giveni={H\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{e11f148dc6164eb77229033aed40b980}
+      \strng{fullhash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{fullhashraw}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{bibnamehash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authorbibnamehash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authornamehash}{e11f148dc6164eb77229033aed40b980}
+      \strng{authorfullhash}{3351749a8f1e601f2f1a29a85d63fa39}
+      \strng{authorfullhashraw}{3351749a8f1e601f2f1a29a85d63fa39}
+      \field{sortinit}{N}
+      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This article presents an empirical study on an initial learning progression of energy, a concept of central importance to the understanding of science. Learning progressions have been suggested as on...}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{J Res Sci Teach}
+      \field{title}{Towards a learning progression of energy}
+      \field{volume}{50}
+      \field{year}{2013}
+      \field{pages}{162\bibrangedash 188}
+      \range{pages}{27}
+      \verb{doi}
+      \verb 10.1002/tea.21061
+      \endverb
+      \verb{urlraw}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+      \verb{url}
+      \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+    \endentry
+    \entry{Paszke.2019}{article}{}{}
+      \name{author}{21}{}{%
+        {{un=0,uniquepart=base,hash=56bf0b340039cf8594436a624ff548a9}{%
+           family={Paszke},
+           familyi={P\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4ba5062e5919c814aceec188d54c01f2}{%
+           family={Gross},
+           familyi={G\bibinitperiod},
+           given={Sam},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e5dfae4582081d649e3a0d5342050016}{%
+           family={Massa},
+           familyi={M\bibinitperiod},
+           given={Francisco},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b5815e1692fa2d0c1f44eecf509bd7c4}{%
+           family={Lerer},
+           familyi={L\bibinitperiod},
+           given={Adam},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b75383e6b48c8360c7a60031424c85cf}{%
+           family={Bradbury},
+           familyi={B\bibinitperiod},
+           given={James},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f897ed422c34d95af2e22778dfc2607e}{%
+           family={Chanan},
+           familyi={C\bibinitperiod},
+           given={Gregory},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=046269e070246feb6f394141db80ed87}{%
+           family={Killeen},
+           familyi={K\bibinitperiod},
+           given={Trevor},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c40352c194e60a3ef458ee7e8685afb5}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Zeming},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6e45f49ec618e619efad90c8e8a61f0c}{%
+           family={Gimelshein},
+           familyi={G\bibinitperiod},
+           given={Natalia},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f65a80959d520337ae99a0798515036c}{%
+           family={Antiga},
+           familyi={A\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=954cf7680b6ce14813973eccdca3c4bc}{%
+           family={Desmaison},
+           familyi={D\bibinitperiod},
+           given={Alban},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c1b8f8db68d6667b9f2f9a9a3567721b}{%
+           family={Kopf},
+           familyi={K\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b9e701339e56fd0b171145b08288a1b7}{%
+           family={Yang},
+           familyi={Y\bibinitperiod},
+           given={Edward},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f9535be511fd2fa346093e63b8e61a0}{%
+           family={DeVito},
+           familyi={D\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d814afaa50b9e22ab92cc9f8f9a9e43a}{%
+           family={Raison},
+           familyi={R\bibinitperiod},
+           given={Martin},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3feeeebee8583ecc208f7fb3e0a55068}{%
+           family={Tejani},
+           familyi={T\bibinitperiod},
+           given={Alykhan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e18536d5cb7543731fbf2ca1a4908732}{%
+           family={Chilamkurthy},
+           familyi={C\bibinitperiod},
+           given={Sasank},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0a0b028c6b85c46f368317d0c5bfe3a0}{%
+           family={Steiner},
+           familyi={S\bibinitperiod},
+           given={Benoit},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=998a001f16bb57c079c1d5afb1cb02c8}{%
+           family={Fang},
+           familyi={F\bibinitperiod},
+           given={Lu},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3f19c633bbfb847db6a0e71d3659eacd}{%
+           family={Bai},
+           familyi={B\bibinitperiod},
+           given={Junjie},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8ef51a0906e47d2b4472c4e714ed598f}{%
+           family={Chintala},
+           familyi={C\bibinitperiod},
+           given={Soumith},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{724e74fc18651eb78eb82fbcd1d9dfb1}
+      \strng{fullhash}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{fullhashraw}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{bibnamehash}{d70fe5a0f7d0ab2f3539cdbb2a6cbebd}
+      \strng{authorbibnamehash}{d70fe5a0f7d0ab2f3539cdbb2a6cbebd}
+      \strng{authornamehash}{724e74fc18651eb78eb82fbcd1d9dfb1}
+      \strng{authorfullhash}{ba1e2da270d08cb8de2856498a028fed}
+      \strng{authorfullhashraw}{ba1e2da270d08cb8de2856498a028fed}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Advances in Neural Information Processing Systems}
+      \field{title}{PyTorch: An Imperative Style, High-Performance Deep Learning Library}
+      \field{volume}{32}
+      \field{year}{2019}
+      \verb{file}
+      \verb Paszke, Gross et al. 2019 - PyTorch An Imperative Style:Attachments/Paszke, Gross et al. 2019 - PyTorch An Imperative Style.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Piech.2015}{misc}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=329b34d0a2be175814c185a16c2314fc}{%
+           family={Piech},
+           familyi={P\bibinitperiod},
+           given={Chris},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8acf3ed5a3e96c52f04f3ba372afd42e}{%
+           family={Spencer},
+           familyi={S\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2472734a998686dff10960f16dd12e9}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=05b3e391388084df874ede60f2210c12}{%
+           family={Ganguli},
+           familyi={G\bibinitperiod},
+           given={Surya},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=03d7c039edad82103bc272d037128f69}{%
+           family={Sahami},
+           familyi={S\bibinitperiod},
+           given={Mehran},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4d4e5ccdf2edc6a547ab14d5b0113a71}{%
+           family={Guibas},
+           familyi={G\bibinitperiod},
+           given={Leonidas},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=529bdf392a3471f000ce33ec88c41bd5}{%
+           family={Sohl-Dickstein},
+           familyi={S\bibinithyphendelim D\bibinitperiod},
+           given={Jascha},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{ae6f6d4d247cbddc7e4c2259d4ef2ded}
+      \strng{fullhash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{fullhashraw}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{bibnamehash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authorbibnamehash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authornamehash}{ae6f6d4d247cbddc7e4c2259d4ef2ded}
+      \strng{authorfullhash}{fb1e5ade32feb299c17fb5e25834c463}
+      \strng{authorfullhashraw}{fb1e5ade32feb299c17fb5e25834c463}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing---where a machine models the knowledge of a student as they interact with coursework---is a well established problem in computer supported education. Though effectively modeling student knowledge would have high educational impact, the task has many inherent challenges. In this paper we explore the utility of using Recurrent Neural Networks (RNNs) to model student learning. The RNN family of models have important advantages over previous methods in that they do not require the explicit encoding of human domain knowledge, and can capture more complex representations of student knowledge. Using neural networks results in substantial improvements in prediction performance on a range of knowledge tracing datasets. Moreover the learned model can be used for intelligent curriculum design and allows straightforward interpretation and discovery of structure in student tasks. These results suggest a promising new line of research for knowledge tracing and an exemplary application task for RNNs.}
+      \field{title}{Deep Knowledge Tracing}
+      \field{year}{2015}
+      \verb{file}
+      \verb Piech, Spencer et al. 19 06 2015 - Deep Knowledge Tracing:Attachments/Piech, Spencer et al. 19 06 2015 - Deep Knowledge Tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+    \endentry
+    \entry{RavitGolanDuncan.2018}{inbook}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=c54a83765069fef72a5dfe82835a439b}{%
+           family={{Ravit Golan Duncan}},
+           familyi={R\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=af04b6728e97c8f499180a4624296744}{%
+           family={{Ann E. Rivet}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {Routledge}%
+      }
+      \strng{namehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{fullhash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{fullhashraw}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{bibnamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorbibnamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authornamehash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorfullhash}{d8bf325053e2fc030b0711b791734fa8}
+      \strng{authorfullhashraw}{d8bf325053e2fc030b0711b791734fa8}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Learning progressions (LPs) are hypothetical models of learning developed with the aim of informing the design of standards, curriculum, instruction, and}
+      \field{bookpagination}{page}
+      \field{booktitle}{International Handbook of the Learning Sciences}
+      \field{title}{Learning Progressions}
+      \field{year}{2018}
+      \field{pages}{422\bibrangedash 432}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.4324/9781315617572-41
+      \endverb
+      \verb{urlraw}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781315617572-41/learning-progressions-ravit-golan-duncan-ann-rivet
+      \endverb
+      \verb{url}
+      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781315617572-41/learning-progressions-ravit-golan-duncan-ann-rivet
+      \endverb
+    \endentry
+    \entry{Sweller.2019}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9612a12907a8ce45293ceed61ce5e09b}{%
+           family={Sweller},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75c37dfcec3633365fa70647168f2d39}{%
+           family={{van Merriënboer}},
+           familyi={v\bibinitperiod},
+           given={Jeroen\bibnamedelimb J.\bibnamedelimi G.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b59fe7fc7aeae995737b9ab15f6fe2f}{%
+           family={Paas},
+           familyi={P\bibinitperiod},
+           given={Fred},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {En;en}%
+      }
+      \strng{namehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{fullhash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{fullhashraw}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{bibnamehash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authorbibnamehash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authornamehash}{ef12258a8a19ea0d007a954a84b6b6f0}
+      \strng{authorfullhash}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \strng{authorfullhashraw}{cc3fdb33c32ce3c88b6e43378563bb6b}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Cognitive load theory was introduced in the 1980s as an instructional design theory based on several uncontroversial aspects of human cognitive architecture. Our knowledge of many of the characteristics of working memory, long-term memory and the relations between them had been well-established for many decades prior to the introduction of the theory. Curiously, this knowledge had had a limited impact on the field of instructional design with most instructional design recommendations proceeding as though working memory and long-term memory did not exist. In contrast, cognitive load theory emphasised that all novel information first is processed by a capacity and duration limited working memory and then stored in an unlimited long-term memory for later use. Once information is stored in long-term memory, the capacity and duration limits of working memory disappear transforming our ability to function. By the late 1990s, sufficient data had been collected using the theory to warrant an extended analysis resulting in the publication of Sweller et al. (Educational Psychology Review, 10, 251--296, 1998). Extensive further theoretical and empirical work have been carried out since that time and this paper is an attempt to summarise the last 20{\&}nbsp;years of cognitive load theory and to sketch directions for future research.}
+      \field{issn}{1573-336X}
+      \field{journaltitle}{Educational Psychology Review}
+      \field{note}{PII: 9465}
+      \field{number}{2}
+      \field{pagination}{page}
+      \field{shortjournal}{Educ Psychol Rev}
+      \field{title}{Cognitive Architecture and Instructional Design: 20 Years Later}
+      \field{volume}{31}
+      \field{year}{2019}
+      \field{pages}{261\bibrangedash 292}
+      \range{pages}{32}
+      \verb{doi}
+      \verb 10.1007/s10648-019-09465-5
+      \endverb
+      \verb{file}
+      \verb Sweller, van Merri{\"e}nboer et al. 2019 - Cognitive Architecture and Instructional Design:Attachments/Sweller, van Merri{\"e}nboer et al. 2019 - Cognitive Architecture and Instructional Design.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s10648-019-09465-5
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s10648-019-09465-5
+      \endverb
+    \endentry
+    \entry{Thepandasdevelopmentteam.2025}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a70a34e027eec45fe025cb823facb0d8}{%
+           family={{The pandas development team}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Zenodo}%
+      }
+      \strng{namehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{fullhash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{fullhashraw}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{bibnamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorbibnamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authornamehash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorfullhash}{a70a34e027eec45fe025cb823facb0d8}
+      \strng{authorfullhashraw}{a70a34e027eec45fe025cb823facb0d8}
+      \field{sortinit}{T}
+      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Pandas is a powerful data structures for data analysis, time series, and statistics. If you use this software, please cite it as below.}
+      \field{title}{pandas-dev/pandas: Pandas}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.5281/zenodo.3509134
+      \endverb
+    \endentry
+    \entry{Wyrwich.Inpress}{article}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9900fafd92aa05a2f5c5691919b051d4}{%
+           family={Domenichini},
+           familyi={D\bibinitperiod},
+           given={Diana},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=949acafb8b5afdd9022d075cdcfe5e5e}{%
+           family={Gombert},
+           familyi={G\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{b621e201b50ef1629b45d8a204617318}
+      \strng{fullhashraw}{b621e201b50ef1629b45d8a204617318}
+      \strng{bibnamehash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authorbibnamehash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{b621e201b50ef1629b45d8a204617318}
+      \strng{authorfullhashraw}{b621e201b50ef1629b45d8a204617318}
+      \field{extraname}{1}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Disciplinary and Interdisciplinary Science Education Research (DISER)}
+      \field{title}{Characterizing Students Energy Learning Trajectories}
+      \field{year}{[In press]}
+    \endentry
+    \entry{Wyrwich.2025}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{f81919b01845195eaa571cb82b208077}
+      \strng{fullhashraw}{f81919b01845195eaa571cb82b208077}
+      \strng{bibnamehash}{f81919b01845195eaa571cb82b208077}
+      \strng{authorbibnamehash}{f81919b01845195eaa571cb82b208077}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{f81919b01845195eaa571cb82b208077}
+      \strng{authorfullhashraw}{f81919b01845195eaa571cb82b208077}
+      \field{extraname}{2}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Physical Review Physics Education Research}
+      \field{number}{1}
+      \field{shortjournal}{Phys. Rev. Phys. Educ. Res.}
+      \field{title}{Tracking students' progression in developing understanding of energy using AI technologies}
+      \field{volume}{21}
+      \field{year}{2025}
+      \verb{doi}
+      \verb 10.1103/PhysRevPhysEducRes.21.010152
+      \endverb
+      \verb{file}
+      \verb Wyrwich, Kubsch et al. 2025 - Tracking students' progression in developing:Attachments/Wyrwich, Kubsch et al. 2025 - Tracking students' progression in developing.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Wyrwich.n.d.}{book}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=ab2b7b193f760aee0d55c49397a14c8a}{%
+           family={Wyrwich},
+           familyi={W\bibinitperiod},
+           given={Tobias},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bf80a7f6c346a5c93141385658ae5be9}{%
+           family={Hott},
+           familyi={H\bibinitperiod},
+           given={Jaika},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7d0b813f0e6399d30a30101cb9c54c53}{%
+           family={Sorge},
+           familyi={S\bibinitperiod},
+           given={Stefan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Kiel}%
+      }
+      \strng{namehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{fullhash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{fullhashraw}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{bibnamehash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authorbibnamehash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authornamehash}{b2b16b8999e10ec17416a6eff41f5344}
+      \strng{authorfullhash}{0a70d78e09d426a6badfc1df1f246f4a}
+      \strng{authorfullhashraw}{0a70d78e09d426a6badfc1df1f246f4a}
+      \field{extraname}{3}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Lehrkräfte Leitfaden Physik}
+      \field{year}{n.d.}
+    \endentry
+    \entry{Yao.2017}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=16daa51911d5b84cc87dc9a752e7945e}{%
+           family={Yao},
+           familyi={Y\bibinitperiod},
+           given={Jian-Xin},
+           giveni={J\bibinithyphendelim X\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c554c862aa7ddfe790c191bb30e1fcd}{%
+           family={Guo},
+           familyi={G\bibinitperiod},
+           given={Yu-Ying},
+           giveni={Y\bibinithyphendelim Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{c5fd9bb0c87d848f54fb473987f15237}
+      \strng{fullhash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{fullhashraw}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{bibnamehash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authorbibnamehash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authornamehash}{c5fd9bb0c87d848f54fb473987f15237}
+      \strng{authorfullhash}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \strng{authorfullhashraw}{a9149f5e6c9609c186c6da9be7e77ffd}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper presents a revised learning progression for the energy concept and initial findings on diverse progressions among subgroups of sample students. The revised learning progression describes how students progress towards an understanding of the energy concept along two progress variables identified from previous studies ? key ideas about energy and levels of conceptual development. To assess students understanding with respect to the revised learning progression, we created a specific instrument, the Energy Concept Progression Assessment (ECPA) based on previous work on assessing students? understanding of energy. After iteratively refining the instrument in two pilot studies, the ECPA was administered to a total of 4550 students (Grades 8?12) from schools in two districts in a major city in Mainland China. Rasch analysis was used to examine the validity of the revised learning progression and explore factors explaining different progressions. Our results confirm the validity of the four conceptual development levels. In addition, we found that although following a similar progression pattern, students? progression rate was significantly influenced by environmental factors such as school type. In the discussion of our findings, we address the non-linear and complex nature of students? progression in understanding energy. We conclude with illuminating our research's implication for curriculum design and energy teaching.}
+      \field{issn}{0950-0693}
+      \field{journaltitle}{International Journal of Science Education}
+      \field{number}{17}
+      \field{pagination}{page}
+      \field{title}{Refining a learning progression of energy}
+      \field{volume}{39}
+      \field{year}{2017}
+      \field{pages}{2361\bibrangedash 2381}
+      \range{pages}{21}
+      \verb{doi}
+      \verb 10.1080/09500693.2017.1381356
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
