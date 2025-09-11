@@ -98,6 +98,26 @@ class DataPrepper:
         return df_wide
 
 
+    # for the new simulation: get scores for each KE, not aggregated over the KEs. Puts a dictionary in the KE_Score column
+    def get_scores_per_KE(self,column_of_interest) -> pd.DataFrame:
+        print(self.df.head(5))
+        ids_with_kes = (
+            self.df
+            .groupby(['sid','task_id','new_task_id'])
+            .apply(lambda g: {ke: score for ke, score in zip(g['KEs'], g['Score'])})
+            .reset_index(name='KE_Scores')
+        )
+        return ids_with_kes
+    # structure the data with sid as keys, task as columns, KE_scores-dicts as cell values
+    def get_wide_scores_per_KE(self) -> pd.DataFrame:
+        score_df = self.get_scores_per_KE('Score')
+        df_wide = score_df.pivot(index= 'sid', columns = 'task_id', values = 'KE_Scores')# do not use .fillna(0)
+        # replace NaN with empty dicts
+        df_wide = df_wide.applymap(lambda x: x if isinstance(x, dict) else {})
+        return df_wide
+
+
+
     # generates a mapping of {task: [KEs]} to look up which KEs are in which task
     def get_task2KE_map(self) -> dict:
         task_df = self._group_by_ids("KEs")
@@ -371,12 +391,15 @@ def compute_mlr():
 main program. Loads in the data, performs all necessary steps on it and outputs it into a interpretable diagram
 '''
 if __name__ == "__main__":
-    PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
+    PATH = 'Masterarbeit/data/student_kes.csv'
     dp = DataPrepper(PATH)
     df = dp.get_scores('Score')
     # stat = StatisticHelper(df)
     #df = dp.get_jaccards('KEs')
     #stat.describeWideDf()
-    mapping = dp.task2KEs()
+    #mapping = dp.task2KEs()
 
-    print(mapping)
+    #print(mapping)
+
+    #print(dp.get_wide_scores_per_KE()['p_ls1_ea1_201_text'])
+    print(dp.get_task2KE_map()['p_ls1_ea1_201_text'])

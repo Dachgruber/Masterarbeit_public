@@ -14,6 +14,7 @@ class TestSimulation:
         self.currentTask = 0 # start with the first task at hand
         self.groundTruth = None # will hold the actual student performance, start with one sample
         self.predictedTruth = None # will hold the predicted performance of one student
+        self.testStudentPool = self.testData.sample(n=10, random_state=42)
 
     # perform every necessary step to get the simulation ready
     def prepareTheSimulation(self):
@@ -22,7 +23,10 @@ class TestSimulation:
 
     # randomly sample one row of the testdata to use as comparison value
     def loadGroundTruth(self):
-        self.groundTruth = self.testData.sample(n=1, random_state=42)
+        self.groundTruth = self.testStudentPool.sample(n=1)
+        # self.groundTruth = self.testData.head(1)
+    
+
 
     
     # reset the simulation
@@ -38,9 +42,23 @@ class TestSimulation:
         # only return the past and the present
         return self.groundTruth.iloc[:, 0:self.currentTask]
 
+    def collapse_scores(self, d, neutral=0.5):
+        """Turn a KE→score dict into a single number, handling NaNs safely."""
+        if not d:
+            return neutral
+        vals = [v for v in d.values() if pd.notna(v)]
+        if not vals:  # all NaNs
+            return neutral
+        return float(np.mean(vals))
+
     # use this as the errorFunction. Takes two scores and returns, how well they match
     # 0 = maximal difference, 1 = maximal similarity
     def errorFunction(self, truth, pred):
+
+        # apply: if truth is a dictionary, sum first
+        if type(truth) == dict:
+            truth = self.collapse_scores(truth)
+
         # use exponential decay, having higher penalty for smaller differences
         # return math.exp(-abs(truth - pred))
         # this is a less harsh error function
@@ -63,7 +81,7 @@ class TestSimulation:
     # same logic as above, but only for i = currentTask
     def scoreOnlyNextPrediction(self, predictedTruth):
         truth = self.groundTruth.iloc[0][self.currentTask ]
-        pred = predictedTruth.iloc[0][self.currentTask]
+        pred = predictedTruth.iloc[0]
 
         return self.errorFunction(truth,pred)
 
@@ -71,6 +89,7 @@ class TestSimulation:
     # takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
     # the resulting performance over time.
     def evaluateModel(self, modelList, numOfTestStudents, predOnlyNextTask = False):
+        self.testStudentPool = self.testData.sample(n=numOfTestStudents, random_state=42)
 
         self.prepareTheSimulation()
 
@@ -88,12 +107,14 @@ class TestSimulation:
                 self.loadGroundTruth()
                  # reset each time to start at task 0
                 self.reset()
+                # TODO: I somehow fucked up the two for loops. These should sync, so that both either work with groundTruth or all_tasks to handel missing values
                 for stp in range(len(self.groundTruth.columns)):
-                    print(f'{name}: Working on Step {stp} of Student {n_std}')
+                    print(f'\n{name}: Working on Step {stp} of Student {n_std}: {self.groundTruth.index.values.astype(int)[0]}')
                    
 
                     present = self.getCurrentResults()
-                    prediction = model.predict(present)
+                    print(f" Current Task: {self.currentTask } with KEs: { self.groundTruth.iloc[0][self.currentTask ]}")
+                    prediction = model.predict(present, self.currentTask)
 
                     # print("Expected columns:", len(self.groundTruth.columns))
                     # print("Predicted columns:", len(prediction.columns))
@@ -112,9 +133,9 @@ class TestSimulation:
 
                     self.step()
                 # end of simulation of 1 student
-                # as we added the errors for every test students, divide by the number to get the average
-                model_result_per_step = np.divide(model_result_per_step, numOfTestStudents)
             # end of simulation of every student
+            # as we added the errors for every test students, divide by the number to get the average
+            model_result_per_step = np.divide(model_result_per_step, numOfTestStudents)
 
             # save the name of the tested model and the result in a seperate list, after testing every student    
             model_names.append(name)
@@ -140,6 +161,7 @@ class TestSimulation:
         plt.savefig("my_plot.png")
         # plt.show()
 
+
 # the testModel just gives out predictions of one for every task provided
 class identityModel:
     def __init__(self, lenOfDataset):
@@ -156,11 +178,11 @@ class diceThrow:
         return pd.DataFrame([[random.randint(0,6)] * self.len])
 
 if __name__ == "__main__":
-    PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
+    PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
-    pdf = prepper.get_wide_scores() # sid as key, task_id as columns
+    pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
-    print(pdf.head(20))
+    # print(pdf.head(20))
     # mdl1 = identityModel(lenOfDataset)
     # mdl2 = diceThrow(lenOfDataset)
 
@@ -173,7 +195,7 @@ if __name__ == "__main__":
     # mdl5 = models.BKT()
     # mdl5.prep()
     
-    mdl6 = models.newJaccardModel(lenOfDataset)
+    mdl6 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.001)
     mdl6.prep()
 
     sim = TestSimulation(pdf)
