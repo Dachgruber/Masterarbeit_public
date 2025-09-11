@@ -5,7 +5,7 @@ import ast # for parsing stringified lists
 from pyBKT.models import Model as BKTBase
 
 
-PATH = 'Masterarbeit/Masterarbeit/data/student_kes.csv'
+PATH = 'Masterarbeit/data/student_kes.csv'
 class Model:
 
     def prep(self):
@@ -56,9 +56,13 @@ class JaccardModel(Model):
 
         return pd.DataFrame([predictions], columns=all_tasks)
 
+'''
+The new version of the Jaccard Model. Tracks exposures to certain KEs and how well they were showen in the past (mastery).
+'''
 class newJaccardModel(Model):
-    def __init__(self, lenOfDataset):
+    def __init__(self, lenOfDataset, blendingRatio = 0.5):
         self.len = lenOfDataset
+        self.blendingRatio = blendingRatio
         self.df = None
 
     def prep(self):
@@ -66,8 +70,17 @@ class newJaccardModel(Model):
         prep = utils.DataPrepper(PATH)
         self.df = prep.get_jaccard_matrix()
         self.task2KEs = prep.get_task2KE_map()
+
+    def collapse_scores(self, d, neutral=0.5):
+        """Turn a KE→score dict into a single number, handling NaNs safely."""
+        if not d:
+            return neutral
+        vals = [v for v in d.values() if pd.notna(v)]
+        if not vals:  # all NaNs
+            return neutral
+        return float(np.mean(vals))
         
-    def predict(self, present) -> pd.DataFrame:
+    def predict(self, present, n_CurrentTask, ) -> pd.DataFrame:
         all_tasks = self.df.columns.tolist()
 
         if present.shape[1] == 0:
@@ -75,62 +88,94 @@ class newJaccardModel(Model):
             return pd.DataFrame([[0.5] * len(all_tasks)], columns=all_tasks)
 
         known_tasks = present.columns
-        known_values = present.iloc[0]
+        known_values = present.iloc[0] #known_values are now dicts with KE-Scores per task
 
 
         ke_scores = {}
         ke_counts = {}
 
-        # count the occurences
-        for t, val in zip(known_tasks, known_values):
+        # go over each task and given score
+        for t, val_dict in zip(known_tasks, known_values):
+            # val_dict is now {KE: score}
+            # print('valdict: ' ,val_dict)
+            # take the score of the task and add it to the corresponding KEs
             for ke in self.task2KEs[t]:
-                ke_scores.setdefault(ke, []).append(val)
-                ke_counts[ke] = ke_counts.get(ke, 0) + 1
+                if ke in val_dict:
+                    score = val_dict[ke]
+                    ke_scores.setdefault(ke, []).append(score)
+                    ke_counts[ke] = ke_counts.get(ke, 0) + 1    # this counts the occurences of the KEs
 
-        # Aggregate student knowledge per KE
-        ke_mastery = {ke: np.mean(vals) for ke, vals in ke_scores.items()}
-        ke_exposures = ke_counts  # how often each KE was shown
+        # Give each KE the mean value for the mastery
+        ke_mastery = {ke: np.nanmean(vals) for ke, vals in ke_scores.items()}
+
+        # how often each KE was shown, chances of actually performing good
+        ke_exposures = ke_counts 
 
 
         predictions = []
-        for target in all_tasks:
-            # most simple case: the target task is already solved
-            if target in known_tasks:
-                pred = known_values[target]
+        # for target in all_tasks:
+        target = all_tasks[n_CurrentTask]
+        # most simple case: the target task is already solved
+        if target in known_tasks:
+            # sum up the whole dictionary to one single score
+            pred = self.collapse_scores(known_values[target])
+            print(f"[{target}] already solved → prediction = {pred:.3f}")
+            # pred = np.mean(list(known_values[target].values()))
+        else:
+            # Weighted average using Jaccard similarities. Averages the score of one task and uses it to compute
+            # the prediciton
+                    
+            # TODO: check if the jaccards are actually correct
+            # get the Jaccards from the target task to every other task. Skip already known tasks
+            sims = self.df.loc[known_tasks, target]
+            weights = sims.values # these are the raw jaccard indices
+            
+            # this averages the achieved score on each task (over each provided KE)
+            values = [self.collapse_scores(d) for d in known_values.values]
+
+            # compute the weighted sum of all values using the dot-product of weight vec and value vec
+            numer = np.dot(weights, values) 
+            denom = np.sum(weights)         
+            base_pred = numer / denom if denom > 0 else 0.5 # if every weight is 0, default to .5
+            print(f"\n[{target}] BASE PREDICTION")
+            print(f"  sims (weights): {weights}")
+            print(f"  values:        {values}")
+            print(f"  numerator:     {numer:.3f}")
+            print(f"  denominator:   {denom:.3f}")
+            print(f"  → base_pred = {base_pred:.3f}")
+
+            # Adjust with KE knowledge confidence
+            target_kes = self.task2KEs[target]
+            ke_contribs = []
+
+            for ke in target_kes: # iterate over each KE needed for target
+                if ke in ke_mastery: # If KE hasnt been seen, skip it
+
+                    # Confidence weighting (more exposures -> more reliable)
+                    exposure = ke_exposures[ke]
+                    confidence = exposure / (exposure + 2)  # Laplace-style smoothing
+
+                    # blend students mastery of KE with neutral baseline
+                    contrib = confidence * ke_mastery[ke] + (1-confidence) * 0.5
+                    ke_contribs.append(contrib)
+
+                    print(f"    KE {ke}: mastery={ke_mastery[ke]:.3f}, "
+                    f"exposure={exposure}, conf={confidence:.3f} "
+                    f"→ contrib={contrib:.3f}")
+
+            if ke_contribs:
+                ke_adjusted = np.mean(ke_contribs)
+                pred = (self.blendingRatio * base_pred + (1-self.blendingRatio) * ke_adjusted)  # blend Jaccard & KE signal
+                print(f"  KE contribs mean = {ke_adjusted:.3f}")
+                print(f"  FINAL pred = {self.blendingRatio}*{base_pred:.3f} + {1-self.blendingRatio}*{ke_adjusted:.3f} = {pred:.3f}")
             else:
-                # Weighted average using Jaccard similarities
-                # We expect a high Jaccard stands for high regression
-                sims = self.df.loc[known_tasks, target]
-                weights = sims.values
-                values = known_values.values
+                pred = base_pred
+                print(f"  No KE info → using base_pred = {pred:.3f}")
+            
+        predictions.append(pred)
 
-                # This is the vanilla prediction
-                numer = np.dot(weights, values)
-                denom = np.sum(weights)
-                base_pred = numer / denom if denom > 0 else 0.5
-
-                # Adjust with KE knowledge confidence
-                target_kes = self.task2KEs[target]
-                ke_contribs = []
-                for ke in target_kes: # iterate over each KE needed for target
-                    if ke in ke_mastery: # If KE hasnt been seen, skip it
-
-                        # Confidence weighting (more exposures -> more reliable)
-                        exposure = ke_exposures[ke]
-                        confidence = exposure / (exposure + 2)  # Laplace-style smoothing
-
-                        # blend students mastery of KE with neutral baseline
-                        ke_contribs.append(confidence * ke_mastery[ke] + (1-confidence) * 0.5)
-
-                if ke_contribs:
-                    ke_adjusted = np.mean(ke_contribs)
-                    pred = (0.5 * base_pred + 0.5 * ke_adjusted)  # blend Jaccard & KE signal
-                else:
-                    pred = base_pred
-
-            predictions.append(pred)
-
-        return pd.DataFrame([predictions], columns=all_tasks)
+        # return pd.DataFrame([predictions], columns=all_tasks)
+        return pd.DataFrame([predictions])
 
 class KE_Tracing(Model):
     def __init__(self, lenOfDataset):
