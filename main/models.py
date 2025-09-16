@@ -80,12 +80,12 @@ class newJaccardModel(Model):
             return neutral
         return float(np.mean(vals))
         
-    def predict(self, present, n_CurrentTask, ) -> pd.DataFrame:
+    def predict(self, present, currentTaskName, ) -> pd.DataFrame:
         all_tasks = self.df.columns.tolist()
 
         if present.shape[1] == 0:
             # No known data yet — return neutral prediction
-            return pd.DataFrame([[0.5] * len(all_tasks)], columns=all_tasks)
+            return pd.DataFrame([0.5])# pd.DataFrame([[0.5] * len(all_tasks)], columns=all_tasks)
 
         known_tasks = present.columns
         known_values = present.iloc[0] #known_values are now dicts with KE-Scores per task
@@ -102,6 +102,8 @@ class newJaccardModel(Model):
             for ke in self.task2KEs[t]:
                 if ke in val_dict:
                     score = val_dict[ke]
+                    if np.isnan(score):
+                        raise ArithmeticError(f'KE Mastery of {ke} has a corrupt score of {score}')
                     ke_scores.setdefault(ke, []).append(score)
                     ke_counts[ke] = ke_counts.get(ke, 0) + 1    # this counts the occurences of the KEs
 
@@ -114,7 +116,7 @@ class newJaccardModel(Model):
 
         predictions = []
         # for target in all_tasks:
-        target = all_tasks[n_CurrentTask]
+        target = currentTaskName
         # most simple case: the target task is already solved
         if target in known_tasks:
             # sum up the whole dictionary to one single score

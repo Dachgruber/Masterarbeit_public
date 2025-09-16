@@ -26,7 +26,7 @@ class DataPrepper:
         if path is None: 
             raise ValueError("No Path is given to the Prepper!")
         self.PATH = path 
-        self.df = pd.read_csv(self.PATH)
+        self.df = pd.read_csv(self.PATH).fillna(0) # fill the nan-values with 0s (equal to "KE not shown") to streamline the analysis
 
     # group the table by the task_ids and collect every entry in column of interest in a set
     def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
