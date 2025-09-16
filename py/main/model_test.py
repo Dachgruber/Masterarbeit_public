@@ -60,9 +60,9 @@ class TestSimulation:
             truth = self.collapse_scores(truth)
 
         # use exponential decay, having higher penalty for smaller differences
-        # return math.exp(-abs(truth - pred))
+        return math.exp(-abs(truth - pred))
         # this is a less harsh error function
-        return 1 / (1 + abs(truth - pred)) 
+        # return 1 / (1 + abs(truth - pred)) 
 
     # gets a predicted dataset and calculates the score of the prediciton per task
     def scorePredictions(self, predictedTruth):
@@ -75,15 +75,17 @@ class TestSimulation:
 
             # save the score for the prediciton. we acc later so that we can plot the results
             results.append(self.errorFunction(truth, pred))
-        
+
         return results
 
     # same logic as above, but only for i = currentTask
     def scoreOnlyNextPrediction(self, predictedTruth):
         truth = self.groundTruth.iloc[0][self.currentTask ]
         pred = predictedTruth.iloc[0]
-
-        return self.errorFunction(truth,pred)
+        error = self.errorFunction(truth,pred) 
+        if np.isnan(error):
+            raise ArithmeticError(f'Scoring truth: {truth} and pred: {pred} resulted in {error}, which is bad.')
+        return error
 
 
     # takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
@@ -107,14 +109,17 @@ class TestSimulation:
                 self.loadGroundTruth()
                  # reset each time to start at task 0
                 self.reset()
+
+                all_tasks = model.df.columns.tolist()
                 # TODO: I somehow fucked up the two for loops. These should sync, so that both either work with groundTruth or all_tasks to handel missing values
+                # for stp in range(len(all_tasks)):
                 for stp in range(len(self.groundTruth.columns)):
                     print(f'\n{name}: Working on Step {stp} of Student {n_std}: {self.groundTruth.index.values.astype(int)[0]}')
                    
 
                     present = self.getCurrentResults()
                     print(f" Current Task: {self.currentTask } with KEs: { self.groundTruth.iloc[0][self.currentTask ]}")
-                    prediction = model.predict(present, self.currentTask)
+                    prediction = model.predict(present, self.groundTruth.columns[self.currentTask]) # give the model the present values and the current task name
 
                     # print("Expected columns:", len(self.groundTruth.columns))
                     # print("Predicted columns:", len(prediction.columns))
@@ -129,13 +134,16 @@ class TestSimulation:
                     # save the result for every step in the prediction. 
                     # calculate the mean of the error list to get the average error of the prediction
                     # sum to the previous results
-                    model_result_per_step[stp] += (np.mean(error_list))
-
+                    mean = np.mean(error_list)
+                    if np.isnan(mean):
+                        raise ArithmeticError(f'Final Result is: {model_result_per_step[stp]}, having Errors: {error_list} with mean: {np.mean(error_list)}')
+                    model_result_per_step[stp] += (mean)
                     self.step()
                 # end of simulation of 1 student
             # end of simulation of every student
             # as we added the errors for every test students, divide by the number to get the average
             model_result_per_step = np.divide(model_result_per_step, numOfTestStudents)
+            
 
             # save the name of the tested model and the result in a seperate list, after testing every student    
             model_names.append(name)
@@ -195,13 +203,13 @@ if __name__ == "__main__":
     # mdl5 = models.BKT()
     # mdl5.prep()
     
-    mdl6 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.001)
+    mdl6 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
     mdl6.prep()
 
     sim = TestSimulation(pdf)
     sim.evaluateModel([
         ('new Jaccard', mdl6)
-    ],10, True)
+    ],100, True)
     # sim.evaluateModel([
     #     ('Identity of 0', mdl1),
     #     ('D6 Dice Throw',mdl2),
