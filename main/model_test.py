@@ -8,23 +8,63 @@ import random
 import matplotlib.pyplot as plt
 import models
 import utils
+
+from sklearn.metrics import roc_auc_score
 class TestSimulation:
-    def __init__(self, testdata: pd.DataFrame):
+    def __init__(self, testdata: pd.DataFrame, bucket: str, method: str, **kwargs):
         self.testData = testdata
         self.n_currentTask = 0 # start with the first task at hand
         self.groundTruth = None # will hold the actual student performance, start with one sample
         self.predictedTruth = None # will hold the predicted performance of one student
-        self.testStudentPool = self.testData.sample(n=10, random_state=42)
+        self.testStudentPool = None # will hold the testStudents to use for the simulation
+        self.bucket = bucket
+        self.method = method
+        self.methodArgs = kwargs
+
+        # Precompute solved-task counts per student
+        self.solved_counts = self.testData.applymap(lambda x: bool(x)).sum(axis=1)
 
     # perform every necessary step to get the simulation ready
-    def prepareTheSimulation(self):
+    def prepareTheSimulation(self, numOfTestStudents, bucket = "cold"):
+        self.sampleStudents(bucket= bucket, n=numOfTestStudents)
         self.loadGroundTruth()
         self.reset()
 
+    def sampleStudents(self, bucket: str, n:int, randomState: int = 42):
+        """
+        Selects students based on how many tasks they've solved.
+        Buckets:
+          - "cold": 0-20 tasks
+          - "mid": 21-40 tasks
+          - "long": 41-55 tasks
+          - "complete": > 55
+          - "all": every student available
+        """
+        if bucket == "cold":
+            pool = self.testData[(self.solved_counts >= 0) & (self.solved_counts <= 20)]
+        elif bucket == "mid":
+            pool = self.testData[(self.solved_counts >= 21) & (self.solved_counts <= 40)]
+        elif bucket == "long":
+            pool = self.testData[(self.solved_counts >= 41) & (self.solved_counts <= 55)]
+        elif bucket == "complete":
+            pool = self.testData[(self.solved_counts > 55)]
+        elif bucket == "all":
+            pool = self.testData
+        else:
+            raise ValueError(f"Unknown bucket '{bucket}'. Use 'cold', 'mid', or 'long'.")
+
+        if n > len(pool):
+            raise ValueError(f"Not enough students in bucket '{bucket}' (requested {n}, available {len(pool)}).")
+
+        self.testStudentPool = pool.sample(n=n, random_state=randomState)
+        return self.testStudentPool
+
+
     # randomly sample one row of the testdata to use as comparison value
     def loadGroundTruth(self):
+        if self.testStudentPool is None:
+            raise RuntimeError("No students sampled yet. Call sampleStudents() first.")
         self.groundTruth = self.testStudentPool.sample(n=1)
-        # self.groundTruth = self.testData.head(1)
     
     # reset the simulation
     def reset(self):
@@ -39,7 +79,7 @@ class TestSimulation:
         # only return the past, excluding the n_currentTask
         return self.groundTruth.iloc[:, 0:self.n_currentTask]
 
-    def collapse_scores(self, d, neutral=0.5):
+    def collapse_scores(self, d, neutral=0):
         """
         Turn a KE→score dict into a single number, handling NaNs safely.
         """
@@ -51,7 +91,7 @@ class TestSimulation:
         return float(np.mean(vals))
 
 
-    def errorFunction(self, truth: float, pred: float, method: str = "abs", **kwargs) -> float:
+    def errorFunction(self, truth: float, pred: float) -> float:
         """
         Compute similarity / error-based accuracy between truth and pred.
 
@@ -69,6 +109,9 @@ class TestSimulation:
             - "gauss"     : exp(-d² / (2*sigma²))
             - "norm_mae"  : max(0, 1 - |d| / scale)
             - "sigmoid"   : 1 / (1 + exp(k*(|d|-1)))
+            - "mse"       : 1 - d ** 2
+            - "acc"       : 1 if truth > 0.5 and pred > 0.5, else 0
+            - "auc        : just return truth and pred for special handling later
 
         kwargs : optional parameters (scale, max_diff, sigma, k, ...)
 
@@ -81,9 +124,12 @@ class TestSimulation:
         if type(truth) == dict:
             truth = self.collapse_scores(truth)
 
-        d = abs(truth - pred)
+        if type(pred) == pd.Series:
+            pred = pred[0]
 
-        match method:
+        d = abs(truth - pred)
+        kwargs = self.methodArgs
+        match self.method:
             case "abs":
                 return 1 / (1 + d)
 
@@ -107,6 +153,18 @@ class TestSimulation:
                 k = kwargs.get("k", 1.0)
                 return 1 / (1 + math.exp(k*(d - 1)))
 
+            case "mse":
+                return 1 - d ** 2
+
+            case "acc":
+                thr_truth = 1 if truth >= 0.5 else 0
+                thr_pred = 1 if pred >= 0.5 else 0
+                return 1.0 if thr_truth == thr_pred else 0.0
+
+            case "auc":
+                # For AUC we can’t compute per-task score directly.
+                # Instead, return raw truth/pred pairs and aggregate later.
+                return truth, pred
             case _:
                 raise ValueError(f"Unknown similarity method: {method}")
 
@@ -125,16 +183,24 @@ class TestSimulation:
     #     return results
 
 
-    def scorePrediction(self, predictedTruth: float, method: str, **kwargs) -> float:
+    def scorePrediction(self, predictedTruth: float) -> float:
         '''
         takes a prediction and compares it to the result of the current task using the provided method
         '''
         truth = self.groundTruth.iloc[0][self.n_currentTask ]
         pred = predictedTruth.iloc[0]
-        error = self.errorFunction(truth, pred, method, **kwargs) 
+        error = self.errorFunction(truth, pred) 
+
+        # if method == "auc":
+        #     truths, preds = zip(*results)
+        #     try:
+        #         return [roc_auc_score(truths, preds)]
+        #     except:
+        #         return [0.5]  # fallback if all labels are same
 
         if np.isnan(error):
             raise ArithmeticError(f'Scoring truth: {truth} and pred: {pred} resulted in {error}, which is bad.')
+
         return error
 
 
@@ -144,9 +210,8 @@ class TestSimulation:
         takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
         the resulting performance over time.
         '''
-        # draw some teststudents and save it into the testing pool. Then, do the other prep work
-        self.testStudentPool = self.testData.sample(n=numOfTestStudents, random_state=42)
-        self.prepareTheSimulation()
+
+        self.prepareTheSimulation(numOfTestStudents, bucket = self.bucket)
 
         # used for displaying the graph at the end
         model_names = []
@@ -175,7 +240,7 @@ class TestSimulation:
                     prediction = model.predict(present, self.groundTruth.columns[self.n_currentTask]) # give the model the present values and the current task name
 
                     # score the predictions, give out error for the current task
-                    error = self.scorePrediction(prediction, method = "gauss", sigma = 1.0 )
+                    error = self.scorePrediction(prediction)
                     if np.isnan(error):
                         raise ArithmeticError(f'Final Result is: {model_result_per_step[stp]}, having error: {error}')
                         
@@ -193,24 +258,28 @@ class TestSimulation:
             results_every_model.append(model_result_per_step)
 
         # end of simulation of every model           
-        
+        return model_names, results_every_model
         # Plot all result lists in one figure
-        plt.figure(figsize=(10, 6))  # Adjust size as needed
+        # plt.figure(figsize=(10, 6))  # Adjust size as needed
 
-        for i, res in enumerate(results_every_model):
-            print(res)
-            plt.plot(res, label=model_names[i] if i < len(model_names) else f'Model {i+1}')
+        # for i, res in enumerate(results_every_model):
+        #     print(res)
+        #     series = pd.Series(res)
+        #     # Rolling mean with window=5
+        #     smoothed = series.rolling(window=5, min_periods=1).mean()
+        #     cumulative = series.expanding().mean()
+        #     plt.plot(cumulative, label=model_names[i] if i < len(model_names) else f'Model {i+1}')
 
-        plt.xlabel('Anzahl der bearbeiteten Aufgaben') 
-        plt.ylabel('Genauigkeit der Vorhersage')
-        plt.title('Model Results Comparison')
-        plt.legend()
-        plt.grid(True)
-        plt.tight_layout()
+        # plt.xlabel('Anzahl der bearbeiteten Aufgaben') 
+        # plt.ylabel('Genauigkeit der Vorhersage')
+        # plt.title('Model Results Comparison')
+        # plt.legend()
+        # plt.grid(True)
+        # plt.tight_layout()
 
-        # save the fig or plot it inline
-        # plt.savefig("Plot_Simulation.png")
-        plt.show()
+        # # save the fig or plot it inline
+        # # plt.savefig("Plot_Simulation.png")
+        # plt.show()
 
 
 # the testModel just gives out predictions of one for every task provided
@@ -218,15 +287,14 @@ class identityModel:
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
 
-    def predict(self, present):
-        return pd.DataFrame([[0] * self.len])
-
+    def predict(self, present, currentTask):
+        return  pd.DataFrame([0])
 class diceThrow:
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
 
-    def predict(self, present):
-        return pd.DataFrame([[random.randint(0,6)] * self.len])
+    def predict(self, present, currentTask):
+        return  pd.DataFrame([random.randint(0,1)])
 
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
@@ -246,13 +314,32 @@ if __name__ == "__main__":
     # mdl5 = models.BKT()
     # mdl5.prep()
     
-    mdl6 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
-    mdl6.prep()
+    mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
+    mdl1.prep()
 
-    sim = TestSimulation(pdf)
-    sim.evaluateModel([
-        ('new Jaccard', mdl6)
-    ],32)
+    mdl2 = diceThrow(lenOfDataset)
+    mdl3 = identityModel(lenOfDataset)
+
+    sim1 = TestSimulation(pdf, bucket = "long", method = "gauss", sigma = 1.0)
+    sim2 = TestSimulation(pdf, bucket = "complete", method = "mse", sigma = 1.0)
+    sim3 = TestSimulation(pdf, bucket = "complete", method = "acc", sigma = 1.0)
+
+    sim1.evaluateModel([
+        ('Jaccard 0.5', mdl1),
+        ('Dice Throw', mdl2),
+        ('Identity', mdl3),
+    ],2)
+    # sim2.evaluateModel([
+    #     ('Jaccard 0.5', mdl1),
+    #     ('Dice Throw', mdl2),
+    #     ('Identity', mdl3),
+    # ],2)
+    # sim3.evaluateModel([
+    #     ('Jaccard 0.5', mdl1),
+    #     ('Dice Throw', mdl2),
+    #     ('Identity', mdl3),
+    # ],2)
+    
 
 
     # Plot the different error functions
