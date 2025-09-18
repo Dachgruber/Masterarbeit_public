@@ -1,0 +1,48 @@
+\section{Vergleich zu Knowledge Tracing-Ansätzen}
+
+Das erweiterte Jaccard-Modell weist in seiner Grundidee enge Parallelen zu etablierten Verfahren des \textit{Knowledge Tracing} auf. 
+Insbesondere lassen sich Gemeinsamkeiten und Unterschiede zum klassischen \textit{Bayesian Knowledge Tracing} (BKT) sowie zum moderneren \textit{Deep Knowledge Tracing} (DKT) herausarbeiten. 
+
+\subsection*{Gemeinsamkeiten mit BKT}
+\begin{itemize}
+    \item \textbf{Arbeiten auf KE-Ebene:} 
+    Sowohl das erweiterte Jaccard-Modell als auch BKT führen eine fortlaufende Schätzung der Beherrschung einzelner \textit{Knowledge Elements} (KEs).
+    \item \textbf{Mastery als zentrale Größe:} 
+    In beiden Ansätzen wird für jedes KE ein Maß der Beherrschung bestimmt. 
+    Im Jaccard-Modell entspricht dies dem Mittelwert der bisherigen Scores (\textit{mastery}), während BKT eine Wahrscheinlichkeit für den Zustand ,,beherrscht / nicht beherrscht`` modelliert. 
+    \item \textbf{Fortlaufende Aktualisierung:} 
+    Jede neue Beobachtung verändert die Mastery-Einschätzung. 
+    Mit steigender Anzahl an Beobachtungen wird die Schätzung stabiler (im Jaccard-Modell durch den \textit{confidence}-Faktor, in BKT durch die Bayes’schen Updates). 
+    \item \textbf{Vorhersage zukünftiger Aufgaben:} 
+    Beide Verfahren zielen darauf ab, die Leistung in zukünftigen Aufgaben zu prognostizieren, basierend auf der bisher beobachteten Beherrschung der relevanten KEs. 
+\end{itemize}
+
+\subsection*{Unterschiede zu BKT}
+\begin{itemize}
+    \item \textbf{Modellierung:} 
+    Das Jaccard-Modell arbeitet heuristisch mit Mittelwerten, Gewichtungen und Glättung, 
+    während BKT probabilistisch vorgeht und Übergangswahrscheinlichkeiten für Lernen, Vergessen, Raten (\textit{guess}) und Fehler (\textit{slip}) explizit modelliert. 
+    \item \textbf{Einbezug von Aufgabenstruktur:} 
+    Das Jaccard-Modell kombiniert die KE-Schätzung zusätzlich mit der strukturellen Ähnlichkeit von Aufgaben (Jaccard-Matrix), was in BKT nicht vorgesehen ist. 
+    \item \textbf{Parametrisierung:} 
+    BKT benötigt für jedes KE spezifische Parameter, die typischerweise geschätzt werden müssen. 
+    Das Jaccard-Modell kommt ohne explizite Parameterschätzung aus und basiert direkt auf den Daten. 
+\end{itemize}
+
+\subsection*{Vergleich mit Deep Knowledge Tracing (DKT)}
+\begin{itemize}
+    \item \textbf{Gemeinsamkeiten:} 
+    Sowohl DKT als auch das erweiterte Jaccard-Modell verarbeiten die Sequenz der bisherigen Bearbeitungen, um Vorhersagen für zukünftige Aufgaben zu treffen. 
+    Beide berücksichtigen somit nicht nur den letzten Zustand, sondern die gesamte Lernhistorie. 
+    \item \textbf{Unterschiede:} 
+    DKT setzt auf rekurrente neuronale Netze (z.\,B. LSTMs), die komplexe zeitliche Muster in den Bearbeitungssequenzen lernen können. 
+    Das Jaccard-Modell hingegen verwendet explizite, interpretierbare Größen (\textit{mastery}, \textit{exposure}, \textit{confidence}) und eine lineare Kombination mit Aufgabenähnlichkeiten. 
+    Während DKT automatisch verborgene Abhängigkeiten erlernt, bleibt das Jaccard-Modell transparent, aber in seiner Ausdruckskraft eingeschränkter. 
+    \item \textbf{Modellkomplexität:} 
+    DKT erfordert eine aufwendige Modellierung und Training auf großen Datenmengen, 
+    wohingegen das Jaccard-Modell leichtgewichtig ist und keine komplexen Lernverfahren benötigt. 
+\end{itemize}
+
+\subsection*{Zusammenfassung}
+Das erweiterte Jaccard-Modell kann als ein Mittelweg zwischen heuristischen, transparenten Ansätzen (BKT) und hochflexiblen, aber schwer interpretierbaren Verfahren (DKT) verstanden werden. 
+Es verbindet die Idee einer KE-basierten Mastery-Schätzung mit der strukturellen Information aus Aufgabenähnlichkeiten und bleibt dabei leichtgewichtig und nachvollziehbar. 
