@@ -90,14 +90,11 @@ class newJaccardModel(Model):
         known_tasks = present.columns
         known_values = present.iloc[0] #known_values are now dicts with KE-Scores per task
 
-
         ke_scores = {}
         ke_counts = {}
 
         # go over each task and given score
         for t, val_dict in zip(known_tasks, known_values):
-            # val_dict is now {KE: score}
-            # print('valdict: ' ,val_dict)
             # take the score of the task and add it to the corresponding KEs
             for ke in self.task2KEs[t]:
                 if ke in val_dict:
