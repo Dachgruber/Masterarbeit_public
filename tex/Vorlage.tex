@@ -147,6 +147,7 @@ Eine andere Perspektive bietet das Forschungsfeld rund um den Einsatz von künst
 %\cleardoubleoddpage
 \setcounter{page}{1}
 \chapter{Theoretischer Hintergrund}
+\section{Das Energiekonzept}
 Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen zum Energiekonzept erlernen sollten: 1) Energie manifestiert sich in verschiedenen Formen, 2) Energie kann zwischen diesen Formen umgewandelt werden, 3) Bei der Umwandlung findet immer eine gewissen Entwertung statt und 4) die Gesamtenergie wird erhalten \parencite{Duit.1986,Neumann.2013,Chen.2014}. Dabei ist die Reihenfolge entscheidend: viele Studien haben bestätigt, dass Lernende zunächst mehrere Energieformen unterscheiden lernen, bevor sie Umwandlung und Entwertung verstehen können. Die Energieerhaltung wird, wenn überhaupt, erst am Ende der Schulkarriere durchdrungen und verstanden \parencite{HerrmannAbell.2018,Neumann.2013,Lee.2010}.\\
 
 \textcite{Neumann.2013} postulieren, dass die Progression über diese vier Stufen am besten als \textit{Knowledge integration}, also Integration von Wissen, aufgefasst werden kann. Nach der \textit{Knowledge Integration Theory (KIT)} von \textcite{Clark.2013} erhalten Lernende ein tiefergehendes Verständnis innerhalb einer Domäne durch erbauen eines komplexen Wissensnetzes. Ein Netz enthält dabei viele einzelne, untereinander vernetzte Bausteine, die sogenannten \textit{Ideas}. Diese Bausteine  unterschiedlichen Typs können Beobachtungen, Modellvorstellungen, Fakten uvm sowohl aus Alltagserfahrungen als auch Schulunterricht sein. Über die Zeit erlernen die SuS neue Ideen und Verknüpfungen, bauen alte Verknüpfungen ab oder restrukturieren ihre bestehende Wissensbasis in ein neues, verbessertes Netz. Außerdem können Verknüpfungen zwischen zwei zunächst disjunkten Netzen entstehen, welche durch fortschreitender Vernüpfung zusammenwachsen können. \textit{KIT} beschreibt außerdem das Phänomen, dass einige Bausteine, sogenannte \textit{Core Ideas}, für die Vernetzung in und über Netze hinweg eine größere Rolle spielen als andere. Außerdem wird beschrieben, dass Fehlvorstellungen in den Wissensnetzen als isolierte Inseln auftreten, in denen zentrale Verknüpfungen fehlen oder wissenschaftlich falsch gezogen wurden. Ziel einer Bildungseinrichtung sollte es also sein, den Lernenden die Konstruktion eines komplexen, Domänen-übergreifenden Wissensnetzes zu ermöglichen. \textit{KIT} beschreibt aber auch den Gegenfall: bei mangelnder Unterstützung entwickeln SuS nur kleine, fragmentierte Wissensinseln, welche nur wenige Bausteine beinhalten. Letzteres deckt sich mit der Beschreibung von \textcite{diSessa.1988}: \textit{Knowledge in pieces}.
@@ -155,6 +156,15 @@ Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen 
 In den Schulcurricula findet sich Energie zentral entweder als Basiskonzept \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} oder als \textit{Core Idea} \parencite{NationalResearchCouncil.2012} wieder.
 
 - Bedeutung für die Schule erklären, Bogen schlagen zur Leistungsvorhersage. Problem: man kann nicht in den Schädel hineinschauen
+\section{Klassische Ansätze zur Wissensmodellierung}
+
+Das erweiterte Jaccard-Modelle besitzt in seinen Grundideen Parallelen zu anderen, etablierten Verfahren des \textit{Knowledge Tracing}, welche dasselbe Ziel mit unterschiedlichen Ansätzen verfolgen. Hier soll als Auswahl das klassische Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} sowie der etwas modernere Ansatz des Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015} betrachtet werden.\\
+
+Beim BKT wird die Wissensentwicklung in einem Markov-Modell erfasst. Alle lernbare Elemente (im orginalen Paper von \textcite{Corbett.1995} als \textit{Coding Rule} beschrieben) existieren in zwei Zuständen: erlernt oder nicht-erlernt. Das Erlernen des Elements erfolgt entweder vor den Aufgaben ( z.B. durch das Lesen eines Einleitungstextes) oder bei einer geeigneten Lerngelegenheit (z.B. durch das Bearbeiten von Aufgaben). ein Vergessen von Elementen wird in der ursprünglichen Form des BKT nicht modelliert. Während der Aufgabenbearbeitung erfasst das BKT-Modell nun, mit welcher Wahrscheinlichkeit ein Element bereits erlernt wurde - also vom nicht-erlernten zum erlernten Zustand gewechselt ist. Das Schlüsselwort ist hier die Probabilistik: Selbst beim erfolgreichen Erlernen kann dem Lernenden ein Fehler unterlaufen (benannt als \textit{Slip}), vor dem Erlernen kann er eine Antwort richtig erraten (\textit{Guess}).\\
+
+Ähnlich wie dem Jaccard-Modell werden hier also mehrere Faktoren während der Aufgabenbearbeitung errechnet und mit ihnen eine Vorhersage getroffen. Dabei agiert dieses Modell ebenfalls auf Element-Ebene und versucht, den Lernfortschritt pro \textit{KE} abzubilden. Dennoch unterscheidet sich das BKT-Modell in einem wesentlichen Faktor von dem Jaccard-Ansatz: Die errechneten Einflussfaktoren sind nicht deterministisch, sondern probalisitisch. Dadurch öffnet sich das Modell der Möglichkeit, dass Lernenden Fehler unterlaufen, die keine direkte Schlussfolgerung auf den Lernfortschritt ermöglichen. \\
+
+Das DKT baut diese Öffnung der Möglichkeiten noch weiter aus. Neben der Fehlerwahrscheinlichkeit gehen \textcite{Piech.2015} insbesondere davon aus, dass Lernen nicht binär (,,gelernt``, ,,nicht-gelernt``) abgebildet werden kann und von vielen weiteren Faktoren wie Material, Kontext, Zeitpunkt der Unterrichtsstunde etc. abhängen kann. Eine traditionelle Erweiterung des Modells stößt schnell an die Berechnungsgrenze, weswegen das DKT-Modell auf sogenannte wiederkehrende, neuronale Netze (\textit{Recurrent Neural Networks} kurt \textit{RNN}) setzt. Solche neuronalen Netze können Inputvariablen wie Schülerlösungen aufnehmen und aufgrund ihrer Struktur latente Abhängigkeitsstrukturen und Zusammenhänge erlernen. Ein solches Modell ist dem Jaccard-Ansatz sowie dem BKT in der Hinsicht überlegen: Die Schülerlösungen müssen nun nicht mehr von einem Experten in Knowledge-Elements codiert werden, sondern können aus den Rohdaten selbst heraus erlernt werden. Man spricht hier auch vom \textit{End-to-End-Learning} \parencite{LeCun.2015}.
 
 - Knowledge Tracing erklären, ,,naiver Ansatz`` mit Mengenüberschneidung vielleicht auch denkbar? 
 
@@ -232,15 +242,47 @@ Die Simulation wird für $n = numOfTestStudents$ ,,Sim-Schüler`` durchgeführt 
 \end{algorithm}
 
 
-\section{Jaccard-Index-Modell oder IoU}
+\section{Jaccard-Index-Modell}
 
-Das Jaccard-Index-Modell versucht auf Basis von strukturellen Gemeinsamkeiten zwischen den Aufgaben Vorhersagen über zukünftige Leistung zu erstellen. Dafür merkt sich das Modell, welche \textit{Knowledge Elements} ein Lernender bereits zeigen konnte und wie erfolgreich er sie gezeigt hat. Über Zusammenhänge der \textit{KEs} über Aufgaben hinweg kann eine begründete Annahme gemacht werden, zu welchem Ergebnis der Lernende in der folgenden Aufgabe kommt.\\
-Jede Aufgabe $A$ beinhaltet eine Menge $M$ an \textit{Knowledge Elements}, die in dieser Aufgabe gefordert werden. Diese Information kann aus den vorliegendem Datensatz abgeleitet werden: Jeder Lernende erhielt für jedes \textit{Knowledge Elements} jeder Aufgabe einen \textit{Score}, selbst bei fehlerhafter oder fehlender Bearbeitung (\textit{Score} $=0$). Aus einem Datensatz können also für jede Aufgabe $A$ die notwendigen \textit{Knowledge Elements} gezählt und als Menge gespeichert werden. Diese Mengen liegen dem Modell zur weitere Berechnung vor. Zusätzlich wird basierend auf diesen Mengen eine Jaccard-Matrix erstellt. Werden nun zwei Aufgaben $A_1$ und $A_2$ miteinander verglichen, so wird die Überschneidung dieser Mengen mit dem Jaccard-Index bestimmt. Die Jaccard-Matrix enthält nun für jede dieser Kombinationen aus zwei Aufgaben einen Wert für den Jaccard-Index.\\
+Das Jaccard-Index-Modell bildet das Fundament für die Vorhersagen. \\
+Die Grundidee besteht darin, strukturelle Gemeinsamkeiten zwischen den Aufgaben zu nutzen, um Prognosen über zukünftige Leistung von Lernenden abzuleiten. Die Basis dafür ist die Annahme, dass Aufgaben, die viele identische \textit{Knowledge Elements} enthalten, auch ähnliche Bearbeitungsleitstungen provizieren.
 
-Während der Simulation wird dem Modell eine Liste \textit{present} an Aufgabenlösungen präsentiert.\footnote{Der Score müsste noch nach KEs aufgeteilt werden} Eine Lösung besteht dabei aus mehreren \textit{KE-Scores}, die für jedes \textit{KE} der Aufgabe einzeln übergeben werden. Das Modell fässt zunächst die einzelnen \textit{Scores} pro \textit{KE} zusammen und ermittelt einen durchschnittlichen Wert, welcher als \textit{mastery} abgespeichert wird. Außerdem erfasst das Modell als \textit{exposure}, wie oft das \textit{KE} bereits vorgekommen ist. \footnote{Hier ist noch ein Fehler im Programm, wie diese Werte nun zusammengerechnet werden sollten.}
+Jede Aufgabe $A$ beinhaltet eine Menge $M$ an geforderten \textit{Knowledge Elements}. Diese Information kann aus den zugrundeliegendem Datensatz abgeleitet werden: Für jedes \textit{KE} jeder Aufgabe liegt pro Lernender ein \textit{Score} vor, selbst wenn die Aufgabe fehlerhaft oder vollständig nicht bearbeitet wurde (\textit{Score} $=0$). Aus einem Datensatz können also für jede Aufgabe $A$ die notwendigen \textit{Knowledge Elements} gezählt und als Menge gespeichert werden. \\
+Vergleicht man nun zwei Aufgaben $A_1$ und $A_2$, ergibt sich aus der Überschneidung der Mengen $M_1$ und $M_2$ ein Jaccard-Index, der als Maß der strukturellen Ähnlichkeit interpretiert werden kann. Werden alle Aufgaben paarweise verglichen, ergibt sich die Jaccard-Matrix $J = A \crossproduct A$ mit einem Ähnlichkeitswert für jede mögliche Kombination. Aufgrund der Symmetrie des Jaccard-Indexes handelt es sich um eine Dreiecksmatrix.\\
 
-\section{Knowledge Tracing}
- Funktionsweise als Klassifikator erklären
+Für eine Vorhersage zu einer neuen Aufgabe $A_{neu}$ werden alle bisherigen Aufgabenlösungen eines Lernenden herangezogen. Jede gelöste Aufgabe wird hierfür durch einen Score im Intervall $[0,1]$ bewertet, welche als Zusammenfassung der einzelnen \textit{KE-Scores} gesehen werden kann. Anschließend wird für die Aufgabe $A_{neu}$ die entsprechende Spalte $J_{A_{neu}}$ aus der Jaccard-Matrix $J$ ausgewählt. Der Prognosewert für $A_ {neu}$ ergibt sich nun aus einer gewichteten Summe der bisherigen Scores  (Zeilenindex $i$) gewichtet mit dem Jaccard-Indices $J_{i,A_{neu}}$. Formal handelt es sich hierbei um das Skalarprodukt aus dem Gewichtsvektor $\vec{w} = J_{A_{neu}}$ und dem Scorevektor $\vec{S}$. \\
+
+Dieses Basismodell nutzt ausschließlich die Aufgabenstruktur, um Vorhersagen zu generieren. Es ist daher statisch: Die Informationen aus der bisherigen Bearbeitung fließen nur in Form eines globalen Scores ein, ohne dass zwischen den einzelnen KEs unterschieden wird. Daher ist es nicht möglich, mit diesem Modell Schwachstellen der einzelnen Schülerinnen und Schülern zu indenzifizieren.
+
+\section{Erweiterung durch Knowledge Tracing}
+Zur über die reine Aufgabenstruktur hinauszugehen wird das Jaccard-Index-Modell um das \textit{Knowledge Tracing} erweitert. Dies basiert auf eine simple Annahme: Lernende, die in der Vergangenheit ein bestimmtes \textit{KE} gut bearbeitet haben, werden mit hoher Wahrscheinlichkeit auch zukünftig gute Leistungen in diesem Bereich zeigen. Daher ist es sinnvoll, die Wissensentwicklung über die einzelnen \textit{Knowledge ELements} differenzierter zu betrachten und die Prognose damit dynamischer, aber auch individueller zu gestalten.\\
+
+Für jedes \textit{KE} werden drei Größen während der Simulation fortlaufend aktualisiert:
+\begin{enumerate}
+	\item \textit{mastery}: der Mittelwert von allen bisherigen Scores des jeweiligen \textit{KE}. Interpretiertbar als Maß dafür, wie gut ein Lernender dieses Element aktuell beherrscht.
+	\item  \textit{exposure}:  die Anzahl der bisherigen Vorkommen des \textit{KEs} in den bereits bearbeiteten Aufgaben.\\
+	\item  \textit{confidence}: ein Maß für die ,,Sicherheit``, der \textit{mastery}-Einschätzung. Er wird aus der \textit{exposure} mittels additiver oder ,,Laplace Glättung`` \parencite{Manning.2008} errechnet und stellt sicher, dass häufig beobachtete KEs eine zunehmend verlässlichere Bewertung erhalten. \\
+\end{enumerate} 
+
+
+Für eine Vorhersage zu einer Aufgabe $A_{neu}$ werden nun alle \textit{KEs} dieser Aufgabe untersucht. Für jedes \textit{KE} wird der \textit{mastery}-Faktor mit dem \textit{confidence}-Wert gewichtet. Mit steigendr \textit{confidence} gewinnt der individuelle{mastery}-Wert an Einfluss, während bei dünner Datenlage (z.B. zu Beginn der Unterrichtseinheit) stärker ein neutraler Baseline-Wert (0.5, ,,Coinflip-Baseline``) herangezogen wird. Durch Mittelung über alle KEs von $A_{neu}$ ergibt sich ein einzelner Prognosewert.
+
+Die nun entgültige Vohersage kombiniert diesen KE-spezifischen Wert mit der strukurellen Jaccard-Prognose des Basismodells. Damit entsteht ein hybrides Modell: Einerseits wird die Ähnlichkeit zwischen zwei Aufgaben berücksichtigt, anderseits erfolgt ein Nachvollziehen der individuellen Lerntrajektorie auf der Ebene der einzelnen \textit{Knowledge Elements}. Damit verbindet dieses erweiterte modell die Stärken beider Ansätze.
+
+\section{Weitere Modelle}
+Neben dem Jaccard-Ansatz wurden zur Anordnung zwei weitere Modelle aus der Literatur implementiert und ausprobiert: das klassische Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} und die modernere Abwandlung Deep Knowledge Tracing nach \textcite{Piech.2015}. Beide Modelle wurden mithilge externer Python-Bibliotheken implementiert und als Klassifikator eingesetzt: Eine gelöste Aufgabe wurde in ,,erfolgreich (Score $<=1$)`` und ,,nicht-erfolgreich (Score $ = 0$)`` eingeteilt. Beide Modelle wurden beauftragt, Prognosen zu zur Klassenzugehörigkeit zukünftiger Aufgabenlösungen zu generieren.\\
+
+Das BKT-Modell wurde mithilfe der \textit{pyBKT}-Bibliothek von \textcite{Badrinath.2021} implementiert. Diese Implementierung besitzt zwei wesentliche Erweiterung zur Grundversion von \textcite{Corbett.1995}: Zum einen kann das ,,Vergessen`` - also der Zustandsübergang von ,,erlernt`` zu ,,nicht-erlernt``- eines Wissenselements abgebildet werden. Desweiteren ermöglicht \textit{pyBKT} das Nutzen verschiedener BKT-Varianten aus unterschiedlichen Studien:
+\begin{itemize}
+\item Abbildung von individuellen Schülern mit \textit{Prior, learn rate, guess} und \textit{slip} \parencite{Pardos.2001, Pardos.2010}
+\item Abbildung von individueller Itementwicklung mit \textit{guess }und \textit{slip} \parencite{Pardos.2011,Pardos.2013,Xu.2015}
+\item Abbildung von individueller Itementwicklung mit \textit{learn rate} \parencite{Pardos.2013, Xu.2015}
+\end{itemize}
+
+ndividual student priors, learn rate, guess, and slip [1,2]
+Individual item guess and slip [3,4,5]
+Individual item or resource learn rate [4,5]
+
 \chapter{Ergebnisse}
 - Vergleichsgraphen des Jaccard-Modells anführen
 - Tabellen vom BKT und DKT anführen

@@ -72,6 +72,56 @@
       \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
       \endverb
     \endentry
+    \entry{Badrinath.2021}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cf242f2a1e365a62921a47b391c3fd50}{%
+           family={Badrinath},
+           familyi={B\bibinitperiod},
+           given={Anirudhan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0730b543cb15919c3fa5a852df1b5879}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Frederic},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=096df11bd5030b55dacb6354d406ae8c}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{96a2e25dfc3e9e3afeac3ff57bb5b45d}
+      \strng{fullhash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{fullhashraw}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{bibnamehash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authorbibnamehash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authornamehash}{96a2e25dfc3e9e3afeac3ff57bb5b45d}
+      \strng{authorfullhash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authorfullhashraw}{218d8e78b5021fa974f6104d7f38e7eb}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Bayesian Knowledge Tracing, a model used for cognitive mastery estimation, has been a hallmark of adaptive learning research and an integral component of deployed intelligent tutoring systems (ITS). In this paper, we provide a brief history of knowledge tracing model research and introduce pyBKT, an accessible and computationally efficient library of model extensions from the literature. The library provides data generation, fitting, prediction, and cross-validation routines, as well as a simple to use data helper interface to ingest typical tutor log dataset formats. We evaluate the runtime with various dataset sizes and compare to past implementations. Additionally, we conduct sanity checks of the model using experiments with simulated data to evaluate the accuracy of its EM parameter learning and use real-world data to validate its predictions, comparing pyBKT's supported model variants with results from the papers in which they were originally introduced. The library is open source and open license for the purpose of making knowledge tracing more accessible to communities of research and practice and to facilitate progress in the field through easier replication of past approaches.}
+      \field{note}{Accepted to the 2021 Conference on Educational Data Mining (EDM '21)}
+      \field{title}{pyBKT: An Accessible Python Library of Bayesian Knowledge Tracing Models}
+      \field{year}{2021}
+      \verb{file}
+      \verb Badrinath, Wang et al. 02 05 2021 - pyBKT An Accessible Python Library:Attachments/Badrinath, Wang et al. 02 05 2021 - pyBKT An Accessible Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2105.00385
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2105.00385
+      \endverb
+    \endentry
     \entry{CamachoMorles.2021}{article}{}{}
       \name{author}{6}{}{%
         {{un=0,uniquepart=base,hash=1434f17af34ca10dc63b2ebf3209b266}{%
@@ -956,6 +1006,70 @@
       \verb Kubsch, Czinczel et al. 2022 - Toward learning progression analytics:Attachments/Kubsch, Czinczel et al. 2022 - Toward learning progression analytics.pdf:application/pdf
       \endverb
     \endentry
+    \entry{LeCun.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6a1aa6b7eab12b931ca7c7e3f927231d}{%
+           family={LeCun},
+           familyi={L\bibinitperiod},
+           given={Yann},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a8750ccdb2a4cf14d2655face1ce016}{%
+           family={Hinton},
+           familyi={H\bibinitperiod},
+           given={Geoffrey},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \strng{namehash}{9e4c6012409dc8dd9b2aa198a2059804}
+      \strng{fullhash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{fullhashraw}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{bibnamehash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authorbibnamehash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authornamehash}{9e4c6012409dc8dd9b2aa198a2059804}
+      \strng{authorfullhash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authorfullhashraw}{c6c75bd00ce5a488e91a749d8383b3df}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction. These methods have dramatically improved the state-of-the-art in speech recognition, visual object recognition, object detection and many other domains such as drug discovery and genomics. Deep learning discovers intricate structure in large data sets by using the backpropagation algorithm to indicate how a machine should change its internal parameters that are used to compute the representation in each layer from the representation in the previous layer. Deep convolutional nets have brought about breakthroughs in processing images, video, speech and audio, whereas recurrent nets have shone light on sequential data such as text and speech.}
+      \field{issn}{1476-4687}
+      \field{journaltitle}{Nature}
+      \field{note}{Journal Article Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. Review}
+      \field{number}{7553}
+      \field{pagination}{page}
+      \field{shortjournal}{Nature}
+      \field{title}{Deep learning}
+      \field{volume}{521}
+      \field{year}{2015}
+      \field{pages}{436\bibrangedash 444}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1038/nature14539
+      \endverb
+      \verb{eprint}
+      \verb 26017442
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/nature14539
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/nature14539
+      \endverb
+    \endentry
     \entry{Lee.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=dc4f275f7792a960234602fc2220e230}{%
@@ -1145,6 +1259,53 @@
       \verb{url}
       \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
       \endverb
+    \endentry
+    \entry{Manning.2008}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={Prabhakar},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
+           family={Schütze},
+           familyi={S\bibinitperiod},
+           given={Hinrich},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{74f8a4742e6176570536838efea19700}
+      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
+      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521865715}
+      \field{pagetotal}{xxi, 482}
+      \field{title}{Introduction to information retrieval}
+      \field{year}{2008}
     \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
@@ -1428,6 +1589,209 @@
       \endverb
       \verb{url}
       \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+    \endentry
+    \entry{Pardos.2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=27fa7793310972fdb3643f1878d8c4f6}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zach},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=402fcf96ee38a180065992c483fe9c4a}{%
+           family={Bergner},
+           familyi={B\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1dd6d4c658513f4f766f4a2936b31ad0}{%
+           family={Seaton},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima T.},
+           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=144f235baee4b0094f25907a85011c9d}{%
+           family={Pritchard},
+           familyi={P\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d27c73a37ce00d6baa5c53f5b5855d6f}
+      \strng{fullhash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{fullhashraw}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{bibnamehash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authorbibnamehash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authornamehash}{d27c73a37ce00d6baa5c53f5b5855d6f}
+      \strng{authorfullhash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authorfullhashraw}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Massive Open Online Courses (MOOCs) are an increasingly pervasive newcomer to the virtual landscape of higher-education, delivering a wide variety... | Find, read and cite all the research you need on ResearchGate}
+      \field{eventtitle}{6th International Conference on Educational Data Mining}
+      \field{title}{Adapting Bayesian Knowledge Tracing to a Massive Open Online Course in edX}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
+      \endverb
+    \endentry
+    \entry{Pardos.2001}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This article describes the user modeling, feature extraction and bagged decision tree methods that were used to win 2 nd place student prize and 4... | Find, read and cite all the research you need on ResearchGate}
+      \field{title}{Using HMMs and bagged decision trees to leverage rich features of user and skill from an intelligent tutoring system dataset}
+      \field{year}{2001}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
+      \endverb
+    \endentry
+    \entry{Pardos.2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The field of intelligent tutoring systems has been using the well known knowledge tracing model, popularized by Corbett and Anderson (1995), to track student knowledge for over a decade. Surprisingly, models currently in use do not allow for individual learning rates...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling, Adaptation, and Personalization}
+      \field{isbn}{978-3-642-13470-8}
+      \field{title}{Modeling Individualization in a Bayesian Networks Implementation of Knowledge Tracing}
+      \field{year}{2010}
+      \field{pages}{255\bibrangedash 266}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/978-3-642-13470-8_24
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-13470-8_24
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-13470-8_24
+      \endverb
+    \endentry
+    \entry{Pardos.2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{3}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Many models in computer education and assessment take into account difficulty. However, despite the positive results of models that take difficulty in to account, knowledge tracing is still used in its basic form due to its skill level diagnostic abilities that are...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling, Adaptation, and Personalization}
+      \field{isbn}{978-3-642-22362-4}
+      \field{title}{KT-IDEM: Introducing Item Difficulty to the Knowledge Tracing Model}
+      \field{year}{2011}
+      \field{pages}{243\bibrangedash 254}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/978-3-642-22362-4_21
+      \endverb
+      \verb{file}
+      \verb Pardos, Heffernan 2011 - KT-IDEM Introducing Item Difficulty:Attachments/Pardos, Heffernan 2011 - KT-IDEM Introducing Item Difficulty.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-22362-4_21
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-22362-4_21
       \endverb
     \endentry
     \entry{Paszke.2019}{article}{}{}
@@ -1951,6 +2315,48 @@
       \field{labeltitlesource}{title}
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
+    \endentry
+    \entry{Xu.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Z.\bibnamedelimi A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eventtitle}{Proceedings of the Workshop on Machine Learning for Education at the 32nd International Conference on Machine Learning (ICML).}
+      \field{journaltitle}{ICML}
+      \field{title}{Scaling cognitive modeling to massive open environments}
+      \field{venue}{Lille, France}
+      \field{year}{2015}
     \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
@@ -2057,6 +2463,56 @@
       \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
       \endverb
     \endentry
+    \entry{Badrinath.2021}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cf242f2a1e365a62921a47b391c3fd50}{%
+           family={Badrinath},
+           familyi={B\bibinitperiod},
+           given={Anirudhan},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0730b543cb15919c3fa5a852df1b5879}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Frederic},
+           giveni={F\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=096df11bd5030b55dacb6354d406ae8c}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{96a2e25dfc3e9e3afeac3ff57bb5b45d}
+      \strng{fullhash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{fullhashraw}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{bibnamehash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authorbibnamehash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authornamehash}{96a2e25dfc3e9e3afeac3ff57bb5b45d}
+      \strng{authorfullhash}{218d8e78b5021fa974f6104d7f38e7eb}
+      \strng{authorfullhashraw}{218d8e78b5021fa974f6104d7f38e7eb}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Bayesian Knowledge Tracing, a model used for cognitive mastery estimation, has been a hallmark of adaptive learning research and an integral component of deployed intelligent tutoring systems (ITS). In this paper, we provide a brief history of knowledge tracing model research and introduce pyBKT, an accessible and computationally efficient library of model extensions from the literature. The library provides data generation, fitting, prediction, and cross-validation routines, as well as a simple to use data helper interface to ingest typical tutor log dataset formats. We evaluate the runtime with various dataset sizes and compare to past implementations. Additionally, we conduct sanity checks of the model using experiments with simulated data to evaluate the accuracy of its EM parameter learning and use real-world data to validate its predictions, comparing pyBKT's supported model variants with results from the papers in which they were originally introduced. The library is open source and open license for the purpose of making knowledge tracing more accessible to communities of research and practice and to facilitate progress in the field through easier replication of past approaches.}
+      \field{note}{Accepted to the 2021 Conference on Educational Data Mining (EDM '21)}
+      \field{title}{pyBKT: An Accessible Python Library of Bayesian Knowledge Tracing Models}
+      \field{year}{2021}
+      \verb{file}
+      \verb Badrinath, Wang et al. 02 05 2021 - pyBKT An Accessible Python Library:Attachments/Badrinath, Wang et al. 02 05 2021 - pyBKT An Accessible Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2105.00385
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2105.00385
+      \endverb
+    \endentry
     \entry{CamachoMorles.2021}{article}{}{}
       \name{author}{6}{}{%
         {{un=0,uniquepart=base,hash=1434f17af34ca10dc63b2ebf3209b266}{%
@@ -2941,6 +3397,70 @@
       \verb https://www.researchgate.net/publication/332313147_Probing_the_Relation_between_Students'_Integrated_Knowledge_and_Knowledge-in-Use_about_Energy_using_Network_Analysis
       \endverb
     \endentry
+    \entry{LeCun.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=6a1aa6b7eab12b931ca7c7e3f927231d}{%
+           family={LeCun},
+           familyi={L\bibinitperiod},
+           given={Yann},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a8750ccdb2a4cf14d2655face1ce016}{%
+           family={Hinton},
+           familyi={H\bibinitperiod},
+           given={Geoffrey},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {eng}%
+      }
+      \strng{namehash}{9e4c6012409dc8dd9b2aa198a2059804}
+      \strng{fullhash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{fullhashraw}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{bibnamehash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authorbibnamehash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authornamehash}{9e4c6012409dc8dd9b2aa198a2059804}
+      \strng{authorfullhash}{c6c75bd00ce5a488e91a749d8383b3df}
+      \strng{authorfullhashraw}{c6c75bd00ce5a488e91a749d8383b3df}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Deep learning allows computational models that are composed of multiple processing layers to learn representations of data with multiple levels of abstraction. These methods have dramatically improved the state-of-the-art in speech recognition, visual object recognition, object detection and many other domains such as drug discovery and genomics. Deep learning discovers intricate structure in large data sets by using the backpropagation algorithm to indicate how a machine should change its internal parameters that are used to compute the representation in each layer from the representation in the previous layer. Deep convolutional nets have brought about breakthroughs in processing images, video, speech and audio, whereas recurrent nets have shone light on sequential data such as text and speech.}
+      \field{issn}{1476-4687}
+      \field{journaltitle}{Nature}
+      \field{note}{Journal Article Research Support, Non-U.S. Gov't Research Support, U.S. Gov't, Non-P.H.S. Review}
+      \field{number}{7553}
+      \field{pagination}{page}
+      \field{shortjournal}{Nature}
+      \field{title}{Deep learning}
+      \field{volume}{521}
+      \field{year}{2015}
+      \field{pages}{436\bibrangedash 444}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1038/nature14539
+      \endverb
+      \verb{eprint}
+      \verb 26017442
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/nature14539
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/nature14539
+      \endverb
+    \endentry
     \entry{Lee.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=dc4f275f7792a960234602fc2220e230}{%
@@ -3130,6 +3650,53 @@
       \verb{url}
       \verb https://www.researchgate.net/publication/277134299_Measuring_Knowledge_Integration_Learning_of_Energy_Topics_A_two-year_longitudinal_study
       \endverb
+    \endentry
+    \entry{Manning.2008}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={Prabhakar},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
+           family={Schütze},
+           familyi={S\bibinitperiod},
+           given={Hinrich},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{74f8a4742e6176570536838efea19700}
+      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
+      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521865715}
+      \field{pagetotal}{xxi, 482}
+      \field{title}{Introduction to information retrieval}
+      \field{year}{2008}
     \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
@@ -3413,6 +3980,209 @@
       \endverb
       \verb{url}
       \verb https://onlinelibrary.wiley.com/doi/10.1002/tea.21061
+      \endverb
+    \endentry
+    \entry{Pardos.2013}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=27fa7793310972fdb3643f1878d8c4f6}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zach},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=402fcf96ee38a180065992c483fe9c4a}{%
+           family={Bergner},
+           familyi={B\bibinitperiod},
+           given={Yoav},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1dd6d4c658513f4f766f4a2936b31ad0}{%
+           family={Seaton},
+           familyi={S\bibinitperiod},
+           given={Daniel\bibnamedelima T.},
+           giveni={D\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=144f235baee4b0094f25907a85011c9d}{%
+           family={Pritchard},
+           familyi={P\bibinitperiod},
+           given={David\bibnamedelima E.},
+           giveni={D\bibinitperiod\bibinitdelim E\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d27c73a37ce00d6baa5c53f5b5855d6f}
+      \strng{fullhash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{fullhashraw}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{bibnamehash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authorbibnamehash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authornamehash}{d27c73a37ce00d6baa5c53f5b5855d6f}
+      \strng{authorfullhash}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \strng{authorfullhashraw}{883c0409815de8bb81a3e2ba1ea93e7f}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Massive Open Online Courses (MOOCs) are an increasingly pervasive newcomer to the virtual landscape of higher-education, delivering a wide variety... | Find, read and cite all the research you need on ResearchGate}
+      \field{eventtitle}{6th International Conference on Educational Data Mining}
+      \field{title}{Adapting Bayesian Knowledge Tracing to a Massive Open Online Course in edX}
+      \field{year}{2013}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
+      \endverb
+    \endentry
+    \entry{Pardos.2001}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | This article describes the user modeling, feature extraction and bagged decision tree methods that were used to win 2 nd place student prize and 4... | Find, read and cite all the research you need on ResearchGate}
+      \field{title}{Using HMMs and bagged decision trees to leverage rich features of user and skill from an intelligent tutoring system dataset}
+      \field{year}{2001}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
+      \endverb
+    \endentry
+    \entry{Pardos.2010}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{2}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{The field of intelligent tutoring systems has been using the well known knowledge tracing model, popularized by Corbett and Anderson (1995), to track student knowledge for over a decade. Surprisingly, models currently in use do not allow for individual learning rates...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling, Adaptation, and Personalization}
+      \field{isbn}{978-3-642-13470-8}
+      \field{title}{Modeling Individualization in a Bayesian Networks Implementation of Knowledge Tracing}
+      \field{year}{2010}
+      \field{pages}{255\bibrangedash 266}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/978-3-642-13470-8_24
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-13470-8_24
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-13470-8_24
+      \endverb
+    \endentry
+    \entry{Pardos.2011}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{3}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Many models in computer education and assessment take into account difficulty. However, despite the positive results of models that take difficulty in to account, knowledge tracing is still used in its basic form due to its skill level diagnostic abilities that are...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling, Adaptation, and Personalization}
+      \field{isbn}{978-3-642-22362-4}
+      \field{title}{KT-IDEM: Introducing Item Difficulty to the Knowledge Tracing Model}
+      \field{year}{2011}
+      \field{pages}{243\bibrangedash 254}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1007/978-3-642-22362-4_21
+      \endverb
+      \verb{file}
+      \verb Pardos, Heffernan 2011 - KT-IDEM Introducing Item Difficulty:Attachments/Pardos, Heffernan 2011 - KT-IDEM Introducing Item Difficulty.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-22362-4_21
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/978-3-642-22362-4_21
       \endverb
     \endentry
     \entry{Paszke.2019}{article}{}{}
@@ -3936,6 +4706,48 @@
       \field{labeltitlesource}{title}
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
+    \endentry
+    \entry{Xu.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Z.\bibnamedelimi A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eventtitle}{Proceedings of the Workshop on Machine Learning for Education at the 32nd International Conference on Machine Learning (ICML).}
+      \field{journaltitle}{ICML}
+      \field{title}{Scaling cognitive modeling to massive open environments}
+      \field{venue}{Lille, France}
+      \field{year}{2015}
     \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
