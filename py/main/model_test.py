@@ -11,15 +11,17 @@ import utils
 
 from sklearn.metrics import roc_auc_score
 class TestSimulation:
-    def __init__(self, testdata: pd.DataFrame, bucket: str, method: str, **kwargs):
+    def __init__(self, testdata: pd.DataFrame = pd.DataFrame(), bucket: str = "cold", method: str = "abs", **kwargs):
+    
         self.testData = testdata
         self.n_currentTask = 0 # start with the first task at hand
         self.groundTruth = None # will hold the actual student performance, start with one sample
         self.predictedTruth = None # will hold the predicted performance of one student
         self.testStudentPool = None # will hold the testStudents to use for the simulation
+        self.currentStudentIndex = 0
         self.bucket = bucket
         self.method = method
-        self.methodArgs = kwargs
+        self.methodArgs = kwargs['methodArgs']
 
         # Precompute solved-task counts per student
         self.solved_counts = self.testData.applymap(lambda x: bool(x)).sum(axis=1)
@@ -54,9 +56,10 @@ class TestSimulation:
             raise ValueError(f"Unknown bucket '{bucket}'. Use 'cold', 'mid', or 'long'.")
 
         if n > len(pool):
-            raise ValueError(f"Not enough students in bucket '{bucket}' (requested {n}, available {len(pool)}).")
+            raise ValueError(f"Not enough students in bucket '{bucket}' (requested {n} + 1, available {len(pool)}).")
 
-        self.testStudentPool = pool.sample(n=n, random_state=randomState)
+        self.testStudentPool = pool.sample(n=n+1, random_state=42, replace = False) # hardcoded the randomstate just to make sure
+        self.testStudentPool = self.testStudentPool.sort_values('sid').reset_index(drop=True) # sort to ensure deterministic picking later
         return self.testStudentPool
 
 
@@ -64,8 +67,19 @@ class TestSimulation:
     def loadGroundTruth(self):
         if self.testStudentPool is None:
             raise RuntimeError("No students sampled yet. Call sampleStudents() first.")
-        self.groundTruth = self.testStudentPool.sample(n=1)
+
+        # replace the randomness with oredered sampling   
+        # self.groundTruth = self.testStudentPool.sample(n=1, replace = False)
+
+        # take the studend at current index
+        student = self.testStudentPool.iloc[[self.currentStudentIndex]]
+
+        # Update Index with overflow(modolo)
+        self.currentStudentIndex = (self.currentStudentIndex + 1) % len(self.testStudentPool)
+
     
+        self.groundTruth = student
+        
     # reset the simulation
     def reset(self):
         self.n_currentTask = 0
@@ -126,40 +140,42 @@ class TestSimulation:
 
         if type(pred) == pd.Series:
             pred = pred[0]
-
+        
+        # print(f'ERRORFUNC: Comparing {pred} and {truth}')
         d = abs(truth - pred)
         kwargs = self.methodArgs
+        returnVal = 0
         match self.method:
             case "abs":
-                return 1 / (1 + d)
+                returnVal = 1 / (1 + d)
 
             case "exp":
                 scale = kwargs.get("scale", 1.0)
-                return math.exp(-d / scale)
+                returnVal = math.exp(-d / scale)
 
             case "linear":
                 max_diff = kwargs.get("max_diff", 5.0)
-                return max(0.0, 1 - (d / max_diff))
+                returnVal = max(0.0, 1 - (d / max_diff))
 
             case "gauss":
                 sigma = kwargs.get("sigma", 1.0)
-                return math.exp(-(d**2) / (2 * sigma**2))
+                returnVal = math.exp(-(d**2) / (2 * sigma**2))
 
             case "norm_mae":
                 scale = kwargs.get("scale", 5.0)
-                return max(0.0, 1 - d/scale)
+                returnVal = max(0.0, 1 - d/scale)
 
             case "sigmoid":
                 k = kwargs.get("k", 1.0)
-                return 1 / (1 + math.exp(k*(d - 1)))
+                returnVal = 1 / (1 + math.exp(k*(d - 1)))
 
             case "mse":
-                return 1 - d ** 2
+                returnVal = 1 - d ** 2
 
             case "acc":
                 thr_truth = 1 if truth >= 0.5 else 0
                 thr_pred = 1 if pred >= 0.5 else 0
-                return 1.0 if thr_truth == thr_pred else 0.0
+                returnVal = 1.0 if thr_truth == thr_pred else 0.0
 
             case "auc":
                 # For AUC we can’t compute per-task score directly.
@@ -167,6 +183,9 @@ class TestSimulation:
                 return truth, pred
             case _:
                 raise ValueError(f"Unknown similarity method: {method}")
+
+        # print(f'ERRORFUNC: computed {returnVal}')
+        return returnVal
 
     # # gets a predicted dataset and calculates the score of the prediciton per task
     # def scorePredictions(self, predictedTruth):
@@ -208,7 +227,7 @@ class TestSimulation:
     def evaluateModel(self, modelList: list, numOfTestStudents: int):
         '''
         takes a list of tuples with modelnames and models, evaluates each model in the simulation and plots 
-        the resulting performance over time.
+        the resulting performance over time. Use useRandomStudents = True, if every model should get another, random studentPool
         '''
 
         self.prepareTheSimulation(numOfTestStudents, bucket = self.bucket)
@@ -233,10 +252,10 @@ class TestSimulation:
 
                 # for stp in range(len(all_tasks)):
                 for stp in range(len(self.groundTruth.columns)):
-                    print(f'\n{name}: Working on Step {stp} of Student {n_std}: {self.groundTruth.index.values.astype(int)[0]}')
+                    print(f'\n{name}: Working on Step {stp} of Student {n_std}:')#  {self.groundTruth}')#  {self.groundTruth.index.values.astype(int)[0]}')
                    
                     present = self.getCurrentResults()
-                    print(f" Current Task: {self.n_currentTask } with KEs: { self.groundTruth.iloc[0][self.n_currentTask ]}")
+                    # print(f" Current Task: {self.n_currentTask } with KEs: { self.groundTruth.iloc[0][self.n_currentTask ]}")
                     prediction = model.predict(present, self.groundTruth.columns[self.n_currentTask]) # give the model the present values and the current task name
 
                     # score the predictions, give out error for the current task
@@ -294,7 +313,15 @@ class diceThrow:
         self.len = lenOfDataset
 
     def predict(self, present, currentTask):
+        return  pd.DataFrame([random.uniform(0,1)])
+
+class coinFlip:
+    def __init__(self, lenOfDataset):
+        self.len = lenOfDataset
+
+    def predict(self, present, currentTask):
         return  pd.DataFrame([random.randint(0,1)])
+
 
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
@@ -325,10 +352,13 @@ if __name__ == "__main__":
     sim3 = TestSimulation(pdf, bucket = "complete", method = "acc", sigma = 1.0)
 
     sim1.evaluateModel([
-        ('Jaccard 0.5', mdl1),
-        ('Dice Throw', mdl2),
-        ('Identity', mdl3),
-    ],2)
+        ('Jaccard 0.5', mdl1)
+    ],2)    
+    # sim1.evaluateModel([
+    #     ('Jaccard 0.5', mdl1),
+    #     ('Dice Throw', mdl2),
+    #     ('Identity', mdl3),
+    # ],2)
     # sim2.evaluateModel([
     #     ('Jaccard 0.5', mdl1),
     #     ('Dice Throw', mdl2),

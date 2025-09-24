@@ -58,17 +58,41 @@ class DataPrepper:
 
 if __name__ == "__main__":
     prep1 = DataPrepper('Masterarbeit/data/student_kes.csv')
-    prep2 = DataPrepper('Masterarbeit/data/student_lps.csv')
+    # prep2 = DataPrepper('Masterarbeit/data/student_lps.csv')
+    df = prep1.df
+    # total number of unique students
+    total_sids = df["sid"].nunique()
 
-    prep1.countOccurences()
-    # pdf = prep1.get_jaccards('KEs')
-    pdf = prep1.get_scores('Score')
-    pdf = prep1.get_wide_scores()
-    print(prep1.df.nunique())
+    # count unique sids per task_id
+    sid_counts = df.groupby("task_id")["sid"].nunique().reset_index(name="num_sids")
 
-    temp = prep1.group_by_ids("KEs")
-    temp['x_len'] = temp['KEs'].str.len()
-    print(temp['x_len'].max())
+    # add percentage (between 0.0 and 1.0)
+    sid_counts["percentage"] = sid_counts["num_sids"] / total_sids
+
+    # build mapping dataframe
+    task_list = df[["task_id", "new_task_id"]].drop_duplicates()
+
+    # assign 0-based task index
+    task_list["task_index"] = range(len(task_list))
+
+    # merge with sid counts + percentage
+    task_list = task_list.merge(sid_counts, on="task_id")
+
+    # sort by new_task_id
+    task_list = task_list.sort_values("new_task_id")
+
+    # save to csv
+    task_list.to_csv("task_mapping.csv", index=False)
+
+    # prep1.countOccurences()
+    # # pdf = prep1.get_jaccards('KEs')
+    # pdf = prep1.get_scores('Score')
+    # pdf = prep1.get_wide_scores()
+    # print(prep1.df.nunique())
+
+    # temp = prep1.group_by_ids("KEs")
+    # temp['x_len'] = temp['KEs'].str.len()
+    # print(temp['x_len'].max())
 
 
     # pdf = prep2.get_jaccards('LPs')
