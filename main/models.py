@@ -118,7 +118,7 @@ class newJaccardModel(Model):
         if target in known_tasks:
             # sum up the whole dictionary to one single score
             pred = self.collapse_scores(known_values[target])
-            print(f"[{target}] already solved → prediction = {pred:.3f}")
+            # print(f"[{target}] already solved → prediction = {pred:.3f}")
             # pred = np.mean(list(known_values[target].values()))
         else:
             # Weighted average using Jaccard similarities. Averages the score of one task and uses it to compute
@@ -136,12 +136,12 @@ class newJaccardModel(Model):
             numer = np.dot(weights, values) 
             denom = np.sum(weights)         
             base_pred = numer / denom if denom > 0 else 0.5 # if every weight is 0, default to .5
-            print(f"\n[{target}] BASE PREDICTION")
-            print(f"  sims (weights): {weights}")
-            print(f"  values:        {values}")
-            print(f"  numerator:     {numer:.3f}")
-            print(f"  denominator:   {denom:.3f}")
-            print(f"  → base_pred = {base_pred:.3f}")
+            # print(f"\n[{target}] BASE PREDICTION")
+            # print(f"  sims (weights): {weights}")
+            # print(f"  values:        {values}")
+            # print(f"  numerator:     {numer:.3f}")
+            # print(f"  denominator:   {denom:.3f}")
+            # print(f"  → base_pred = {base_pred:.3f}")
 
             # Adjust with KE knowledge confidence
             target_kes = self.task2KEs[target]
@@ -158,18 +158,18 @@ class newJaccardModel(Model):
                     contrib = confidence * ke_mastery[ke] + (1-confidence) * 0.5
                     ke_contribs.append(contrib)
 
-                    print(f"    KE {ke}: mastery={ke_mastery[ke]:.3f}, "
-                    f"exposure={exposure}, conf={confidence:.3f} "
-                    f"→ contrib={contrib:.3f}")
+                    # print(f"    KE {ke}: mastery={ke_mastery[ke]:.3f}, "
+                    # f"exposure={exposure}, conf={confidence:.3f} "
+                    # f"→ contrib={contrib:.3f}")
 
             if ke_contribs:
                 ke_adjusted = np.mean(ke_contribs)
                 pred = (self.blendingRatio * base_pred + (1-self.blendingRatio) * ke_adjusted)  # blend Jaccard & KE signal
-                print(f"  KE contribs mean = {ke_adjusted:.3f}")
-                print(f"  FINAL pred = {self.blendingRatio}*{base_pred:.3f} + {1-self.blendingRatio}*{ke_adjusted:.3f} = {pred:.3f}")
+            #     print(f"  KE contribs mean = {ke_adjusted:.3f}")
+            #     print(f"  FINAL pred = {self.blendingRatio}*{base_pred:.3f} + {1-self.blendingRatio}*{ke_adjusted:.3f} = {pred:.3f}")
             else:
                 pred = base_pred
-                print(f"  No KE info → using base_pred = {pred:.3f}")
+                # print(f"  No KE info → using base_pred = {pred:.3f}")
             
         predictions.append(pred)
 
