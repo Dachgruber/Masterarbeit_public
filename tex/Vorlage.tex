@@ -125,7 +125,7 @@
 
 \begin{document}
 \includepdf{titlepage/titlepage}
-% \clearpage\shipout\null % weiße Seite, sodass der Bumms zusammenpasst
+\clearpage\shipout\null % weiße Seite, sodass der Bumms zusammenpasst
 
 \tableofcontents
 
@@ -183,6 +183,7 @@ Basierend auf diesem Hintergrund ergeben sich nun zwei leitende Forschungsfragen
 
 \chapter{Methoden}
 \section{Daten}
+\label{sec:Daten}
 Um die Forschungsfrage sinnvoll bearbeiten zu können, benötigt es im ersten Schritt eine Unterrichtseinheit. Für die Analyse im Rahmen dieser Arbeit wurden Daten des ,,ALICE``-Projekts herangezogen. Unter dem Thema ,,\textbf{A}nalyzing \textbf{L}earning for a more \textbf{I}ndividualized development of \textbf{C}ompetence in mathematics and science \textbf{E}ducation`` wurde eine zehn-wöchige Unterrichtseinheit zum Basiskonzept Energie entwickelt, welche von den Lernenden digital gestützt bearbeitet wurden \parencite{IPN.2021,DIPF.2024}. Diese Unterrichtseinheit wurde von 168 Schülern und Schülerinnen aus Norddeutschland bearbeitet. 42\% der Lernenden absolvierten zu dem Zeitpunkt der Datenerhebung die 9. Klassenstufe, 58\% die 10. Stufe. 41.8\% der Lernende besuchten ein Gymnasium, während 29.7\% eine Gemeinschaftsschule ohne Oberstufe und 28.5\% mit Oberstufe besuchten. In einer Selbstauskunft gaben 21\% der Lernenden an, sich dem weiblichen Geschlecht zugehörig zu fühlen, 36\% dem männlichen Geschlecht, 5\% divers und die übrigen 38\% gaben keine Angabe an \parencite{Wyrwich.2025}.\\
 
 Über die Unterrichtseinheit hinweg wurden 59 Aufgaben gestellt und bearbeitet. Dabei ist die Bearbeitungsquote pro Aufgabe sehr unterschiedlich ausgefallen. Abbildung \ref{fig:bearbeitungsquote} zeigt die Entwicklung der Aufgabenbearbeitung über die Indizes hinweg. Dabei fällt auf, dass durschnittlich nur ungefähr 80 Lernende (und damit die Hälfte der Stichprobe) jede Aufgabe bearbeitet haben. Außerdem ist in Betracht zu ziehen, dass die Extrema der Bearbeitungskurve sehr weit auseinanderliegen: Einige wenige Aufgaben wurden von annähernd allen Schülern und Schülerinnen bearbeitet (Anzahl $> 160$), während einzelne Aufgaben fast gar nicht bearbeitet wurden (Anzahl $< 10$).
@@ -300,31 +301,111 @@ Das BKT-Modell wurde mithilfe der \textit{pyBKT}-Bibliothek von \textcite{Badrin
  \end{large}
 
 \chapter{Ergebnisse}
-
+\section{Vergleich der Jaccard-Modelle}
 \ref{fig:rohdaten_dreiModelle} zeigt jeweils eine Genauigkeitskurven von drei unterschiedlichen Modelltypen: 1) dem einfachen Jaccard-Modell, welches sich einzig auf den Jaccard-Index stützt, 2) dem erweiterten Jaccard-Modell, welches sich ausschließlich auf das Knowledge-Tracing einzelner \textit{KEs} stüzt und 3) ein kombiniertes Modell, welches beide Ansätze jeweils um 0.5 gewichtet und vereint. Jedes Modell wurde mit 10 zufällig ausgewählten Lernenden in der Simulation getestet. Die genutzte Fehlerfunktion ist hier der ,,Mean-Squared-Error (MSE)``.
 \begin{figure}[H]
 	\centering
 				\includegraphics[width=\textwidth, keepaspectratio] {img/rohdaten_allebuckets_mse.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die Genauigkeitskurven dreier Modelltypen. Es wurden jeweils 10 Lernende zufällig aus der gesamten Stichprobe gezogen}
+				\caption{Die Genauigkeitskurven dreier Modelltypen. Es wurden jeweils 10 Lernende zufällig aus der gesamten Stichprobe gezogen.}
 	\label{fig:rohdaten_dreiModelle}
 	\end{figure}
 
-Es zeigt sich, dass alle drei Modelle in ihrer Genauigkeit eng beieinanderliegen und sich nicht signifikant unterscheiden. Insgesamt liegt die Genauigkeit bei ungefähr $75-80\%$, wobei die Streung der Ergebnisse recht stark ausfällt. In der Startphase (0-10 Aufgaben) starten alle drei Modelle bei ähnlichen Werten, da aufgrund der geringen Datenlage die Modelle kaum differenzieren können. Im weiteren Verlauf (10-40 Aufgaben) schwankt das einfache Jaccard-Modell sowie das kombinierte Modell weniger stark, das erweiterte Modell schlägt deutlich nach unten und oben aus. In der Endphase (40-60 Aufgaben) trennen sich die einzelnen Modelle und kovergieren grob um $80\%$ Genauigkeit, wobei das erweiterte Modell hier wieder deutliche Peaks in beide Richtungen zeigt. Über alle Aufgaben hinweg zeigt sich also eine geringe Stabilität, die erst zum Ende der Simulation langsam sichtbar wird. Es ist kein deutlicher aufwärts oder abwärts-Trend zu erkennen, sodass auf keine wirkliche Verbesserung der Vorhersagegenauigkeit mit länger werdender Lernhistorie geschlossen werden kann. Diese beiden Aspekte lassen vermuten, dass eine zu kleine Stichprobe für die hohe, sichtbare Varianz ausschlaggebend ist.
+Es zeigt sich, dass alle drei Modelle in ihrer Genauigkeit eng beieinanderliegen und sich nicht signifikant unterscheiden. Insgesamt liegt die Genauigkeit bei ungefähr $75-80\%$, wobei die Streung der Ergebnisse recht stark ausfällt. In der Startphase (0-10 Aufgaben) starten alle drei Modelle bei ähnlichen Werten, da aufgrund der geringen Datenlage die Modelle kaum differenzieren können. Im weiteren Verlauf (10-40 Aufgaben) schwankt das einfache Jaccard-Modell sowie das kombinierte Modell weniger stark, das erweiterte Modell schlägt deutlich nach unten und oben aus. In der Endphase (40-60 Aufgaben) trennen sich die einzelnen Modelle und kovergieren grob um $80\%$ Genauigkeit, wobei vor allem das erweiterte Modell hier wieder deutliche Peaks in beide Richtungen zeigt. Über alle Aufgaben hinweg zeigt sich also eine geringe Stabilität, die erst zum Ende der Simulation langsam sichtbar wird. Es ist kein deutlicher aufwärts oder abwärts-Trend zu erkennen, sodass auf keine wirkliche Verbesserung der Vorhersagegenauigkeit mit länger werdender Lernhistorie geschlossen werden kann. Diese beiden Aspekte lassen vermuten, dass eine zu kleine Stichprobe für die hohe, sichtbare Varianz ausschlaggebend ist.
 
 \begin{figure}[H]
 	\centering
-				\includegraphics[width=\textwidth, keepaspectratio] {img/rohdaten_allebuckets_mse.png}
+				\includegraphics[width=\textwidth, keepaspectratio] {img/smoothed_allebuckets_mse.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die Genauigkeitskurven dreier Modelltypen. Es wurden jeweils 10 Lernende zufällig aus der gesamten Stichprobe gezogen}
-	\label{fig:smooth_cumSum_dreiModelle}
+				\caption{Die geglätteten Genauigkeitskurven dreier Modelltypen. Für die Glättung wurde ein einfacher gleitender Mittelwert (SMA) mit Fenstergröße von 10 genutzt.}
+	\label{fig:smooth_dreiModelle}
 	\end{figure}
- Über ein
+Werden die Signale über einen einfachen gleitenden Mittelwert (\textit{simple moving average, SMA}) mit Fenstergröße 10 geglättet, werden die genannten Unterschiede der Modellperformanzen in Abbildung \ref{fig:smooth_dreiModelle} deutlicher. Das einfache Modell taucht als gemäßigtes Signal mit einem Tiefpunkt bei ca Aufgabe 12 und anschließendem Aufwärtstrend auf. Das erweiterte Modell zeigt eine Performanz mit stärkeren Ausschlägen in positive und negative Richtung und das kombinierte Modell ist erwartungsgemäß zwischen beiden Signalen situiert. Auffällig ist hier der gemeinsame Tiefpunkt nach ca 12 bearbeiteten Aufgaben, welches mit Abschluss des 1. Lesson-Sets zusammenfällt. Im Verlaufe des 2. Lesson-Sets folgt ein gemeinsamer Anstieg, wobei das erweiterte Modell einen erneuten Tiefpunkt bei ca 32 bearbeiteten Aufgaben durchläuft.
 
-- Vergleichsgraphen mit unterschiedlichen Datengrundlagen erklären
-- Vergleichsgraphen mit unterschiedlichen Fehlerfunktionen erklären, dabei auch Fehlerfunktionsgraph zeigen
+
+ \begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/cumulative_allebuckets_mse.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die Genauigkeitskurven dreier Modelltypen. Es wurden jeweils 10 Lernende zufällig aus der gesamten Stichprobe gezogen.}
+	\label{fig:cumSum_dreiModelle}
+	\end{figure}
+
+Brauche ich die Cumsum?
+
+\section{Der Einfluss der Datenmenge}
+Wie in Abschnitt \ref{sec:Daten} erläutert ist die Bearbeitungsquote der Lernenden pro Aufgabe sehr heterogen. Auch der pivotierte Wert fällt dadurch sehr unterschiedlich aus: Während viele Lernende nur einige Aufgaben ($<20$) bearbeitet haben, sind im Datensatz nur einige Lernende vertreten, die (fast) alle Aufgaben ($>50$) abgeschlossen haben. Um dieser Heterogenität gerecht zu werden, wurden die Lernenden nach ihrer Bearbeitungsquote $B$ in Schubladen, hier genannt \textit{Buckets}, einsortiert. Die \textit{Buckets} ergeben sich wie folgt:
+
+\begin{itemize}
+\item ,,cold``: $B < 20$ Aufgaben, ,,Kaltstart`` der Modelle
+\item ,,mid``: $21 < B < 40$ Aufgaben
+\item ,,long``: $41 < B < 55$ Aufgaben
+\item ,,complete``: $B > 55$ Aufgaben, fast alle Aufgaben wurden bearbeitet.
+\end{itemize}
+Es soll darauf hingewiesen werden, dass diese Mengen an Lernende disjunkt sind: die Lernenden im \textit{Bucket} ,,mid`` werden für den \textit{Bucket} ,,long`` nicht mitgezählt etc.
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/bucket_vergleich_mse.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben.}
+	\label{fig:buckets_dreiModelle}
+	\end{figure}
+Die drei vorgestellten Modelle wurden nun für jeden \textit{Bucket} einzeln evaluiert. Fehlende Lösungen sind mit dem Score ,,0`` entsprechend gängiger Korrekturnorm bewertet worden. Damit wurde der Grund der fehlenden Bearbeitung (Antwort nicht gewusst, Lernender war nicht anwesend, etc) nicht unterschieden. Abbildung \ref{fig:buckets_dreiModelle} zeigt die einfach geglättete Genauigkeitskurve jedes der drei Modelle mit den unterschiedlichen Datengrundlagen. Hierfür wurden aus Vergleichbarkeitsgründen jeweils zwei Lernende als ,,Sim-Schüler`` ausgewählt, da sich im \textit{Bucket},,complete`` nur zwei Lernende befinden. Es zeigt sich klar, dass die Signale mit steigender Datenmenge ( $=$ mehr Aufgaben stehen pro Lernenden zur Verfügung) stärkere Ausschläge zeigen, jedoch auch übergreifende Muster (z.B. Peak bei ca Aufgabe 15, schlechtere Performance bei ca Aufgabe 40) in den Kurven deutlicher werden. Bei dünner Datenlage (\textit{Bucket} ,,cold``) ist der Effekt umgekehrt: Die Kurve ist sehr glatt und zeigt wenig Hebungen und Senkungen. Insgesamt scheint sich außerdem die durschnittliche Genauigkeit leicht zu verbessern.
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/bucket_vergleich_ohne_complete_mse.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben.}
+	\label{fig:buckets_ohne_complete_dreiModelle}
+	\end{figure}
+
+Aufgrund der geringen Anzahl an ,,Sim-Schüler`` ist die Generalisierbarkeit dieser Kurven zumindest fragwürdig. Wird der \textit{Bucket} ,,complete`` aus der Analyse genommen, können wieder jeweils 10 Lernende zufällig ausgewählt und simuliert werden. Es ergeben sich die Kurven aus Abbildung \ref{fig:buckets_ohne_complete_dreiModelle}, in denen die angsprochenen Effekte deutlich stärker ausfallen. 
+
+\section{Bewertung mit unterschiedlichen Fehlerfunktionen}
+
+Als letzter Hyperparameter wurde sich der Einfluss der Fehlerfunktion auf das Gesamtergebnis angeschaut. Die Fehlerfunktion übernimmt die Rolle der Bewertung, wie ,,gut`` ein vohergesagtes Ergebnis ist, indem sie einen Score $S$ dem Abstand $d = abs(truth - pred)$ zuordnet. Über unterschiedliche Funktionen können ,,kleine`` wie ,,schwere`` Fehler stärker oder schwächer gewichtet werden. Hierfür sind exemplarisch fünf verschiedene Funktionen ausgewählt worden:
+
+\begin{itemize}
+\item Exponential:  $S = \exp( \frac{-|d|}{ 0.25})$
+\item Linear: $S = \max(0, 1 - |d|)$
+\item Gauss:  $S = \exp( \frac{-d^2}{(2 \cdot 0.33^2)} )$
+\item Sigmoid: $S =   1 - ( \frac{1}{(1 + \exp(-10 \cdot(d - 0.5)))} )$
+\item MSE: $S = 1 - d^2$
+\item ACC: $S = 1\  if\  (truth > 0.5)\  and\  (pred\  > 0.5),\  else\  0$
+\end{itemize}
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/Vergleich_Fehlerfunktionen_normalisiert.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die Verläufe der unterschiedlichen Fehlerfunktionen.}
+	\label{fig:fehlerfunktionen}
+	\end{figure}
+
+Abbildung \ref{fig:fehlerfunktionen} zeigt eine Übersicht über die Verläufe der genutzten Funktionen. Die wichtigen Unterschiede liegen in den Charakteristiken in niedrigen und hohen Werten für $d$: Werte von $d<0.2$ lassen sich interpretieren als Vohersagen, die fast aber nicht vollständig richtig getroffen wurden. Der \textit{Mean-Squared-Error} (MSE) gewichtet kleine Abweichungen hier weniger stark als die lineare Funktion, indem er Scores nahe $1.0$ vergebiebt. Anders gesagt ist der Unterschied zwischen $MSE(0.0)$ und $MSE(0.2)$ deutlich geringer als $Linear(0.0)$ und $Linear(0.2)$. Die exponentielle Funktion ,,bestraft`` kleine Fehler stärker. Für hohe Werte $d>0.8$ dreht sich der Effekt um: Hier fallen beim MSE kleine Abweichungen stärker ins Gewicht, während die Exponentialfunktion für sämtliche Werte einen Score nahe $0$ ausgibt. \\
+Die Gaussche Fehlerfunktion sowie die Sigmoid-Funktion kombinieren beide Eigenschaften:: Hier werden sowohl im oberen als auch im unteren Bereich kleine Abweichungen weniger stark gewichtet. Der Wendepunkt liegt hier nahe des Mittelpunktes bei $d = 0.5$ bzw. $d = 0.3$. Der Extremfall dieser Kombination ist die Stufenfunktion ACC, die die Klassifikation in ,,richtig`` und ,,nicht-richtig`` darstellt.
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/fehler_vergleich_ColdMidLong.png}
+				
+				\captionsetup{format=plain}
+				\caption{Die Genauigkeitskurven der drei Modelle mit unterschiedlichen Fehlerfunktionen.}
+	\label{fig:fehler_vergleich}
+	\end{figure}
+	
+Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigkeitskurven. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert.
+
+
+\section{der Schritt zum Knowledge-Tracing} 
+
 
 - Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen
 \chapter{Diskussion}
