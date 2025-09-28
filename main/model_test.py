@@ -166,8 +166,8 @@ class TestSimulation:
                 returnVal = max(0.0, 1 - d/scale)
 
             case "sigmoid":
-                k = kwargs.get("k", 1.0)
-                returnVal = 1 / (1 + math.exp(k*(d - 1)))
+                k = kwargs.get("k", 10.0)
+                returnVal = 1 - (1 / (1 + math.exp(-k*(d - 0.5))))
 
             case "mse":
                 returnVal = 1 - d ** 2
