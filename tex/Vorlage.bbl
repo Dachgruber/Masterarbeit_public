@@ -2048,49 +2048,6 @@
       \verb Nakamura, Murphy et al. 2016 - Automated analysis of short responses:Attachments/Nakamura, Murphy et al. 2016 - Automated analysis of short responses.pdf:application/pdf
       \endverb
     \endentry
-    \entry{NationalResearchCouncil.2012}{book}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=542dbf807c6825455f75670116436ebd}{%
-           family={{National Research Council}},
-           familyi={N\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Washington D.C.}%
-      }
-      \list{publisher}{1}{%
-        {The National Academies Press}%
-      }
-      \strng{namehash}{542dbf807c6825455f75670116436ebd}
-      \strng{fullhash}{542dbf807c6825455f75670116436ebd}
-      \strng{fullhashraw}{542dbf807c6825455f75670116436ebd}
-      \strng{bibnamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorbibnamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authornamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorfullhash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorfullhashraw}{542dbf807c6825455f75670116436ebd}
-      \field{sortinit}{N}
-      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Read online, download a free PDF, or order a copy in print or as an eBook.}
-      \field{isbn}{978-0-309-21742-2}
-      \field{pagetotal}{xiv, 385 pages ;}
-      \field{subtitle}{Practices, crosscutting concepts, and core ideas}
-      \field{title}{A framework for K-12 science education}
-      \field{year}{2012}
-      \verb{doi}
-      \verb 10.17226/13165
-      \endverb
-      \verb{urlraw}
-      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
-      \endverb
-      \verb{url}
-      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
-      \endverb
-    \endentry
     \entry{Neumann.2013}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
@@ -5087,49 +5044,6 @@
       \endverb
       \verb{file}
       \verb Nakamura, Murphy et al. 2016 - Automated analysis of short responses:Attachments/Nakamura, Murphy et al. 2016 - Automated analysis of short responses.pdf:application/pdf
-      \endverb
-    \endentry
-    \entry{NationalResearchCouncil.2012}{book}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=542dbf807c6825455f75670116436ebd}{%
-           family={{National Research Council}},
-           familyi={N\bibinitperiod}}}%
-      }
-      \list{location}{1}{%
-        {Washington D.C.}%
-      }
-      \list{publisher}{1}{%
-        {The National Academies Press}%
-      }
-      \strng{namehash}{542dbf807c6825455f75670116436ebd}
-      \strng{fullhash}{542dbf807c6825455f75670116436ebd}
-      \strng{fullhashraw}{542dbf807c6825455f75670116436ebd}
-      \strng{bibnamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorbibnamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authornamehash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorfullhash}{542dbf807c6825455f75670116436ebd}
-      \strng{authorfullhashraw}{542dbf807c6825455f75670116436ebd}
-      \field{sortinit}{N}
-      \field{sortinithash}{22369a73d5f88983a108b63f07f37084}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Read online, download a free PDF, or order a copy in print or as an eBook.}
-      \field{isbn}{978-0-309-21742-2}
-      \field{pagetotal}{xiv, 385 pages ;}
-      \field{subtitle}{Practices, crosscutting concepts, and core ideas}
-      \field{title}{A framework for K-12 science education}
-      \field{year}{2012}
-      \verb{doi}
-      \verb 10.17226/13165
-      \endverb
-      \verb{urlraw}
-      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
-      \endverb
-      \verb{url}
-      \verb https://nap.nationalacademies.org/catalog/13165/a-framework-for-k-12-science-education-practices-crosscutting-concepts
       \endverb
     \endentry
     \entry{Neumann.2013}{article}{}{}
