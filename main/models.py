@@ -184,7 +184,15 @@ class KE_Tracing(Model):
     def prep(self):
         
         prep = utils.DataPrepper(PATH)
-        self.df = prep.get_jaccard_matrix()
+        # self.df = prep.get_jaccard_matrix()
+
+        self.dict_of_kes = prep.get_kes_per_task() # should return a matrix with KEs als columns and task_ids as rows
+        self.task_ids = self.get_task_ids()
+
+    def predict(self, present):
+        # task now stands for
+        for i in range(0,len(present)):
+
 
 class MLR(Model):
     def __init__(self, lenOfDataset, reCompute = False ):
@@ -205,7 +213,7 @@ class MLR(Model):
         print(self.df.head(10))
 
     def _load_mlr(self):
-        self.df = pd.read_csv('mlr_table.csv')
+        self.df = pd.read_csv('out.csv')
 
     def prep(self):
         if self.reCompute:
