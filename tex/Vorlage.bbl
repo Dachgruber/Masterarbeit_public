@@ -449,14 +449,61 @@
       \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
       \endverb
     \endentry
+    \entry{Corbett.2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=3fdea522f178aa38c40b386cdfbb5785}{%
+           family={Corbett},
+           familyi={C\bibinitperiod},
+           given={Albert},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{fullhash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{fullhashraw}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{bibnamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorbibnamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authornamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorfullhash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorfullhashraw}{3fdea522f178aa38c40b386cdfbb5785}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Individual human tutoring is the most effective and most expensive form of instruction. Students working with individual human tutors reach achievement levels as much as two standard deviations higher than students in conventional instruction (that is, 50{\%} of tutored...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling}
+      \field{isbn}{978-3-540-44566-1}
+      \field{title}{Cognitive Computer Tutors: Solving the Two-Sigma Problem}
+      \field{year}{2001}
+      \field{pages}{137\bibrangedash 147}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/3-540-44566-8_14
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/3-540-44566-8_14
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/3-540-44566-8_14
+      \endverb
+    \endentry
     \entry{Corbett.1995}{article}{}{}
       \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=1544e910255b6271f1063066e9c13c17}{%
+        {{un=1,uniquepart=given,hash=1544e910255b6271f1063066e9c13c17}{%
            family={Corbett},
            familyi={C\bibinitperiod},
            given={Albert\bibnamedelima T.},
            giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
         {{un=0,uniquepart=base,hash=a26a1c29e402f0e1cace7046bf4f05a5}{%
            family={Anderson},
            familyi={A\bibinitperiod},
@@ -479,7 +526,6 @@
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{This paper describes an effort to model students' changing knowledge state during skill acquisition. Students in this research are learning to write short programs with the ACT Programming Tutor (APT). APT is constructed around a production rule cognitive model of programming knowledge, called theideal student model. This model allows the tutor to solve exercises along with the student and provide assistance as necessary. As the student works, the tutor also maintains an estimate of the probability that the student has learned each of the rules in the ideal model, in a process calledknowledge tracing. The tutor presents an individualized sequence of exercises to the student based on these probability estimates until the student has `mastered' each rule. The programming tutor, cognitive model and learning and performance assumptions are described. A series of studies is reviewed that examine the empirical validity of knowledge tracing and has led to modifications in the process. Currently the model is quite successful in predicting test performance. Further modifications in the modeling process are discussed that may improve performance levels.}
@@ -2540,6 +2586,46 @@
       \endverb
       \verb{url}
       \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+    \endentry
+    \entry{Polson.2013}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1189ed4238f97035a69c04720d07d751}{%
+           family={Polson},
+           familyi={P\bibinitperiod},
+           given={Martha\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f3fea3bc5395c2bcfbfdb04d240f2fc}{%
+           family={Richardson},
+           familyi={R\bibinitperiod},
+           given={J.\bibnamedelimi Jeffrey},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Psychology Press}%
+      }
+      \strng{namehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{fullhash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{fullhashraw}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{bibnamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorbibnamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authornamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorfullhash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorfullhashraw}{7b99dbec0f3eda099804dfd7030f01ce}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9781134988891}
+      \field{title}{Foundations of Intelligent Tutoring Systems}
+      \field{year}{2013}
+      \verb{doi}
+      \verb 10.4324/9780203761557
       \endverb
     \endentry
     \entry{Schneider.2020}{book}{}{}
@@ -3447,14 +3533,61 @@
       \verb https://www.researchgate.net/publication/258127403_The_Knowledge_Integration_Perspective_Connections_Across_Research_and_Education
       \endverb
     \endentry
+    \entry{Corbett.2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=1,uniquepart=given,hash=3fdea522f178aa38c40b386cdfbb5785}{%
+           family={Corbett},
+           familyi={C\bibinitperiod},
+           given={Albert},
+           giveni={A\bibinitperiod},
+           givenun=1}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{fullhash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{fullhashraw}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{bibnamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorbibnamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authornamehash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorfullhash}{3fdea522f178aa38c40b386cdfbb5785}
+      \strng{authorfullhashraw}{3fdea522f178aa38c40b386cdfbb5785}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Individual human tutoring is the most effective and most expensive form of instruction. Students working with individual human tutors reach achievement levels as much as two standard deviations higher than students in conventional instruction (that is, 50{\%} of tutored...}
+      \field{bookpagination}{page}
+      \field{eventtitle}{International Conference on User Modeling}
+      \field{isbn}{978-3-540-44566-1}
+      \field{title}{Cognitive Computer Tutors: Solving the Two-Sigma Problem}
+      \field{year}{2001}
+      \field{pages}{137\bibrangedash 147}
+      \range{pages}{11}
+      \verb{doi}
+      \verb 10.1007/3-540-44566-8_14
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/chapter/10.1007/3-540-44566-8_14
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/chapter/10.1007/3-540-44566-8_14
+      \endverb
+    \endentry
     \entry{Corbett.1995}{article}{}{}
       \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=1544e910255b6271f1063066e9c13c17}{%
+        {{un=1,uniquepart=given,hash=1544e910255b6271f1063066e9c13c17}{%
            family={Corbett},
            familyi={C\bibinitperiod},
            given={Albert\bibnamedelima T.},
            giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
+           givenun=1}}%
         {{un=0,uniquepart=base,hash=a26a1c29e402f0e1cace7046bf4f05a5}{%
            family={Anderson},
            familyi={A\bibinitperiod},
@@ -3477,7 +3610,6 @@
       \field{sortinithash}{4d103a86280481745c9c897c925753c0}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{This paper describes an effort to model students' changing knowledge state during skill acquisition. Students in this research are learning to write short programs with the ACT Programming Tutor (APT). APT is constructed around a production rule cognitive model of programming knowledge, called theideal student model. This model allows the tutor to solve exercises along with the student and provide assistance as necessary. As the student works, the tutor also maintains an estimate of the probability that the student has learned each of the rules in the ideal model, in a process calledknowledge tracing. The tutor presents an individualized sequence of exercises to the student based on these probability estimates until the student has `mastered' each rule. The programming tutor, cognitive model and learning and performance assumptions are described. A series of studies is reviewed that examine the empirical validity of knowledge tracing and has led to modifications in the process. Currently the model is quite successful in predicting test performance. Further modifications in the modeling process are discussed that may improve performance levels.}
@@ -5538,6 +5670,46 @@
       \endverb
       \verb{url}
       \verb http://arxiv.org/pdf/1506.05908
+      \endverb
+    \endentry
+    \entry{Polson.2013}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1189ed4238f97035a69c04720d07d751}{%
+           family={Polson},
+           familyi={P\bibinitperiod},
+           given={Martha\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8f3fea3bc5395c2bcfbfdb04d240f2fc}{%
+           family={Richardson},
+           familyi={R\bibinitperiod},
+           given={J.\bibnamedelimi Jeffrey},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Psychology Press}%
+      }
+      \strng{namehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{fullhash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{fullhashraw}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{bibnamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorbibnamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authornamehash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorfullhash}{7b99dbec0f3eda099804dfd7030f01ce}
+      \strng{authorfullhashraw}{7b99dbec0f3eda099804dfd7030f01ce}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9781134988891}
+      \field{title}{Foundations of Intelligent Tutoring Systems}
+      \field{year}{2013}
+      \verb{doi}
+      \verb 10.4324/9780203761557
       \endverb
     \endentry
     \entry{Schneider.2020}{book}{}{}

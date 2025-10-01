@@ -156,14 +156,13 @@ Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen 
 %	TODO:  Bedeutung für die Schule erklären, Bogen schlagen zur Leistungsvorhersage. Problem: man kann nicht in den Schädel hineinschauen
 %\end{Large}
 
-\section{Learning Progressions und Learning Progression Analytics}
+\section{ (?) Learning Progressions und Learning Progression Analytics}
 \begin{Large}
 	TODO: Nochmals LPs und LPA erklären, was hat das mit KIT zu zun. Warum sind wir hier, warum braucht es ein Modell? Was soll das Modell können?
 \end{Large}
-\section{Das \textit{Knowledge Tracing Problem}}
+\section{Das \textit{Knowledge Tracing} Problem}
 
-\textit{Knowledge Tracing} beschreibt den Versuch, die Entwicklung von Wissen beim Lernprozess zu erfassen und damit zukünftige Leistung des Lernenden vorherzusagen. Bei gelungender Modellierung können weitere Aufgaben aus geeigneten Schwierigkeitsnivaus ausgewählt werden und z.B. zusätzliche Übungsaufgaben bei Lernschwächen gestellt werden. Solche intelligente und adaptive Lernumgebung zeigen positive Effekte auf den Lernprozess    \footnote{POLSON, M. C., AND RICHARDSON, J. J. Foundations of intelligent tutoring systems. Psychology
-Press, 2013}. Für die zugrundeliegenden Verfahren gibt es bereits viele verschiedene Ansätze, das komplexe Problem des \textit{Knowledge Tracing} zu bändigen. Hier soll als Auswahl das klassische Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} sowie der etwas modernere Ansatz des Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015} betrachtet werden.\\
+\textit{Knowledge Tracing} beschreibt den Versuch, die Entwicklung von Wissen beim Lernprozess zu erfassen und damit zukünftige Leistung des Lernenden vorherzusagen. Bei gelungender Modellierung können weitere Aufgaben aus geeigneten Schwierigkeitsnivaus ausgewählt werden und z.B. zusätzliche Übungsaufgaben bei Lernschwächen gestellt werden. Solche intelligente und adaptive Lernumgebung zeigten in vergangenen Studien positive Effekte auf den Lernprozess \parencite{Polson.2013}. Dies lässt sich auf einen simplen Effekt zurückführen: Lerngelegenheiten mit hohem Betreuungsschlüssel (,,1-to-1 Tutoring``) erweist sich als äußerst produktiv für die Lehreffektivität \parencite{Corbett.2001} - mithilfe von intelligenten Lernumgebungen können solche Betreuungsschlüssel kostengünstig für alle Lernenden verfügbar gemacht werden. Für die zugrundeliegenden Verfahren gibt es bereits viele verschiedene Ansätze, das komplexe Problem des \textit{Knowledge Tracing} zu bändigen. Hier soll als Auswahl das klassische Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} sowie der etwas modernere Ansatz des Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015} betrachtet werden.\\
 
 Beim BKT wird die Wissensentwicklung in einem Markov-Modell erfasst. Alle lernbare Elemente (im orginalen Paper von \textcite{Corbett.1995} als \textit{Coding Rule} beschrieben) existieren in zwei Zuständen: erlernt oder nicht-erlernt. Das Erlernen des Elements erfolgt entweder vor den Aufgaben ( z.B. durch das Lesen eines Einleitungstextes) oder bei einer geeigneten Lerngelegenheit (z.B. durch das Bearbeiten von Aufgaben). ein Vergessen von Elementen wird in der ursprünglichen Form des BKT nicht modelliert. Während der Aufgabenbearbeitung erfasst das BKT-Modell nun, mit welcher Wahrscheinlichkeit ein Element bereits erlernt wurde - also vom nicht-erlernten zum erlernten Zustand gewechselt ist. Das Schlüsselwort ist hier die Probabilistik: Selbst beim erfolgreichen Erlernen kann dem Lernenden ein Fehler unterlaufen (benannt als \textit{Slip}), vor dem Erlernen kann er eine Antwort richtig erraten (\textit{Guess}).\\
 
@@ -415,12 +414,12 @@ Die Gaussche Fehlerfunktion sowie die Sigmoid-Funktion kombinieren beide Eigensc
 Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigkeitskurven. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert.
 
 
-\section{der Schritt zum Knowledge-Tracing} 
+\section{der Schritt zum Knowledge-Tracing/andere Modelle} 
 
 
-- Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen
+- Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen,Identitätsmodell, Baselinemodell, Coinflip etc
 \chapter{Diskussion}
-Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen?
+Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen? 
 \chapter{Konklusion und Aussicht}
 Zusammenfassung und Heranführen von Ansätzen, wie die Modellierung verbessert werden kann. Hier Zukunftsvisionen von DKT aufgreifen.
 \chapter{Anhang}
