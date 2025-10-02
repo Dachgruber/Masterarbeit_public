@@ -1,24 +1,24 @@
 [0] Config.pm:308> INFO - This is Biber 2.20
 [0] Config.pm:311> INFO - Logfile is 'Vorlage.blg'
-[144] biber-MSWIN64:340> INFO - === 
-[192] Biber.pm:420> INFO - Reading 'Vorlage.bcf'
-[388] Biber.pm:994> INFO - Found 55 citekeys in bib section 0
-[420] Biber.pm:4463> INFO - Processing section 0
-[442] Biber.pm:4654> INFO - Looking for bibtex file 'masterarbeit_references.bib' for section 0
-[514] bibtex.pm:1713> INFO - LaTeX decoding ...
-[805] bibtex.pm:1519> INFO - Found BibTeX data source 'masterarbeit_references.bib'
-[1542] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1542] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1542] Biber.pm:4283> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
-[1542] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
-[1735] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1735] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1735] Biber.pm:4283> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
-[1735] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
-[1875] bbl.pm:676> INFO - Writing 'Vorlage.bbl' with encoding 'UTF-8'
-[2020] bbl.pm:779> INFO - Output to Vorlage.bbl
-[2021] Biber.pm:131> WARN - Overwriting field 'year' with year value from field 'date' for entry 'MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007'
-[2021] Biber.pm:131> WARN - legacy year field '[In press]' in entry 'Wyrwich.Inpress' is not an integer - this will probably not sort properly.
-[2022] Biber.pm:131> WARN - article entry 'McKinney.2010' (masterarbeit_references.bib): Invalid format 'June 28 - July 3 2010' of date field 'eventdate' - ignoring
-[2022] Biber.pm:131> WARN - legacy year field 'n.d.' in entry 'Wyrwich.n.d.' is not an integer - this will probably not sort properly.
-[2022] Biber.pm:133> INFO - WARNINGS: 4
+[97] biber:340> INFO - === Thu Oct  2, 2025, 13:38:57
+[116] Biber.pm:420> INFO - Reading 'Vorlage.bcf'
+[195] Biber.pm:994> INFO - Found 55 citekeys in bib section 0
+[217] Biber.pm:4463> INFO - Processing section 0
+[227] Biber.pm:4654> INFO - Looking for bibtex file 'masterarbeit_references.bib' for section 0
+[233] bibtex.pm:1713> INFO - LaTeX decoding ...
+[328] bibtex.pm:1519> INFO - Found BibTeX data source 'masterarbeit_references.bib'
+[846] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[846] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[846] Biber.pm:4283> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
+[846] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
+[983] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[983] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[983] Biber.pm:4283> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
+[983] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
+[1068] bbl.pm:676> INFO - Writing 'Vorlage.bbl' with encoding 'UTF-8'
+[1139] bbl.pm:779> INFO - Output to Vorlage.bbl
+[1140] Biber.pm:131> WARN - Overwriting field 'year' with year value from field 'date' for entry 'MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007'
+[1140] Biber.pm:131> WARN - legacy year field '[In press]' in entry 'Wyrwich.Inpress' is not an integer - this will probably not sort properly.
+[1140] Biber.pm:131> WARN - article entry 'McKinney.2010' (masterarbeit_references.bib): Invalid format 'June 28 - July 3 2010' of date field 'eventdate' - ignoring
+[1140] Biber.pm:131> WARN - legacy year field 'n.d.' in entry 'Wyrwich.n.d.' is not an integer - this will probably not sort properly.
+[1140] Biber.pm:133> INFO - WARNINGS: 4
