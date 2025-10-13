@@ -46,3 +46,17 @@ Insbesondere lassen sich Gemeinsamkeiten und Unterschiede zum klassischen \texti
 \subsection*{Zusammenfassung}
 Das erweiterte Jaccard-Modell kann als ein Mittelweg zwischen heuristischen, transparenten Ansätzen (BKT) und hochflexiblen, aber schwer interpretierbaren Verfahren (DKT) verstanden werden. 
 Es verbindet die Idee einer KE-basierten Mastery-Schätzung mit der strukturellen Information aus Aufgabenähnlichkeiten und bleibt dabei leichtgewichtig und nachvollziehbar. 
+
+
+
+
+Auch in anderen Bereichen finden \textit{Learning Progressions} eine Anwendung: \textcite{Wyrwich.accepted} nutzten sie zum Beispiel, um den Einfluss von metakognitiven sowie affektiven Variablen zu untersuchen \parencite{CamachoMorles.2021, Sweller.2019}. % hier vielleicht noch etwas einfügen? Wording etwas fragwürdig
+\section{Das Basiskonzept Energie}
+
+Energie zählt nach den aktuellen Fachanforderungen zu den vier Basiskonzepten des Kompetenzbereichs Fachwissen \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022}. Es soll ermöglichen, unterschiedliche Fachgebiete zu verknüpfen und das Verhalten sowie die Entwicklung von unterschiedlichsten Phänomenen vorherzusagen  \parencite{Chen.2014}. In den jüngsten Bildungsstandards für den mittleren Schulabschluss taucht Energie als eins der ,,big 5`` der verbindlichen inhaltlichen Aspekte auf\parencite{SekreteriatderStandigenKonferenzderKultumsministerderLangerinderBundesrepubilikDeutschlan.2024}. Über die Fachphysik hinaus stellt ein fundiertes Verständnis von Energie eine wichtige Grundlage dar, um am gesellschaftlichen Diskurs über Klimawandel, Atomkraft oder der globalen Energieversorgung sinnvoll teilhaben zu können \parencite{Martins.2020}. Der Erwerb eines solchen tiefgehenden und tragfähigen Verständnisses ist daher ein zentrales Bildungsziel. \\
+
+Aktuelle empirische Befunde zeigen aber, dass nur ein Bruchteil der Schüler und Schülerinnen (SuS) ein hinreichend tiefgehendes Energiekonzept entwickeln, um gesellschaftlich relevante Fragestellungen adäquat und kompetent beantworten zu können \parencite{DeWaters.2011,HerrmannAbell.2018,Kubsch.2019}. Dabei tauchen insbesondere Schwierigkeiten bei dem Transfer und der Anwendung des gelernten Wissens auf \parencite{Chabalengula.2012,Liu.2015}. Im Sinne des Bildungsauftrages \parencite{MinisteriumsfurBildungundWissenschaftdesLandesSchleswigHolstein.24012007} ist es somit kritisch zu sehen, dass schulische Ausbildung SuS nicht genügend auf den Umgang mit für Energie-bezogenen Fragenstellungen vorbereitet. Umso relevanter ist es, zu verstehen, wie Lernende ideal ein tragfähiges Energiekonzpt aufbauen und wie Lehrkräfte diesen Prozess bestmöglich unterstützen können.\\
+
+\textcite{Neumann.2007} zeigen in ihrer Arbeit, dass sich das Verständnis von Energie in zwei Dimensionen entwickelt: Konzeptualisierung und Komplexität. Jada Jada Jada
+Als Konzeptualisierung kann verstanden werden, dass sich das Wissen über Energie in vier aufeinander aufbauenden Kernkonzepten entwickelt: von Energieformen über Energieumwandlung und -entwertung bishin zu Energieerhaltung. 
+Für das Energiekonzept können \textit{Learning Progressions} detallierte Einsichten in den Wissensaufbau geben \parencite{HerrmannAbell.2018,Neumann.2013,Yao.2017}. \\
