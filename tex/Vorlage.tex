@@ -258,11 +258,11 @@ Die Single- und Multiple-Choice-Aufgaben sowie die Drag-and-Drop-Aufgaben wurden
 
 \section{Verfahren}
 \subsection*{Das Jaccard-Index-Modell}
-Im Verlaufe dieser Arbeit werden mehrere Modelle entwickelt, die auf dem Ähnlichkeitsindex nach \textcite{Jaccard.1902} basieren. Der \textbf{Jaccard-Index} ist ein Maß für die Ähnlichkeit zweier Mengen $A$ und $B$ und wird als das Verhältnis der Schnittmenge zur Vereinigungsmenge geteilt (vergleiche auch ,,Intersection-over-Union´´, \textcite{Subramanyam.2021}):
+Im Verlaufe dieser Arbeit werden mehrere Modelle entwickelt, die auf dem Ähnlichkeitsindex nach \textcite{Jaccard.1902} basieren. Der \textbf{Jaccard-Index} ist ein Maß für die Ähnlichkeit zweier Mengen $A$ und $B$ und wird als das Verhältnis der Schnittmenge zur Vereinigungsmenge geteilt (vgl. auch ,,Intersection-over-Union´´, \textcite{Subramanyam.2021}):
 
 $$ J(A,B) = \frac{\abs{A \cap B}}{ \abs{A \cup B}}$$
 
-Sollten $A$ und $B$ völlig unterschiedlich sein, so fällt der Index auf $J = 0$. Sind $A$ und $B$ vollständig identisch, so nimmt er den Maximalwert $J = 1$ ein. \\
+Sind $A$ und $B$ völlig identisch, so nimmt der Index den Maximalwert $J = 1$ an. Bei volltändig unterschiedlichen Mengen fällt er auf $J = 0$. \\
 
 Die Grundidee dieser Modelle besteht darin, strukturelle Gemeinsamkeiten zwischen den Aufgaben zu nutzen, um Prognosen über zukünftige Leistung von Lernenden abzuleiten. Dazu wird angenommen, dass Aufgaben, die eine große Anzahl gemeinsamer \textit{Knowledge Elements (KEs)} erfordern, auch ähnliche kognitive Anforderungen stellen und daher ähnliche Bearbeitungsleistungen hervorrufen. \\
 Werden die geforderten \textit{KEs} pro Aufgabe als Menge aufgefasst, kann der Jaccard-Index genutzt werden, um die Ähnlichkeit zweischen zwei Aufgaben zu bestimmen. Auf diese Weise entsteht ein Netzwerk von Aufgabenknoten, dessen Kantengewichte durch die Höhe des Jaccard-Indexes bestimmt sind (vgl. Abbildung \ref{fig:ke_networks} ). Der entstehende Graph ist zeitlich gerichtet: Eine Kante verläuft stets von einer früheren zu einer späteren Aufgabe in der Unterrichtseinheit. \\
@@ -273,12 +273,12 @@ Im Verlaufe der Unterrichtseinheit werden die Aufgabenknoten schrittweise mit de
 				\includegraphics[width=\textwidth, keepaspectratio] {img/ke_network.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die Zusammhänge der Aufgaben (Knoten) über die Jaccard-Indices (Kanten) visualisiert als Netzwerk. Die Richtung der Kanten geben die logische Reihenfolge der Aufgaben (Aufgabe 2 nach Aufgabe 1 etc) an.}
+				\caption{Die Zusammhänge der Aufgaben (Knoten) über die Jaccard-Indices (Kanten) visualisiert als Netzwerk. Die Richtung der Kanten geben die logische Reihenfolge der Aufgaben an (Aufgabe 2 nach Aufgabe 1 etc).}
 	\label{fig:ke_networks}
 \end{figure}
 
 \subsection*{Die Erweiterung zum \textit{Knowledge Tracing}}
-Diese Basis-Version ist mathematisch simpel, weist aber mehrere Einschränkungen auf. Bei der Vorhersage basierend auf einem einzigen Änhlichkeitswert gehen Informationen über einzelne Lernentwicklungen in den einzelnen \textit{KEs} verloren. Das Modell behandelt alle Aufgaben und KEs gleich und kann somit individuelle Lernfortschritte nicht abbilden. \\
+Diese Basisversion ist mathematisch simpel, weist jedoch mehrere Einschränkungen auf. Bei der Vorhersage, die alleine auf einem Änhlichkeitswert zwischen zwei Aufgaben basiert, gehen Informationen über die Lernentwicklungen in einzelnen \textit{Knowledge Elements} verloren. Das Modell behandelt alle Aufgaben und KEs gleich und kann somit individuelle Lernfortschritte nicht abbilden. \\
 
 Dies steht im Widerspruch zu einer zentralen Annahme des Lernens: Lernende, die in der Vergangenheit ein bestimmtes \textit{KE} gut bearbeitet haben, werden mit hoher Wahrscheinlichkeit auch zukünftig gute Leistungen in diesem Bereich zeigen. Außerdem werden Leistungen in häufig genutzten \textit{KEs} aussagekräftiger sein als in \textit{KEs}, welche zum ersten Mal auftauchen. Daher ist es sinnvoll, die Wissensentwicklung über die einzelnen \textit{Knowledge ELements} differenzierter zu betrachten und das Modell um das Prinzip des \textit{Knowledge Tracing} zu erweitern.\\
 
