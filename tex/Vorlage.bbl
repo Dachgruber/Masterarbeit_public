@@ -19,58 +19,6 @@
 
 \refsection{0}
   \datalist[entry]{apa/apasortcite//global/global/global}
-    \entry{Abdelrahman.2023}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=73c1bd826713a5c42d044cafde1d5d32}{%
-           family={Abdelrahman},
-           familyi={A\bibinitperiod},
-           given={Ghodai},
-           giveni={G\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=07a750250bc37c9181998579542af8c2}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Qing},
-           giveni={Q\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=5063ea3e070aafb9382a13d89b4f1722}{%
-           family={Nunes},
-           familyi={N\bibinitperiod},
-           given={Bernardo},
-           giveni={B\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
-      \strng{fullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{fullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{bibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authorbibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authornamehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
-      \strng{authorfullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authorfullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \field{sortinit}{A}
-      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{issn}{0360-0300}
-      \field{journaltitle}{ACM Computing Surveys}
-      \field{number}{11}
-      \field{pagination}{page}
-      \field{title}{Knowledge Tracing: A Survey}
-      \field{volume}{55}
-      \field{year}{2023}
-      \field{pages}{1\bibrangedash 37}
-      \range{pages}{37}
-      \verb{doi}
-      \verb 10.1145/3569576
-      \endverb
-      \verb{file}
-      \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
-      \endverb
-    \endentry
     \entry{Alonzo.2009}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=87b86de87dda461d79cc6cbc37022956}{%
@@ -4043,6 +3991,43 @@
       \range{pages}{29}
       \verb{doi}
       \verb 10.1002/tea.20324
+      \endverb
+    \endentry
+    \entry{Subramanyam.2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d221475f23c964685b0e0864d2582546}{%
+           family={Subramanyam},
+           familyi={S\bibinitperiod},
+           given={Vineeth\bibnamedelima S.},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d221475f23c964685b0e0864d2582546}
+      \strng{fullhash}{d221475f23c964685b0e0864d2582546}
+      \strng{fullhashraw}{d221475f23c964685b0e0864d2582546}
+      \strng{bibnamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorbibnamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authornamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorfullhash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorfullhashraw}{d221475f23c964685b0e0864d2582546}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{IOU (Intersection over Union). What is IOU?}
+      \field{urlday}{17}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://medium.com/analytics-vidhya/iou-intersection-over-union-705a39e7acef
+      \endverb
+      \verb{url}
+      \verb https://medium.com/analytics-vidhya/iou-intersection-over-union-705a39e7acef
       \endverb
     \endentry
     \entry{Thepandasdevelopmentteam.2025}{misc}{}{}
@@ -4498,58 +4483,6 @@
     \endentry
   \enddatalist
   \datalist[entry]{apa/global//global/global/global}
-    \entry{Abdelrahman.2023}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=73c1bd826713a5c42d044cafde1d5d32}{%
-           family={Abdelrahman},
-           familyi={A\bibinitperiod},
-           given={Ghodai},
-           giveni={G\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=07a750250bc37c9181998579542af8c2}{%
-           family={Wang},
-           familyi={W\bibinitperiod},
-           given={Qing},
-           giveni={Q\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=5063ea3e070aafb9382a13d89b4f1722}{%
-           family={Nunes},
-           familyi={N\bibinitperiod},
-           given={Bernardo},
-           giveni={B\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
-      \strng{fullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{fullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{bibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authorbibnamehash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authornamehash}{8e5bc6d01cdb9e6ee6ef36c37f434670}
-      \strng{authorfullhash}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \strng{authorfullhashraw}{b0cfa99b329a5e54a8536564a4a2cbb0}
-      \field{sortinit}{A}
-      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{issn}{0360-0300}
-      \field{journaltitle}{ACM Computing Surveys}
-      \field{number}{11}
-      \field{pagination}{page}
-      \field{title}{Knowledge Tracing: A Survey}
-      \field{volume}{55}
-      \field{year}{2023}
-      \field{pages}{1\bibrangedash 37}
-      \range{pages}{37}
-      \verb{doi}
-      \verb 10.1145/3569576
-      \endverb
-      \verb{file}
-      \verb Abdelrahman, Wang et al. 2023 - Knowledge Tracing:Attachments/Abdelrahman, Wang et al. 2023 - Knowledge Tracing.pdf:application/pdf
-      \endverb
-    \endentry
     \entry{Alonzo.2009}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=87b86de87dda461d79cc6cbc37022956}{%
@@ -8522,6 +8455,43 @@
       \range{pages}{29}
       \verb{doi}
       \verb 10.1002/tea.20324
+      \endverb
+    \endentry
+    \entry{Subramanyam.2021}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=d221475f23c964685b0e0864d2582546}{%
+           family={Subramanyam},
+           familyi={S\bibinitperiod},
+           given={Vineeth\bibnamedelima S.},
+           giveni={V\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{d221475f23c964685b0e0864d2582546}
+      \strng{fullhash}{d221475f23c964685b0e0864d2582546}
+      \strng{fullhashraw}{d221475f23c964685b0e0864d2582546}
+      \strng{bibnamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorbibnamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authornamehash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorfullhash}{d221475f23c964685b0e0864d2582546}
+      \strng{authorfullhashraw}{d221475f23c964685b0e0864d2582546}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{IOU (Intersection over Union). What is IOU?}
+      \field{urlday}{17}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://medium.com/analytics-vidhya/iou-intersection-over-union-705a39e7acef
+      \endverb
+      \verb{url}
+      \verb https://medium.com/analytics-vidhya/iou-intersection-over-union-705a39e7acef
       \endverb
     \endentry
     \entry{Thepandasdevelopmentteam.2025}{misc}{}{}
