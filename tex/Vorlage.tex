@@ -427,6 +427,7 @@ Es soll darauf hingewiesen werden, dass diese Mengen an Lernende disjunkt sind: 
 				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben.}
 	\label{fig:buckets_dreiModelle}
 	\end{figure}
+
 Die drei vorgestellten Modelle wurden nun für jeden \textit{Bucket} einzeln evaluiert. Fehlende Lösungen sind mit dem Score ,,0`` entsprechend gängiger Korrekturnorm bewertet worden. Damit wurde der Grund der fehlenden Bearbeitung (Antwort nicht gewusst, Lernender war nicht anwesend, etc) nicht unterschieden. Abbildung \ref{fig:buckets_dreiModelle} zeigt die einfach geglättete Genauigkeitskurve jedes der drei Modelle mit den unterschiedlichen Datengrundlagen. Hierfür wurden aus Vergleichbarkeitsgründen jeweils zwei Lernende als ,,Sim-Schüler`` ausgewählt, da sich im \textit{Bucket},,complete`` nur zwei Lernende befinden. Es zeigt sich klar, dass die Signale mit steigender Datenmenge ( $=$ mehr Aufgaben stehen pro Lernenden zur Verfügung) stärkere Ausschläge zeigen, jedoch auch übergreifende Muster (z.B. Peak bei ca Aufgabe 15, schlechtere Performance bei ca Aufgabe 40) in den Kurven deutlicher werden. Bei dünner Datenlage (\textit{Bucket} ,,cold``) ist der Effekt umgekehrt: Die Kurve ist sehr glatt und zeigt wenig Hebungen und Senkungen. Insgesamt scheint sich außerdem die durschnittliche Genauigkeit leicht zu verbessern.
 
 \begin{figure}[H]
@@ -479,7 +480,8 @@ Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigke
 \section{der Schritt zum Knowledge-Tracing/andere Modelle} 
 
 
-- Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen,Identitätsmodell, Baselinemodell, Coinflip etc
+- Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen,Identitätsmodell, Baselinemodell, Coinflip etc.
+
 \chapter{Diskussion}
 Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen? 
 \chapter{Konklusion und Aussicht}
