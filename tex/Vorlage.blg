@@ -1,24 +1,28 @@
 [0] Config.pm:308> INFO - This is Biber 2.20
 [0] Config.pm:311> INFO - Logfile is 'Vorlage.blg'
-[93] biber:340> INFO - === Tue Oct 21, 2025, 11:47:47
-[108] Biber.pm:420> INFO - Reading 'Vorlage.bcf'
-[195] Biber.pm:994> INFO - Found 85 citekeys in bib section 0
-[215] Biber.pm:4463> INFO - Processing section 0
-[224] Biber.pm:4654> INFO - Looking for bibtex file 'masterarbeit_references.bib' for section 0
-[233] bibtex.pm:1713> INFO - LaTeX decoding ...
-[360] bibtex.pm:1519> INFO - Found BibTeX data source 'masterarbeit_references.bib'
-[1218] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1218] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1218] Biber.pm:4283> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
-[1219] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
-[1448] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1448] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1448] Biber.pm:4283> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
-[1448] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
-[1584] bbl.pm:676> INFO - Writing 'Vorlage.bbl' with encoding 'UTF-8'
-[1685] bbl.pm:779> INFO - Output to Vorlage.bbl
-[1686] Biber.pm:131> WARN - ISBN '0514-2717' in entry 'Viering.2010' is invalid - run biber with '--validate_datamodel' for details.
-[1686] Biber.pm:131> WARN - legacy year field 'n.d.' in entry 'Wyrwich.n.d.' is not an integer - this will probably not sort properly.
-[1686] Biber.pm:131> WARN - legacy year field '[accepted]' in entry 'Wyrwich.accepted' is not an integer - this will probably not sort properly.
-[1686] Biber.pm:131> WARN - ISBN '0514-2717' in entry '.2010d' is invalid - run biber with '--validate_datamodel' for details.
-[1686] Biber.pm:133> INFO - WARNINGS: 4
+[110] biber:340> INFO - === Tue Oct 21, 2025, 15:10:38
+[130] Biber.pm:420> INFO - Reading 'Vorlage.bcf'
+[236] Biber.pm:994> INFO - Found 86 citekeys in bib section 0
+[262] Biber.pm:4463> INFO - Processing section 0
+[276] Biber.pm:4654> INFO - Looking for bibtex file 'masterarbeit_references.bib' for section 0
+[284] bibtex.pm:1713> INFO - LaTeX decoding ...
+[417] bibtex.pm:1519> INFO - Found BibTeX data source 'masterarbeit_references.bib'
+[1166] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1166] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1166] Biber.pm:4283> INFO - Sorting list 'apa/apasortcite//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
+[1166] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
+[1368] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[1368] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[1368] Biber.pm:4283> INFO - Sorting list 'apa/global//global/global/global' of type 'entry' with template 'apa' and locale 'de-DE'
+[1369] Biber.pm:4289> INFO - No sort tailoring available for locale 'de-DE'
+[1502] bbl.pm:676> INFO - Writing 'Vorlage.bbl' with encoding 'UTF-8'
+[1601] bbl.pm:779> INFO - Output to Vorlage.bbl
+[1601] Biber.pm:131> WARN - ISBN '0514-2717' in entry 'Viering.2010' is invalid - run biber with '--validate_datamodel' for details.
+[1601] Biber.pm:131> WARN - legacy year field 'n.d.' in entry 'Wyrwich.n.d.' is not an integer - this will probably not sort properly.
+[1601] Biber.pm:131> WARN - legacy year field '[accepted]' in entry 'Wyrwich.accepted' is not an integer - this will probably not sort properly.
+[1601] Biber.pm:131> WARN - I didn't find a database entry for '[vgl.][]Manning.2008' (section 0)
+[1601] Biber.pm:131> WARN - I didn't find a database entry for 'Pardos.2009' (section 0)
+[1601] Biber.pm:131> WARN - I didn't find a database entry for 'Pardos.2009b' (section 0)
+[1601] Biber.pm:131> WARN - I didn't find a database entry for 'Khajah.2016' (section 0)
+[1601] Biber.pm:131> WARN - ISBN '0514-2717' in entry '.2010d' is invalid - run biber with '--validate_datamodel' for details.
+[1601] Biber.pm:133> INFO - WARNINGS: 8

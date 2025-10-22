@@ -35,7 +35,7 @@ model1.fit(data = df, defaults = defaults)
 # for s in skill_list :
 #     model2.fit(df, skills = s,defaults = defaults)
 
-model2.fit(data=df, defaults=defaults, forgets = True, multigs = True)
+model2.fit(data=df, defaults=defaults) #, forgets = True) # , multigs = True)
 
 # print(model1.params())
 
@@ -44,4 +44,4 @@ print(model2.params())
 # print(model1.evaluate(data=df, metric=['rmse','accuracy', 'auc']))
 
 # print(model1.crossvalidate(data=df, defaults=defaults, metric=['rmse','accuracy', 'auc'], folds = 3))
-print(model2.crossvalidate(data=df, defaults=defaults, metric=['rmse','accuracy', 'auc'], folds = 3))
+print(model2.crossvalidate(data=df, defaults=defaults, metric=['auc'], folds = 5))

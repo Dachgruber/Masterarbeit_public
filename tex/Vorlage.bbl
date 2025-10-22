@@ -2368,52 +2368,6 @@
       \verb 10.1037/a0037123
       \endverb
     \endentry
-    \entry{Manning.2008}{book}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
-           family={Manning},
-           familyi={M\bibinitperiod},
-           given={Christopher\bibnamedelima D.},
-           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={Prabhakar},
-           giveni={P\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
-           family={Schütze},
-           familyi={S\bibinitperiod},
-           given={Hinrich},
-           giveni={H\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {New York}%
-      }
-      \list{publisher}{1}{%
-        {Cambridge University Press}%
-      }
-      \strng{namehash}{74f8a4742e6176570536838efea19700}
-      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
-      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{isbn}{9780521865715}
-      \field{title}{Introduction to information retrieval}
-      \field{year}{2008}
-    \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=8b037d9a04e738139509ad94a1af06a1}{%
@@ -2983,46 +2937,6 @@
       \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
       \endverb
     \endentry
-    \entry{Pardos.2001}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
-           family={Pardos},
-           familyi={P\bibinitperiod},
-           given={Zachary\bibnamedelima A.},
-           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=1}}%
-        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
-           family={Heffernan},
-           familyi={H\bibinitperiod},
-           given={Neil\bibnamedelima T.},
-           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{PDF | This article describes the user modeling, feature extraction and bagged decision tree methods that were used to win 2 nd place student prize and 4... | Find, read and cite all the research you need on ResearchGate}
-      \field{title}{Using HMMs and bagged decision trees to leverage rich features of user and skill from an intelligent tutoring system dataset}
-      \field{year}{2001}
-      \verb{urlraw}
-      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
-      \endverb
-      \verb{url}
-      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
-      \endverb
-    \endentry
     \entry{Pardos.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
@@ -3049,7 +2963,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{2}
+      \field{extraname}{1}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -3099,7 +3013,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -4320,46 +4234,6 @@
       \field{labeltitlesource}{title}
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
-    \endentry
-    \entry{Xu.2015}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
-           family={Xu},
-           familyi={X\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
-           family={Johnson},
-           familyi={J\bibinitperiod},
-           given={M.\bibnamedelimi J.},
-           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
-           family={Pardos},
-           familyi={P\bibinitperiod},
-           given={Z.\bibnamedelimi A.},
-           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
-      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
-      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
-      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
-      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
-      \field{sortinit}{X}
-      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{ICML}
-      \field{title}{Scaling cognitive modeling to massive open environments}
-      \field{year}{2015}
     \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
@@ -6832,52 +6706,6 @@
       \verb 10.1037/a0037123
       \endverb
     \endentry
-    \entry{Manning.2008}{book}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
-           family={Manning},
-           familyi={M\bibinitperiod},
-           given={Christopher\bibnamedelima D.},
-           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
-           family={Raghavan},
-           familyi={R\bibinitperiod},
-           given={Prabhakar},
-           giveni={P\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
-           family={Schütze},
-           familyi={S\bibinitperiod},
-           given={Hinrich},
-           giveni={H\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {New York}%
-      }
-      \list{publisher}{1}{%
-        {Cambridge University Press}%
-      }
-      \strng{namehash}{74f8a4742e6176570536838efea19700}
-      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
-      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
-      \field{sortinit}{M}
-      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{isbn}{9780521865715}
-      \field{title}{Introduction to information retrieval}
-      \field{year}{2008}
-    \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=8b037d9a04e738139509ad94a1af06a1}{%
@@ -7447,46 +7275,6 @@
       \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
       \endverb
     \endentry
-    \entry{Pardos.2001}{book}{}{}
-      \name{author}{2}{}{%
-        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
-           family={Pardos},
-           familyi={P\bibinitperiod},
-           given={Zachary\bibnamedelima A.},
-           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=1}}%
-        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
-           family={Heffernan},
-           familyi={H\bibinitperiod},
-           given={Neil\bibnamedelima T.},
-           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{1}
-      \field{sortinit}{P}
-      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{PDF | This article describes the user modeling, feature extraction and bagged decision tree methods that were used to win 2 nd place student prize and 4... | Find, read and cite all the research you need on ResearchGate}
-      \field{title}{Using HMMs and bagged decision trees to leverage rich features of user and skill from an intelligent tutoring system dataset}
-      \field{year}{2001}
-      \verb{urlraw}
-      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
-      \endverb
-      \verb{url}
-      \verb https://www.researchgate.net/publication/228393848_Using_HMMs_and_bagged_decision_trees_to_leverage_rich_features_of_user_and_skill_from_an_intelligent_tutoring_system_dataset
-      \endverb
-    \endentry
     \entry{Pardos.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
@@ -7513,7 +7301,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{2}
+      \field{extraname}{1}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -7563,7 +7351,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{3}
+      \field{extraname}{2}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -8785,46 +8573,6 @@
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
     \endentry
-    \entry{Xu.2015}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
-           family={Xu},
-           familyi={X\bibinitperiod},
-           given={Y.},
-           giveni={Y\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
-           family={Johnson},
-           familyi={J\bibinitperiod},
-           given={M.\bibnamedelimi J.},
-           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
-           family={Pardos},
-           familyi={P\bibinitperiod},
-           given={Z.\bibnamedelimi A.},
-           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
-      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
-      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
-      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
-      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
-      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
-      \field{sortinit}{X}
-      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{journaltitle}{ICML}
-      \field{title}{Scaling cognitive modeling to massive open environments}
-      \field{year}{2015}
-    \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=16daa51911d5b84cc87dc9a752e7945e}{%
@@ -8946,6 +8694,10 @@
       \endverb
     \endentry
   \enddatalist
+  \missing{Khajah.2016}
+  \missing{Pardos.2009}
+  \missing{Pardos.2009b}
+  \missing{[vgl.][]Manning.2008}
 \endrefsection
 \endinput
 

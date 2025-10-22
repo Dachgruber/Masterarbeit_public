@@ -1,0 +1,59 @@
+BKT+Forget
+
+skill                            param   class          
+Chemische Energie                prior   default 0.43922
+                                 learns  default 0.40055
+                                 guesses default 0.02927
+                                 slips   default 0.06878
+                                 forgets default 0.23910
+Energieversorgung (Gesellschaft) prior   default 1.00000
+                                 learns  default 0.60513
+                                 guesses default 0.14580
+                                 slips   default 0.06574
+                                 forgets default 0.32166
+Elektrische Energie              prior   default 0.64763
+                                 learns  default 0.04331
+                                 guesses default 0.27302
+                                 slips   default 0.34475
+                                 forgets default 0.09380
+Thermische Energie               prior   default 0.55164
+                                 learns  default 0.34180
+                                 guesses default 0.23572
+                                 slips   default 0.04427
+                                 forgets default 0.40677
+Umwandlung                       prior   default 0.00191
+                                 learns  default 0.12735
+                                 guesses default 0.25344
+                                 slips   default 0.35359
+                                 forgets default 0.04472
+Strahlungsenergie                prior   default 0.85508
+                                 learns  default 0.16913
+                                 guesses default 0.57254
+                                 slips   default 0.45645
+                                 forgets default 0.54576
+Umwandlung (Wirkungsgrad)        prior   default 0.61268
+                                 learns  default 0.03044
+                                 guesses default 0.15192
+                                 slips   default 0.16163
+                                 forgets default 0.10888
+Kinetische Energie               prior   default 0.14227
+                                 learns  default 0.16345
+                                 guesses default 0.41887
+                                 slips   default 0.41165
+                                 forgets default 0.06443
+Energieversorgung (Oekologie)    prior   default 0.21751
+                                 learns  default 0.14462
+                                 guesses default 0.30690
+                                 slips   default 0.21967
+                                 forgets default 0.00096
+                                     auc
+skill                                   
+Chemische Energie                0.62786
+Energieversorgung (Gesellschaft) 0.59138
+Elektrische Energie              0.58536
+Thermische Energie               0.54113
+Umwandlung                       0.63209
+Strahlungsenergie                0.53660
+Umwandlung (Wirkungsgrad)        0.71399
+Kinetische Energie               0.54046
+Energieversorgung (Oekologie)    0.62086
