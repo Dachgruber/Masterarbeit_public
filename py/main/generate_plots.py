@@ -201,8 +201,45 @@ def generateSolvingCurve():
     plt.tight_layout()
     plt.show()
 
+def generateAUCs():
+    PATH = 'Masterarbeit/data/student_kes.csv'
+
+    prepper = utils.DataPrepper(PATH)
+    pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
+    lenOfDataset = len(pdf.columns)
+
+    mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 1)
+    mdl1.prep()
+
+    mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
+    mdl2.prep()
+
+    mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
+    mdl3.prep()
+
+
+    bucket = "all"
+    method = "mse"
+    methodArgs = { # these values are determined by eye to get some example shaped curves
+        "exp": {"scale": 0.25},
+        "linear": {"max_diff": 1},
+        "gauss": {"sigma": 0.33},
+        "norm_mae": {"scale": 1.0}
+    }
+
+    # Create a new simulation with the current params
+    sim = model_test.TestSimulation(pdf, bucket=bucket, method=method, methodArgs=methodArgs.get(method, {}))
+
+    # Evaluate the 3 models
+    results = sim.evaluateModelAUC([
+        ('erweitertes Jaccard Modell', mdl2),
+        ('kombiniertes Modell', mdl3),
+        ('einfaches Jaccard Modell', mdl1)
+    ], numOfTestStudents=10)
+
+generateAUCs()
 # generateErrorFunctionPlot()
-generateBucketMethodMatrix()
+# generateBucketMethodMatrix()
 
 # generateOnePlot()
 # generateSolvingCurve()

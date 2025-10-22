@@ -192,6 +192,7 @@ class KE_Tracing(Model):
     def predict(self, present):
         # task now stands for
         for i in range(0,len(present)):
+            pass
 
 
 class MLR(Model):

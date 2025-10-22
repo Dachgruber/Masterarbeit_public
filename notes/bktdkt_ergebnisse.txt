@@ -120,3 +120,7 @@ Strahlungsenergie                0.53660
 Umwandlung (Wirkungsgrad)        0.71399
 Kinetische Energie               0.54046
 Energieversorgung (Oekologie)    0.62086
+
+
+DKT vanilla
+{'testauc': 0.861163569833759, 'testacc': 0.7822085889570553, 'window_testauc': 0.861163569833759, 'window_testacc': 0.7822085889570553, 'oriaucconcepts': 0.861163569833759, 'oriauclate_mean': 0.861163569833759, 'oriauclate_vote': 0.861163569833759, 'oriauclate_all': 0.861163569833759, 'oriaccconcepts': 0.7822085889570553, 'oriacclate_mean': 0.7822085889570553, 'oriacclate_vote': 0.7822085889570553, 'oriacclate_all': 0.7822085889570553, 'windowaucconcepts': 0.861163569833759, 'windowauclate_mean': 0.861163569833759, 'windowauclate_vote': 0.861163569833759, 'windowauclate_all': 0.861163569833759, 'windowaccconcepts': 0.7822085889570553, 'windowacclate_mean': 0.7822085889570553, 'windowacclate_vote': 0.7822085889570553, 'windowacclate_all': 0.7822085889570553}

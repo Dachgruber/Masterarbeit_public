@@ -6,6 +6,7 @@ import math
 import numpy as np
 import random
 import matplotlib.pyplot as plt
+from sklearn.metrics import roc_auc_score
 import models
 import utils
 
@@ -276,8 +277,9 @@ class TestSimulation:
             model_names.append(name)
             results_every_model.append(model_result_per_step)
 
-        # end of simulation of every model           
+        # end of simulation of every model 
         return model_names, results_every_model
+
         # Plot all result lists in one figure
         # plt.figure(figsize=(10, 6))  # Adjust size as needed
 
@@ -300,6 +302,77 @@ class TestSimulation:
         # # plt.savefig("Plot_Simulation.png")
         # plt.show()
 
+    def evaluateModelAUC(self, modelList: list, numOfTestStudents: int):
+
+        self.prepareTheSimulation(numOfTestStudents, bucket=self.bucket)
+
+        results = []
+
+        for name, model in modelList:
+            print(f"\nEvaluating {name} for AUC computation...")
+            # Store predictions per KE
+            ke_truths = {}
+            ke_preds = {}
+
+            for n_std in range(numOfTestStudents):
+                self.loadGroundTruth()
+                self.reset()
+
+                for stp in range(len(self.groundTruth.columns)):
+                    current_task = self.groundTruth.columns[self.n_currentTask]
+                    present = self.getCurrentResults()
+                    prediction = model.predict(present, current_task)
+
+                    truth = self.groundTruth.iloc[0][self.n_currentTask]
+                    print(f"PREDICTION VALUE: f{prediction}")
+                    print(f"TRUTH VALUE: f{truth}")
+                    # collapse KE scores
+                    if isinstance(truth, dict):
+                        for ke, val in truth.items():
+                            if np.isnan(val): 
+                                continue
+                            if ke not in ke_truths:
+                                ke_truths[ke] = []
+                                ke_preds[ke] = []
+                            ke_truths[ke].append(val)
+                            ke_preds[ke].append(float(prediction.iloc[0]))
+
+                    else:
+                        # fallback if no KE structure
+                        ke_truths.setdefault("global", []).append(float(truth))
+                        ke_preds.setdefault("global", []).append(float(prediction.iloc[0]))
+
+                    self.step()
+
+            # ---- Compute per-KE AUCs ----
+            ke_aucs = {}
+            for ke in ke_truths:
+                y_true = np.array(ke_truths[ke])
+                y_true_binary = (y_true >= 0.5).astype(int)
+                y_pred = np.array(ke_preds[ke])
+
+                # Check both classes exist
+                if len(set(np.round(y_true))) > 1:
+                    try:
+                        auc = roc_auc_score(y_true, y_pred)
+                    except ValueError:
+                        auc = np.nan
+                else:
+                    auc = np.nan
+
+                ke_aucs[ke] = auc
+
+            # Average across all KEs (ignoring NaNs)
+            mean_auc = np.nanmean(list(ke_aucs.values()))
+            print(f"→ {name}: mean AUC = {mean_auc:.3f}")
+
+            results.append({
+                "model": name,
+                "mean_auc": mean_auc,
+                "per_ke_auc": ke_aucs
+            })
+
+        return pd.DataFrame(results)
 
 # the testModel just gives out predictions of one for every task provided
 class identityModel:
