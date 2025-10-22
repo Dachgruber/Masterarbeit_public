@@ -369,19 +369,19 @@ Für eine Vorhersage zu einer Aufgabe $A_{neu}$ werden nun alle \textit{KEs} die
 Die nun entgültige Vohersage kombiniert diesen KE-spezifischen Wert mit der strukurellen Jaccard-Prognose des Basismodells. Damit entsteht ein hybrides Modell: Einerseits wird die Ähnlichkeit zwischen zwei Aufgaben berücksichtigt, anderseits erfolgt ein Nachvollziehen der individuellen Lerntrajektorie auf der Ebene der einzelnen \textit{Knowledge Elements}. Damit verbindet dieses erweiterte modell die Stärken beider Ansätze.
 
 \subsection*{Baysien Knowledge Tracing}
-Das BKT-Modell wurden mithilfe externer Python-Bibliotheken implementiert und als Klassifikator eingesetzt: Eine gelöste Aufgabe wurde in ,,erfolgreich (Score $<=1$)`` und ,,nicht-erfolgreich (Score $ = 0$)`` eingeteilt. Enrsprechend wurde das Modell beauftragt, Prognosen zu zur Klassenzugehörigkeit zukünftiger Aufgabenlösungen anstelle konkreter Score-Werte zu generieren. Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
+Das BKT-Modell wurden mithilfe externer Python-Bibliotheken implementiert und als Klassifikator eingesetzt: Eine gelöste Aufgabe wurde in ,,erfolgreich (Score $<=1$)`` und ,,nicht-erfolgreich (Score $ = 0$)`` eingeteilt. Entsprechend wurde das Modell beauftragt, Prognosen zu zur Klassenzugehörigkeit zukünftiger Aufgabenlösungen anstelle konkreter Score-Werte zu generieren. Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
 
 Das BKT-Modell wurde mithilfe der \textit{pyBKT}-Bibliothek von \textcite{Badrinath.2021} implementiert. Diese Implementierung besitzt zwei wesentliche Vorteile gegenüber anderen Implementationen: Effizienzverbesserung und Erweiterung durch unterschiedliche BKT-Varianten. Die Authoren beschreiben eine 4-fache Geschwindigkeitsverbesserung gegenüber dem Vorläufer ,,xBKT`` von %http://ml4ed.cc/attachments/XuY.pdf
 und sogar bis zu 30.000-fach gegenüber der häufig genutzten Standard-Implementation ,,Bayes Net Toolbox`` für MATLAB. %https://scispace.com/papers/the-bayes-net-toolbox-for-matlab-3839yjxjt1
 Desweiteren werden unterschiedliche Weiterentwicklungen und Abwandlungen des originalen Basismodells nach \textcite{Corbett.1995} zur Verfügung gestellt, unter Anderem:  KT-IDEM \parencite{Pardos.2011}, KT-PPS (Prior Per Student) \parencite{Pardos.2010},Item Order Effect \parencite{Pardos.2009} %https://people.csail.mit.edu/zp/papers/pardos_heffernan_JEDM2010.pdf 
 and Item Learning Effect \parencite{Pardos.2013,Pardos.2009b} %https://people.csail.mit.edu/zp/papers/BLA-camera-AIED09.pdf
 Besonderer Fokus soll hier auf die Variante BKT+Forget \parencite{Khajah.2016} %https://arxiv.org/abs/1604.02416 
-gelegt werden, da sie als besonders vielversprechende Erweiterung mit Performanz annähernd DKT vorgestellt wird.
-
-%Ja welche Version ist es nun?
+gelegt werden, da sie als besonders vielversprechende Erweiterung mit Performanz annähernd DKT vorgestellt wird. % ausführen
 
 Es folgte das Erstellen eines Mappings, welches die genutzten Spaltennamen des Datensatzes mit den erwarteten Standard-Bezeichnern verknüpft. Das Modell wird nun mit dem vollständigen Datensatz mittels einer 3-faltige Kreuzvalidierung trainiert. Hierfür werden Abschnitte des Datensatzes als Testdaten aus dem Training herausgehalten, und nach erfolgtem Training zur Validierung der Performance des Modells genutzt. Die Metriken ,,RSME``, ,,Genauigkeit`` und ,,AUC`` werden folglich ausgegeben. % Hier definitiv Crossvalidation nochmal erklären.
 
+\subsection{Deep Knowledge Tracing}
+% Hier folgt eine Beschreibung der genutzten Bibliothek, warum sie genutzt wurde, für das Vorbereitungsskript und den entsprechenden Beschreibungen, --> am Desktop
 
 \chapter{Ergebnisse}
 \section{Vergleich der Jaccard-Modelle}
@@ -473,7 +473,7 @@ Als letzter Hyperparameter wurde sich der Einfluss der Fehlerfunktion auf das Ge
 	\label{fig:fehlerfunktionen}
 	\end{figure}
 
-Abbildung \ref{fig:fehlerfunktionen} zeigt eine Übersicht über die Verläufe der genutzten Funktionen. Die wichtigen Unterschiede liegen in den Charakteristiken in niedrigen und hohen Werten für $d$: Werte von $d<0.2$ lassen sich interpretieren als Vohersagen, die fast aber nicht vollständig richtig getroffen wurden. Der \textit{Mean-Squared-Error} (MSE) gewichtet kleine Abweichungen hier weniger stark als die lineare Funktion, indem er Scores nahe $1.0$ vergebiebt. Anders gesagt ist der Unterschied zwischen $MSE(0.0)$ und $MSE(0.2)$ deutlich geringer als $Linear(0.0)$ und $Linear(0.2)$. Die exponentielle Funktion ,,bestraft`` kleine Fehler stärker. Für hohe Werte $d>0.8$ dreht sich der Effekt um: Hier fallen beim MSE kleine Abweichungen stärker ins Gewicht, während die Exponentialfunktion für sämtliche Werte einen Score nahe $0$ ausgibt. \\
+Abbildung \ref{fig:fehlerfunktionen} zeigt eine Übersicht über die Verläufe der genutzten Funktionen. Die wichtigen Unterschiede liegen in den Charakteristiken in niedrigen und hohen Werten für $d$: Werte von $d<0.2$ lassen sich interpretieren als Vohersagen, die fast aber nicht vollständig richtig getroffen wurden. Der \textit{Mean-Squared-Error} (MSE) gewichtet kleine Abweichungen hier weniger stark als die lineare Funktion, indem er Scores nahe $1.0$ vergibt. Anders gesagt ist der Unterschied zwischen $MSE(0.0)$ und $MSE(0.2)$ deutlich geringer als $Linear(0.0)$ und $Linear(0.2)$. Die exponentielle Funktion ,,bestraft`` kleine Fehler stärker. Für hohe Werte $d>0.8$ dreht sich der Effekt um: Hier fallen beim MSE kleine Abweichungen stärker ins Gewicht, während die Exponentialfunktion für sämtliche Werte einen Score nahe $0$ ausgibt. \\
 Die Gaussche Fehlerfunktion sowie die Sigmoid-Funktion kombinieren beide Eigenschaften:: Hier werden sowohl im oberen als auch im unteren Bereich kleine Abweichungen weniger stark gewichtet. Der Wendepunkt liegt hier nahe des Mittelpunktes bei $d = 0.5$ bzw. $d = 0.3$. Der Extremfall dieser Kombination ist die Stufenfunktion ACC, die die Klassifikation in ,,richtig`` und ,,nicht-richtig`` darstellt.
 
 \begin{figure}[H]
@@ -485,7 +485,7 @@ Die Gaussche Fehlerfunktion sowie die Sigmoid-Funktion kombinieren beide Eigensc
 	\label{fig:fehler_vergleich}
 	\end{figure}
 	
-Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigkeitskurven. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert.
+Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigkeitskurven. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert. %hier noch mehr Auswertung
 
 
 \section{der Schritt zum Knowledge-Tracing/andere Modelle} 
@@ -495,6 +495,7 @@ Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigke
 
 \chapter{Diskussion}
 Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen? 
+
 \chapter{Konklusion und Aussicht}
 Zusammenfassung und Heranführen von Ansätzen, wie die Modellierung verbessert werden kann. Hier Zukunftsvisionen von DKT aufgreifen.
 \chapter{Anhang}
