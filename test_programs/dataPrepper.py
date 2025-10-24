@@ -10,6 +10,24 @@ class DataPrepper:
 
     def countOccurences(self):
         print(self.df['sid'].nunique())
+    
+    def countKEOccurences(self):
+        task_counts = (
+            self.df.groupby("KEs")["new_task_id"]
+            .nunique()
+            # .sort_values(ascending=False)
+        )
+
+        # Count non-missing KE values
+        ke_counts = (
+            self.df["KEs"]
+            # .dropna()                        # remove NaN entries
+            # .loc[df["KEs"].str.strip() != ""]  # remove empty strings if present
+            .value_counts()                  # count each KE
+        )
+
+        print(ke_counts)
+
 
     # group the table by the task_ids and collect every entry in column of interest in a set
     def group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
@@ -61,30 +79,30 @@ if __name__ == "__main__":
     # prep2 = DataPrepper('Masterarbeit/data/student_lps.csv')
     df = prep1.df
     # total number of unique students
-    total_sids = df["sid"].nunique()
+    # total_sids = df["sid"].nunique()
 
     # count unique sids per task_id
-    sid_counts = df.groupby("task_id")["sid"].nunique().reset_index(name="num_sids")
+    # sid_counts = df.groupby("task_id")["sid"].nunique().reset_index(name="num_sids")
 
     # add percentage (between 0.0 and 1.0)
-    sid_counts["percentage"] = sid_counts["num_sids"] / total_sids
+    # sid_counts["percentage"] = sid_counts["num_sids"] / total_sids
 
     # build mapping dataframe
-    task_list = df[["task_id", "new_task_id"]].drop_duplicates()
+    # task_list = df[["task_id", "new_task_id"]].drop_duplicates()
 
     # assign 0-based task index
-    task_list["task_index"] = range(len(task_list))
+    # task_list["task_index"] = range(len(task_list))
 
     # merge with sid counts + percentage
-    task_list = task_list.merge(sid_counts, on="task_id")
+    # task_list = task_list.merge(sid_counts, on="task_id")
 
     # sort by new_task_id
-    task_list = task_list.sort_values("new_task_id")
+    # task_list = task_list.sort_values("new_task_id")
 
     # save to csv
-    task_list.to_csv("task_mapping.csv", index=False)
+    # task_list.to_csv("task_mapping.csv", index=False)
 
-    # prep1.countOccurences()
+    prep1.countKEOccurences()
     # # pdf = prep1.get_jaccards('KEs')
     # pdf = prep1.get_scores('Score')
     # pdf = prep1.get_wide_scores()
