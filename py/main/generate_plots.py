@@ -5,6 +5,7 @@ import model_test
 import models
 import utils
 import random
+import ast
 
 def generateBucketMethodMatrix():
     PATH = 'Masterarbeit/data/student_kes.csv'
@@ -201,6 +202,43 @@ def generateSolvingCurve():
     plt.tight_layout()
     plt.show()
 
+def generateAUCsBaseline():
+
+    PATH = 'Masterarbeit/data/student_kes.csv'
+    prepper = utils.DataPrepper(PATH)
+    pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
+    lenOfDataset = len(pdf.columns)
+
+    mdl1 = model_test.identityModel(lenOfDataset)
+
+    mdl2 = model_test.diceThrow(lenOfDataset)
+
+    mdl3 = model_test.coinFlip(lenOfDataset)
+
+
+    bucket = "all"
+    method = "mse"
+    methodArgs = { # these values are determined by eye to get some example shaped curves
+        "exp": {"scale": 0.25},
+        "linear": {"max_diff": 1},
+        "gauss": {"sigma": 0.33},
+        "norm_mae": {"scale": 1.0}
+    }
+
+    # Create a new simulation with the current params
+    sim = model_test.TestSimulation(pdf, bucket=bucket, method=method, methodArgs=methodArgs.get(method, {}))
+
+    # Evaluate the 3 models
+    results = sim.evaluateModelAUC([
+        ('IdentityModel (0)', mdl2),
+        ('W6', mdl3),
+        ('CoinFlip', mdl1)
+    ], numOfTestStudents=10)
+
+    print(f"THE RESULTS ARE IN! {results}")
+
+    results.to_csv('Ergebnisse_Baseline.csv')
+
 def generateAUCs():
     PATH = 'Masterarbeit/data/student_kes.csv'
 
@@ -237,7 +275,125 @@ def generateAUCs():
         ('einfaches Jaccard Modell', mdl1)
     ], numOfTestStudents=10)
 
-generateAUCs()
+    print(f"THE RESULTS ARE IN! {results}")
+
+    results.to_csv('Ergebnisse_Jaccard.csv')
+
+def generateAUCComparison():
+    jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
+    # parse the strings into dicts
+    jaccard_kt = ast.literal_eval(jaccard[0]) # god forgive the cursed order inside the jaccard csv
+    jaccard_kombi = ast.literal_eval(jaccard[1])
+    jaccard_basic = ast.literal_eval(jaccard[2])
+    dkt = {
+        "Chemische Energie": 0.62815,
+        "Energieversorgung (Gesellschaft)": 0.56142,
+        "Elektrische Energie": 0.58552,
+        "Thermische Energie": 0.54051,
+        "Umwandlung": 0.63222,
+        "Strahlungsenergie": 0.53718,
+        "Umwandlung (Wirkungsgrad)": 0.71713,
+        "Kinetische Energie": 0.53995,
+        "Energieversorgung (Oekologie)": 0.62418
+    }
+
+    dkt_forget = {
+        "Chemische Energie": 0.62786,
+        "Energieversorgung (Gesellschaft)": 0.59138,
+        "Elektrische Energie": 0.58536,
+        "Thermische Energie": 0.54113,
+        "Umwandlung": 0.63209,
+        "Strahlungsenergie": 0.53660,
+        "Umwandlung (Wirkungsgrad)": 0.71399,
+        "Kinetische Energie": 0.54046,
+        "Energieversorgung (Oekologie)": 0.62086
+    }
+
+    # Ordered keys
+    keys = list(dkt_forget.keys())
+
+    # Values in proper order
+    bkt_vals = [dkt[k] for k in keys]
+    bkt_forget_vals = [dkt_forget[k] for k in keys]
+    jaccard_basic_vals = [jaccard_basic[k] for k in keys] 
+    jaccard_kt_vals = [jaccard_kt[k] for k in keys]
+    jaccard_kombi_vals = [jaccard_kombi[k] for k in keys]
+
+    # Plot
+    x = range(len(keys))
+    width = 0.8 / 5
+
+    plt.figure(figsize=(12, 6))
+    plt.bar([i - 2 * width for i in x], bkt_vals, width, label="BKT")
+    plt.bar([i -  width for i in x], bkt_forget_vals, width, label="BKT+forget")
+    plt.bar(x, jaccard_basic_vals, width, label="Jaccard (basis)")
+    plt.bar([i + width for i in x], jaccard_kt_vals, width, label="Jaccard (KT)")
+    plt.bar([i + 2 * width for i in x], jaccard_kombi_vals, width, label="Jaccard (Kombi)")
+
+    plt.xticks(x, keys, rotation=90)
+    plt.title("Vergleich der AUC-Werte pro Knowledge Element")
+    plt.legend()
+    plt.tight_layout()
+    plt.show()
+
+def generateAUCBaselineComparison():
+    # load the baselines
+    baselines = pd.read_csv('Ergebnisse_Baseline.csv')['per_ke_auc']
+    # load only one jaccard
+    jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
+    # parse the strings into dicts
+    jaccard_basic = ast.literal_eval(jaccard[2]) # god forgive the cursed order inside the jaccard csv
+    identity = ast.literal_eval(baselines[0]) 
+    dice = ast.literal_eval(baselines[1]) 
+    coinflip = ast.literal_eval(baselines[2]) 
+
+
+    dkt = {
+        "Chemische Energie": 0.62815,
+        "Energieversorgung (Gesellschaft)": 0.56142,
+        "Elektrische Energie": 0.58552,
+        "Thermische Energie": 0.54051,
+        "Umwandlung": 0.63222,
+        "Strahlungsenergie": 0.53718,
+        "Umwandlung (Wirkungsgrad)": 0.71713,
+        "Kinetische Energie": 0.53995,
+        "Energieversorgung (Oekologie)": 0.62418
+    }
+
+
+    # Ordered keys
+    keys = list(dkt.keys())
+
+    # Values in proper order
+    bkt_vals = [dkt[k] for k in keys]
+    jaccard_basic_vals = [jaccard_basic[k] for k in keys] 
+    identity_vals = [identity[k] for k in keys] 
+    dice_vals = [dice[k] for k in keys] 
+    coinflip_vals = [coinflip[k] for k in keys] 
+    
+
+    # Plot
+    x = range(len(keys))
+    width = 0.8 / 5
+
+    plt.figure(figsize=(12, 6))
+    plt.bar([i - 2 * width for i in x], bkt_vals, width, label="BKT")
+    plt.bar([i -  width for i in x], jaccard_basic_vals, width, label="Jaccard (basis)")
+    plt.bar(x, identity_vals, width, label="Identity-Modell")
+    plt.bar([i + width for i in x], dice_vals, width, label="DiceThrow (W6)")
+    plt.bar([i + 2 * width for i in x], coinflip_vals, width, label="CoinFlip (W2)")
+
+    plt.xticks(x, keys, rotation=90)
+    plt.title("Vergleich der AUC-Werte pro Knowledge Element mit den Baseline-Modellen")
+    plt.legend()
+    plt.tight_layout()
+    plt.show()
+
+
+# generateAUCs()
+# generateAUCsBaseline()
+generateAUCBaselineComparison()
+# generateAUCComparison()
 # generateErrorFunctionPlot()
 # generateBucketMethodMatrix()
 

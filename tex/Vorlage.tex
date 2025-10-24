@@ -364,12 +364,16 @@ Für jedes \textit{KE} werden drei Größen während der Simulation fortlaufend 
 \end{enumerate} 
 
 
-Für eine Vorhersage zu einer Aufgabe $A_{neu}$ werden nun alle \textit{KEs} dieser Aufgabe untersucht. Für jedes \textit{KE} wird der \textit{mastery}-Faktor mit dem \textit{confidence}-Wert gewichtet. Mit steigender \textit{confidence} gewinnt der individuelle \textit{mastery}-Wert an Einfluss, während bei dünner Datenlage (z.B. zu Beginn der Unterrichtseinheit) stärker ein neutraler Baseline-Wert (0.5, ,,Coinflip-Baseline``) herangezogen wird. Durch Mittelung über alle KEs von $A_{neu}$ ergibt sich ein einzelner Prognosewert.
+Für eine Vorhersage zu einer Aufgabe $A_{neu}$ werden nun alle \textit{KEs} dieser Aufgabe untersucht. Für jedes \textit{KE} wird der \textit{mastery}-Faktor mit dem \textit{confidence}-Wert gewichtet. Mit steigender \textit{confidence} gewinnt der individuelle \textit{mastery}-Wert an Einfluss, während bei dünner Datenlage (z.B. zu Beginn der Unterrichtseinheit) stärker ein neutraler Baseline-Wert (0.5, ,,Coinflip-Baseline``, % Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.) 
+herangezogen wird. Durch Mittelung über alle KEs von $A_{neu}$ ergibt sich ein einzelner Prognosewert. % 
 
 Die nun entgültige Vohersage kombiniert diesen KE-spezifischen Wert mit der strukurellen Jaccard-Prognose des Basismodells. Damit entsteht ein hybrides Modell: Einerseits wird die Ähnlichkeit zwischen zwei Aufgaben berücksichtigt, anderseits erfolgt ein Nachvollziehen der individuellen Lerntrajektorie auf der Ebene der einzelnen \textit{Knowledge Elements}. Damit verbindet dieses erweiterte modell die Stärken beider Ansätze.
 
 \subsection*{Baysien Knowledge Tracing}
-Das BKT-Modell wurden mithilfe externer Python-Bibliotheken implementiert und als Klassifikator eingesetzt: Eine gelöste Aufgabe wurde in ,,erfolgreich (Score $<=1$)`` und ,,nicht-erfolgreich (Score $ = 0$)`` eingeteilt. Entsprechend wurde das Modell beauftragt, Prognosen zu zur Klassenzugehörigkeit zukünftiger Aufgabenlösungen anstelle konkreter Score-Werte zu generieren. Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
+
+Um die Jaccard-Modelle mit etablierten Methoden aus der Literatur zu vergleichen, wurde zunächst eine neue Berechnungsmetrik eingeführt: die ROC-Kurve. Eine ROC-Kurve zeigt das Performanz-Verhalten eines binären Klassifikators bei der Prognose von Klassenzugehörigkeit an. Wird die Fläche unter dieser ROC-Kurve (\textit{Area-Under-the-Curve, AUC}) berechnet, kann eine einzelne Metrik zum Vergleich unterschiedlicher Modelle genutzt werden. Ein Wert von $AUC = 0.5$ gilt dabei als neutraler Basiswert zur Interpretation, da ein zufälliger Klassifikator eine diagnonale mit $AUC = 0.5$ erzeugen würde (,,Coinflip-Baseline``, % Goodfellow, I., Bengio, Y., & Courville, A. (2016). Deep Learning. MIT Press.
+Dieser Wert hat sich in der Forschung als simple Vergleichszahl für generelle Performanz bei Vorhersagemodellen etabliert % cite needed.
+Hierfür wurde der Datensatz mit einer neuen Spalte erweitert: Jedes \textit{Knowledge Element} erhielt ein neues Label: ,,bestanden`` für einen erreichten Score $ > 0$, ,,nicht bestanden`` für Score $ = 0$. Diese Einteilung wurde gewählt, um die Größen der Klassen ,,bestanden`` und ,,nicht-bestanden`` einigermaßen auszubalancieren. Ein Modell soll nun die Wahrscheinlichkeit generieren, dass der Lernende das nächste Knowledge Element erfolgreich zeigt (,,bestanden``, Score $> 0$). Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
 
 Das BKT-Modell wurde mithilfe der \textit{pyBKT}-Bibliothek von \textcite{Badrinath.2021} implementiert. Diese Implementierung besitzt zwei wesentliche Vorteile gegenüber anderen Implementationen: Effizienzverbesserung und Erweiterung durch unterschiedliche BKT-Varianten. Die Authoren beschreiben eine 4-fache Geschwindigkeitsverbesserung gegenüber dem Vorläufer ,,xBKT`` von %http://ml4ed.cc/attachments/XuY.pdf
 und sogar bis zu 30.000-fach gegenüber der häufig genutzten Standard-Implementation ,,Bayes Net Toolbox`` für MATLAB. %https://scispace.com/papers/the-bayes-net-toolbox-for-matlab-3839yjxjt1
@@ -488,13 +492,88 @@ Die Gaussche Fehlerfunktion sowie die Sigmoid-Funktion kombinieren beide Eigensc
 Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an geglätteten Genauigkeitskurven. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert. %hier noch mehr Auswertung
 
 
-\section{der Schritt zum Knowledge-Tracing/andere Modelle} 
+\section{Vergleich mit Literatur-Modellen}
+Zur besseren Einordnung wurden nun unterschiedliche Modelle aus der Literatur getestet und mit dem Modell verglichen. Tabelle \ref{tab:auc_values} zeigt eine Auflistung der resultierenden AUC-Werte der getesteten Modelle.
+\begin{table}[H]
+	\begin{tabularx}{\textwidth}{cc}
+		Modell & AUC (gesamt) \\
+		Jaccard (Basis) & 0.656 \\
+		Jaccard (KT) & 0.629 \\
+		Jaccard (Kombi) & 0.623 \\
+		BKT (vanilla) & 0.596 \\
+		BKT+forget & 0.599 \\
+		DKT & 0.861 \\
+		
+	\end{tabularx}
+	\caption{ Übersicht über die gemittelten AUC-Werte verschiedener Modelle.}
+	\label{tab:auc_values}
+\end{table} 
+
+Es fällt zunächst auf, dass die BKT-Modelle schlecht abschneiden. Dies ist im Vergleich zu Literaturwerten jedoch zu erwarten: \textcite{Piech.2015} erzielten AUC-Werte von 0.54-0.67 auf großen Vergleichsdatensätzen wie Khan Academy Data und dem Assistment Benchmark Datenset.  % https://link.springer.com/article/10.1007/s11257-009-9063-7, https://sciety.org/articles/activity/10.35542/osf.io/5zwv3
+Die Jaccard-Modelle erzielten eine leicht bessere Performanz, wobei auch hier untereinander keine Differenzierung zu erkennen ist.  %hier D-long-test?
+Das DKT-Modell stellt sich eindeutig als überlegendes Modell heraus (AUC = 0.861). Auch dieser Wert ist in derselben Größenordnung wie die errechneten Werte von \textcite{Piech.2015}.\\
+
+Interessant wird es, wenn diese AUC-Werte differenzierter betrachtet werden. Abbildung \ref{fig:auc_vergleich_perKe} zeigt eine Gegenüberstellung der von den Jaccard- und BKT-Modellen erreichten AUC-Werte, aufgeschlüsselt nach den einzelnen \textit{Knowledge Elements}. Während die Jaccard-Modelle in den meisten \textit{KEs} eine leicht bessere Performanz zeigen, dreht sich der Effekt bei den Werten ,,Umwandlung`` und ,,Energieversorgung`` um. \\
+Vergleicht man diese Grafik mit der Datenmenge, der den Modellen zur Verfügungs steht, so fallen einige Zusammenhänge auf. Tabelle \ref{tab:datenmenge} zeigt, wie häufig Aufgaben ein einzelnes \textit{KE} fordern bzw. wie viele Schülerlösungen im Datensatz pro \textit{KE} vorhanden sind. Es zeigt sich, dass in wenig stark vertretenen \textit{KEs} (,,Kinetische Energie``, ,,thermische Energie``) die BKT-Modelle tendenziell schlechter Abschneiden (AUC nahe 0.5). Einzelne \textit{KEs} bieten hier Ausnahmen (,,Energieversorgung(Oekologie)``, ,,Elektrische Energie``), sodass man hier nicht von einer echten Korrelation sprechen kann. 
+
+Es lässt sich schlussfolgern, dass eine deutlich komplexere Abhängigkeit zur Modellperformanz in versteckten Variablen steckt. %hier fehlt noch das DKT - kann das auch per KE AUCs auswerfen?
+
+% Ggf interessant, die Jaccard-Modelle nochmals auf dem Assistment-Datensatz laufen zu lassen.
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_vergleich_perKe.png}
+				
+				\captionsetup{format=plain}
+				\caption{Übersicht über AUC-Werte, aufgeschlüsselt nach den \textit{Knowledge Elements}.}	
+			\label{fig:auc_vergleich_perKe}
+	
+\end{figure} 
+
+\begin{table}[H]
+	\begin{tabularx}{\textwidth}{p{6cm}p{4cm}p{4cm}}
+		Name des \textit{KE} & Anzahl der Aufgaben, die KE beinhalten & Anzahl der abgegebenen Schülerlösungen \\
+		Elektrische Energie      & 39 &           2912 \\
+		Umwandlung                   & 32 &       1865 \\
+		Strahlungsenergie            & 23 &       1434 \\
+		Umwandlung (Wirkungsgrad)    & 21 &       1154 \\
+		Chemische Energie            & 13 &       1046 \\
+		Energieversorgung (Gesellschaft)  & 22 &   1044 \\
+		Thermische Energie                & 21 &   944 \\
+		Kinetische Energie                & 19 &   885 \\
+		Energieversorgung (Oekologie)     & 12 &   491 \\
+		
+	\end{tabularx}
+	\caption{Datenmenge pro \textit{Knowledge Element}, welche den Modellen zur Verfügung steht. Es wurden sowohl die Aufgaben gezählt, die as \textit{KE} fordern, als auch die ,,echte`` Anzahl an abgegebenen Schülerlösungen pro \textit{KE}. }
+	\label{tab:datenmenge}
+\end{table}
 
 
-- Tabellen vom BKT und DKT anführen, Mit Jaccard Vergleichen,Identitätsmodell, Baselinemodell, Coinflip etc.
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_baseline_perKe.png}
+				
+				\captionsetup{format=plain}
+				\caption{Vergleich über KE-AUC-Werte mit Baseline-Modellen.}	
+			\label{fig:auc_baseline_perKe}
+	
+\end{figure} 
+
+Vergleicht man die Modelle wie in Abbildung \ref{fig:auc_baseline_perKe} mit drei ausgewählten Baseline-Modellen, so zeigt sich ein erfreuliches Bild. Sowohl das Jaccard-Modell als auch das BKT-Modell zeigt eine deutlich bessere Performance als ein Münzwurf (,,Coinflip``) oder eine kontinuierliche Zufallsverteilung (,,DiceThrow``). In einzelnen \textit{Knowledge Elements} zeigt das ,,Identity-Modell``, welches auf der Annahme basiert, jedes Knowledge Element würde nicht gezeigt werden, eine deutlich bessere Performanz. Dies zeigt eine gewisse Inbalance im Datenset: Werden für diese Knowledge Elements proportional viele Scores $=0$ codiert (z.B. aufgrund vieler fehlender Aufgabenlösungen oder geringer Datenmenge), so verzerrz diese INbalance den Datensatz und präferiert einen ,,naiven`` Ansatz über komplexere Modelle. 
 
 \chapter{Diskussion}
-Was ist der Vorteil vom "naiven" Ansatz mit dem Jaccard-Index? Wo liegen die Grenzen? Warum könnte das DKT hier besser performen? 
+
+Das Ziel dieser Arbeit war es, einen neuen Ansatz zum Knowledge Tracing zu entwickeln und auf die Eignung als Vorhersagemodell zu testen. Die Analyse der Performanz unter Berücksichtigung unterschiedlichster Einflussfaktoren zeigt keinen eindeutigen Gewinner, sodass eine differenzierte Betrachtung der Ergebnisse naheliegt.\\
+
+Der Basis-Ansatz des Jaccard-Modells ist im Kern ein mathematisch einfacher Einsatz, der einzig mit dem Jaccard-Index Vorhersagen erzeugt. Trotz dieser Naivität zeigt Abbildung \ref{fig:smooth_dreiModelle}, wie ein solches Modell dennoch vielversprechende Ergebnisse liefern kann. Außerdem ist zu sehen, dass eine Ergänzung um einen \textit{Knowledge Tracing}-Faktor und damit einer Erhöhung der Komplexität teilweise Verbesserungen, teilweise auch Verschlechterungen provoziert werden können. Dabei zeigen alle Jaccard-Modelle gewisse Vorzüge gegenüber den komplexeren Modellen aus der Literatur. Auf dem vorliegenden Datensatz zeigte es eine leicht bessere Performanz als die Modellierung nach dem \textit{Baysian Knowledge Tracing}, obwohl das BKT Werte ähnlich der Literaturangaben erzeugt (vgl. Abbildung \ref{tab:auc_values}).
+
+Es liegt nun die Frage nahe, wie viel \textit{Knowledge Tracing} optimale Performance hervorbringt und ob die Addition einer solchen Komponente kontextabhängig ist. \\
+
+Wird die Qualität der Vorhersage differenzierter betrachtet, so fällt auf, dass die Jaccard-Modelle grundsätzlich kleine Abweichungen in ihrer Prognose generieren. Werden solche kleinen Fehler weniger stark gewichtet als größere Abweichungen, so zeigt sich eine insgesamt vielversprechende Genauigkeit von ca 80\% (vgl. Abbildung \ref{fig:fehler_vergleich}). Wird über die Fehlerfunktion eine Bewertung erstellt, die möglichst perfekte Prognosen erzwingt (indem sie kleine Fehler besonders stark bewertet), so fällt die Genauigkeit auf bis zu 10\%. Je nach Anwendungskontext können die gezeigten Jaccard-Modelle also durchaus verwertbare Prognosen liefern.\\
+
+Ein Vergleich mit der Bearbeitungsquote in Abbildung \ref{fig:bearbeitungsquote} zeigt, dass geringe und vor allem inkonsistente Bearbeitungsquoten schlechte Voraussetzungen für das Jaccard-Modell darstellen können. Dies zeigt auch Abbildung \ref{fig:buckets_ohne_complete_dreiModelle} - je weniger Aufgaben ein Lernender bearbeitet, desdo schlechter können sich die Modelle an die Perfomanz des Lernenden anpassen. Dieser Effekt ist besonders stark für das Jaccard-Modell mit \textit{KT}-Erweiterung zu verzeichnen, da dieses Modell eine deutlich individualisierte und differenzierte Prognose generiert. Hier sollte erwähnt werden, dass ein gewisser Latenz-Effekt berücksichtigt werden muss: Eine hohe Bearbeitungsquote in der Mitte der Unterrichtseinheit kann sowohl direkte Auswirkung auf die Modellperformanz haben (hohe Datenmenge, um Prognosen zu bewerten) als auch verzögerte Auswirkungen bedeuten (hohe Datenmengen, um spätere Prognosen zu verbessern).\\
+
+Abschließend zeigt sich, dass eine Modellierung nach dem \textit{Deep Knowledge Tracing} eine konsistent hohe Performanz auf den vorliegenden Daten gezeigt hat. Diese Erkenntnis fällt mit den anderen Erkenntnissen zusammen: Aufgrund der Möglichkeit, auch versteckte Zusammenhänge in den Daten zu erlernen und für die Modellierung zu berücksichtigen, erweitert ein DKT-Modell seinen Analysehorizont über die einfachen \textit{Knowledge Elements} hinaus. So könnte der Aufgabenzeitpunkt, die Reihenfolge der Aufgaben, die Anzahl etc. wesentliche Beeinflussfaktoren darstellen. Diese Erkenntnis legt es nahe, den Jaccard-Index-Ansatz von den reinen Knowledge-Elements hinaus auf andere Einflussfaktoren zu erweitern und ein umfassenderes Modell zu entwickeln.
 
 \chapter{Konklusion und Aussicht}
 Zusammenfassung und Heranführen von Ansätzen, wie die Modellierung verbessert werden kann. Hier Zukunftsvisionen von DKT aufgreifen.

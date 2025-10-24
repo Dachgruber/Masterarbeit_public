@@ -11,9 +11,9 @@ import matplotlib.pyplot as plt
 import seaborn as sns
 
 import time
-import torch
-import torch.nn as nn
-from torch.utils.data import DataLoader, TensorDataset
+# import torch
+# import torch.nn as nn
+# from torch.utils.data import DataLoader, TensorDataset
 from sklearn.metrics import r2_score
 from sklearn.preprocessing import StandardScaler
 
