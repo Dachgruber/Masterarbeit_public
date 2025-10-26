@@ -22,11 +22,33 @@ from pyBKT.models import Model as bktModel
 takes a path and performs necessary steps to load the data in the needed format
 '''
 class DataPrepper:      
-    def __init__(self, path: str = None):
+    def __init__(self, path: str = None, assistment = False):
         if path is None: 
             raise ValueError("No Path is given to the Prepper!")
         self.PATH = path 
-        self.df = pd.read_csv(self.PATH).fillna(0) # fill the nan-values with 0s (equal to "KE not shown") to streamline the analysis
+        if assistment:
+            print("--------------ASSISTMENT DATASET DETECTED-------------")
+            self.df = pd.read_csv(self.PATH,encoding='mbcs').fillna(0)
+            self.prepareAssistment()
+        else:
+            self.df = pd.read_csv(self.PATH).fillna(0) # fill the nan-values with 0s (equal to "KE not shown") to streamline the analysis
+
+    # prepares the dataset from the ASSISTment program to use our naming convention
+    def prepareAssistment(self):
+        # rename the columns we actually need for the Jaccard Models
+        self.df = self.df.rename(columns={
+            'user_id': 'sid',
+            'problem_id': 'task_id',
+            'skill_name': 'KEs',
+            'correct': 'Score'
+        })
+        # only select these to greatly reduce memory usage
+        self.df = self.df[['sid','task_id','KEs','Score']].sample(n=1000, random_state=42) # temporaly select only 100
+        
+        self.df['new_task_id'] = pd.factorize(self.df["task_id"])[0] + 1 # this is extremly scuffed, but it works
+        self.df = self.df.reset_index(drop=True)
+
+        print(self.df.head(5))
 
     # group the table by the task_ids and collect every entry in column of interest in a set
     def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
@@ -392,14 +414,18 @@ main program. Loads in the data, performs all necessary steps on it and outputs 
 '''
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
-    dp = DataPrepper(PATH)
-    df = dp.get_scores('Score')
+    PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
+    dp = DataPrepper(PATH_ASSISTMENT, assistment = True)
+    dp.prepareAssistment()
+
+    # dp = DataPrepper(PATH)
+    # df = dp.get_scores('Score')
     # stat = StatisticHelper(df)
-    #df = dp.get_jaccards('KEs')
-    #stat.describeWideDf()
-    #mapping = dp.task2KEs()
+    df = dp.get_jaccards('KEs')
+    # stat.describeWideDf()
+    # mapping = dp.task2KEs()
+    print(df.head(10))
+    # print(mapping)
 
-    #print(mapping)
-
-    #print(dp.get_wide_scores_per_KE()['p_ls1_ea1_201_text'])
-    print(dp.get_task2KE_map()['p_ls1_ea1_201_text'])
+    # print(dp.get_wide_scores_per_KE()['p_ls1_ea1_201_text'])
+    # print(dp.get_task2KE_map()['p_ls1_ea1_201_text'])

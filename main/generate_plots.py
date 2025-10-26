@@ -240,20 +240,22 @@ def generateAUCsBaseline():
     results.to_csv('Ergebnisse_Baseline.csv')
 
 def generateAUCs():
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    # PATH = 'Masterarbeit/data/student_kes.csv'
+    PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
 
-    prepper = utils.DataPrepper(PATH)
+    # prepper = utils.DataPrepper(PATH)
+    prepper = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
 
     mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 1)
     mdl1.prep()
 
-    mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
-    mdl2.prep()
+    # mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
+    # mdl2.prep()
 
-    mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
-    mdl3.prep()
+    # mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
+    # mdl3.prep()
 
 
     bucket = "all"
@@ -270,14 +272,14 @@ def generateAUCs():
 
     # Evaluate the 3 models
     results = sim.evaluateModelAUC([
-        ('erweitertes Jaccard Modell', mdl2),
-        ('kombiniertes Modell', mdl3),
+        # ('erweitertes Jaccard Modell', mdl2),
+        # ('kombiniertes Modell', mdl3),
         ('einfaches Jaccard Modell', mdl1)
     ], numOfTestStudents=10)
 
     print(f"THE RESULTS ARE IN! {results}")
 
-    results.to_csv('Ergebnisse_Jaccard.csv')
+    results.to_csv('Ergebnisse_Assistment_Jaccard.csv')
 
 def generateAUCComparison():
     jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
@@ -390,9 +392,9 @@ def generateAUCBaselineComparison():
     plt.show()
 
 
-# generateAUCs()
+generateAUCs()
 # generateAUCsBaseline()
-generateAUCBaselineComparison()
+# generateAUCBaselineComparison()
 # generateAUCComparison()
 # generateErrorFunctionPlot()
 # generateBucketMethodMatrix()
