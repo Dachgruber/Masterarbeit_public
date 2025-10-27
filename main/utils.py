@@ -43,12 +43,18 @@ class DataPrepper:
             'correct': 'Score'
         })
         # only select these to greatly reduce memory usage
-        self.df = self.df[['sid','task_id','KEs','Score']].sample(n=1000, random_state=42) # temporaly select only 100
-        
-        self.df['new_task_id'] = pd.factorize(self.df["task_id"])[0] + 1 # this is extremly scuffed, but it works
+        self.df = self.df[['sid','task_id','KEs','Score']]#.sample(n=1000, random_state=42) # temporaly select only 100
+        self.df['new_task_id'] = pd.factorize(self.df["task_id"])[0] + 1 # this is extremly scuffed, but it works for generating the new_task_id
         self.df = self.df.reset_index(drop=True)
 
-        print(self.df.head(5))
+        # For debug purposes, only select 20 students so that my PC doesnt kill itself
+        # randomly select 20 unique student IDs
+        selected_sids = self.df["sid"].drop_duplicates().sample(n=20, random_state=42)
+        # filter the dataframe to only include these students
+        df_subset = self.df[self.df["sid"].isin(selected_sids)]
+        self.df = df_subset
+
+        print(self.df.head(20))
 
     # group the table by the task_ids and collect every entry in column of interest in a set
     def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
@@ -122,7 +128,7 @@ class DataPrepper:
 
     # for the new simulation: get scores for each KE, not aggregated over the KEs. Puts a dictionary in the KE_Score column
     def get_scores_per_KE(self,column_of_interest) -> pd.DataFrame:
-        print(self.df.head(5))
+        # print(self.df.head(5))
         ids_with_kes = (
             self.df
             .groupby(['sid','task_id','new_task_id'])
@@ -418,10 +424,11 @@ if __name__ == "__main__":
     dp = DataPrepper(PATH_ASSISTMENT, assistment = True)
     dp.prepareAssistment()
 
+    df = dp.df
     # dp = DataPrepper(PATH)
     # df = dp.get_scores('Score')
     # stat = StatisticHelper(df)
-    df = dp.get_jaccards('KEs')
+    #df = dp.get_jaccards('KEs')
     # stat.describeWideDf()
     # mapping = dp.task2KEs()
     print(df.head(10))
