@@ -8,14 +8,18 @@ Visualizes a graph from manual input or CSV-data using pyvis (visjs).
 class Visualizer:
 
     def __init__(self,directed):
-        self.net = Network(directed=directed, height='800px', width='100%', bgcolor='#222222', font_color='white', select_menu=True, filter_menu=True)
+        self.net = Network(directed=directed, height='800px', width='100%', bgcolor='#ffffff', font_color='black', select_menu=True, filter_menu=True)
         self.net.inherit_edge_colors(True)
         self.net.force_atlas_2based(gravity=-300)
         self.layout = None
 
     def _getRandomColour(self,palette = None):
         if palette is None:
-            palette = ['#00c522', '#0b9212', '#ffc700', '#f5ee94', '#b10a0a']
+            palette = [ '#4C78A8',
+                        '#F58518',
+                        '#E45756',
+                        '#72B7B2',
+                        '#54A24B']
         return random.choice(palette)
 
     # adds a new Node to the Network

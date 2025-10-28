@@ -35,4 +35,4 @@ def build_ke_network(thresh: float, inverted: bool, drop_zero: bool):
     vis.showNetwork()
 
 if __name__ == "__main__":
-    build_ke_network(0.6, False, True)
+    build_ke_network(0.7, False, True)
