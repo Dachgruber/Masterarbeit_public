@@ -31,6 +31,7 @@ def generateBucketMethodMatrix():
     buckets = ["cold", "mid", "long"]
     # buckets = ["long"]
     methods = [ "linear", "exp",  "mse", "gauss", "sigmoid", "acc" ]
+    # methods = [ "mse", "exp",  "gauss" ]
     methodArgs = {
         "exp": {"scale": 0.25},
         "linear": {"max_diff": 1},
@@ -417,7 +418,7 @@ def generateAUCBaselineComparison():
 # generateAUCBaselineComparison()
 # generateAUCComparison()
 # generateErrorFunctionPlot()
-# generateBucketMethodMatrix()
+generateBucketMethodMatrix()
 
 # generateOnePlot()
-generateSolvingCurve()
+# generateSolvingCurve()

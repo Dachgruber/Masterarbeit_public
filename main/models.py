@@ -39,6 +39,8 @@ class JaccardModel(Model):
         known_tasks = present.columns
         known_values = present.iloc[0]
 
+
+
         predictions = []
         for target in all_tasks:
             if target in known_tasks:
@@ -89,6 +91,8 @@ class newJaccardModel(Model):
 
         known_tasks = present.columns
         known_values = present.iloc[0] #known_values are now dicts with KE-Scores per task
+
+        # print(present)
 
         ke_scores = {}
         ke_counts = {}
@@ -158,9 +162,9 @@ class newJaccardModel(Model):
                     contrib = confidence * ke_mastery[ke] + (1-confidence) * 0.5
                     ke_contribs.append(contrib)
 
-                    # print(f"    KE {ke}: mastery={ke_mastery[ke]:.3f}, "
-                    # f"exposure={exposure}, conf={confidence:.3f} "
-                    # f"→ contrib={contrib:.3f}")
+                    print(f"    KE {ke}: mastery={ke_mastery[ke]:.3f}, "
+                    f"exposure={exposure}, conf={confidence:.3f} "
+                    f"→ contrib={contrib:.3f}")
 
             if ke_contribs:
                 ke_adjusted = np.mean(ke_contribs)
@@ -172,7 +176,6 @@ class newJaccardModel(Model):
                 # print(f"  No KE info → using base_pred = {pred:.3f}")
             
         predictions.append(pred)
-
         # return pd.DataFrame([predictions], columns=all_tasks)
         return pd.DataFrame([predictions])
 
