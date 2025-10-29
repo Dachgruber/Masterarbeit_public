@@ -212,6 +212,57 @@
       \field{pages}{101\bibrangedash 117}
       \range{pages}{17}
     \endentry
+    \entry{Berliner.1990}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a4ae12f0583cc7d0853c04d894101279}{%
+           family={Berliner},
+           familyi={B\bibinitperiod},
+           given={David\bibnamedelima C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=8c41a0254289a4ac60e936c4da2dd3d9}{%
+           family={Bromme},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f9ea4fd3000a7f1843eefd8e3789f1b0}{%
+           family={Ben-Peretz},
+           familyi={B\bibinithyphendelim P\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{fullhash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{fullhashraw}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{bibnamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorbibnamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authornamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorfullhash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorfullhashraw}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{editorbibnamehash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editornamehash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editorfullhash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editorfullhashraw}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | DAVID C. BERLINER published What's All the Fuss About Instructional Time? | Find, read and cite all the research you need on ResearchGate}
+      \field{booktitle}{The nature of time in schools:}
+      \field{title}{What's All the Fuss About Instructional Time?}
+      \field{year}{1990}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/242745201_What%27s_All_the_Fuss_About_Instructional_Time
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/242745201_What%27s_All_the_Fuss_About_Instructional_Time
+      \endverb
+    \endentry
     \entry{Bernholt.2009}{book}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
@@ -319,6 +370,78 @@
       \endverb
       \verb{url}
       \verb https://link.springer.com/chapter/10.1007/978-3-662-56320-5_13
+      \endverb
+    \endentry
+    \entry{Bloom.1976}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ddc586c6eb221cd90bc71bc15c3e6fc1}{%
+           family={Bloom},
+           familyi={B\bibinitperiod},
+           given={Benjamin\bibnamedelima S.},
+           giveni={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{fullhash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{fullhashraw}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{bibnamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorbibnamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authornamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorfullhash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorfullhashraw}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{0070061173}
+      \field{title}{Human characteristics and school learning}
+      \field{year}{1976}
+    \endentry
+    \entry{Carroll.1963}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f39703848fbf89414c530dc84b731e61}{%
+           family={Carroll},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{fullhash}{f39703848fbf89414c530dc84b731e61}
+      \strng{fullhashraw}{f39703848fbf89414c530dc84b731e61}
+      \strng{bibnamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorbibnamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authornamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorfullhash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorfullhashraw}{f39703848fbf89414c530dc84b731e61}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{{"}Briefly, our model says that the learner will succeed in learning a given task to the extent that he spends the amount of time that he needs to learn the task. (PsycInfo Database Record (c) 2024 APA, all rights reserved)}
+      \field{title}{A Model of School Learning}
+      \field{volume}{64}
+      \field{year}{1963}
+      \verb{doi}
+      \verb 10.1177/016146816306400801
+      \endverb
+      \verb{urlraw}
+      \verb https://psycnet.apa.org/record/1963-08222-001
+      \endverb
+      \verb{url}
+      \verb https://psycnet.apa.org/record/1963-08222-001
       \endverb
     \endentry
     \entry{Chen.2014}{book}{}{}
@@ -1165,6 +1288,53 @@
       \verb 10.1016/j.tsc.2015.04.008
       \endverb
     \endentry
+    \entry{Goodfellow.2016}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5d2585c11210cf1d4512e6e0a03ec315}{%
+           family={Goodfellow},
+           familyi={G\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccec1ccd2e1aa86960eb2e872c6b7020}{%
+           family={Courville},
+           familyi={C\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge Massachusetts}%
+      }
+      \list{publisher}{1}{%
+        {The MIT Press}%
+      }
+      \strng{namehash}{d17e6557c5836d2d978179999ea1037f}
+      \strng{fullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{fullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{bibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorbibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authornamehash}{d17e6557c5836d2d978179999ea1037f}
+      \strng{authorfullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorfullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780262035613}
+      \field{series}{Adaptive computation and machine learning}
+      \field{title}{Deep learning}
+      \field{year}{2016}
+    \endentry
     \entry{Graber.2002}{book}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=de2a29c503d5bbbaf2bb61ead25e1281}{%
@@ -1326,6 +1496,50 @@
       \verb https://www.academia.edu/66010110/Developing_and_Using_Learning_Progressions_as_a_Schema_for_Measuring_Progress
       \endverb
     \endentry
+    \entry{Hidi.2006}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bd8e4ae110b5a69aef05bc41d7d03d2e}{%
+           family={Hidi},
+           familyi={H\bibinitperiod},
+           given={Suzanne},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49e9dd2c76689474c96cbce6d85e29d8}{%
+           family={Renninger},
+           familyi={R\bibinitperiod},
+           given={K.\bibnamedelimi Ann},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{fullhash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{fullhashraw}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{bibnamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorbibnamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authornamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorfullhash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorfullhashraw}{f46f18de652d6859cbdf31ff3c39e65f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Building on and extending existing research, this article proposes a 4-phase model of interest development. The model describes 4 phases in the development and deepening of learner interest: triggered situational interest, maintained situational interest, emerging (less-developed) individual interest, and well-developed individual interest. Affective as well as cognitive factors are considered. Educational implications of the proposed model are identified. (PsycInfo Database Record (c) 2025 APA, all rights reserved)}
+      \field{title}{The Four-Phase Model of Interest Development}
+      \field{volume}{41}
+      \field{year}{2006}
+      \verb{doi}
+      \verb 10.1207/s15326985ep4102_4
+      \endverb
+      \verb{urlraw}
+      \verb https://psycnet.apa.org/record/2006-06011-004
+      \endverb
+      \verb{url}
+      \verb https://psycnet.apa.org/record/2006-06011-004
+      \endverb
+    \endentry
     \entry{IPN.2021}{misc}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=bcc3fc27de600401ba435bc1ee264c5b}{%
@@ -1391,6 +1605,52 @@
       \endverb
       \verb{file}
       \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Junge.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4d16f8e4312357e909eef546fca06fe1}{%
+           family={Junge},
+           familyi={J\bibinitperiod},
+           given={Mark\bibnamedelimb R.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b278dcc20b0ea1fab08c64624bc8196}{%
+           family={Dettori},
+           familyi={D\bibinitperiod},
+           given={Joseph\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{bibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorbibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authornamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2192-5682}
+      \field{journaltitle}{Global spine journal}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{ROC Solid: Receiver Operator Characteristic (ROC) Curves as a Foundation for Better Diagnostic Tests}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{pages}{424\bibrangedash 429}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1177/2192568218778294
+      \endverb
+      \verb{file}
+      \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
       \endverb
     \endentry
     \entry{Kaldaras.2024b}{inbook}{}{}
@@ -1500,6 +1760,107 @@
       \endverb
       \verb{url}
       \verb https://stemeducationjournal.springeropen.com/articles/10.1186/s40594-024-00516-0
+      \endverb
+    \endentry
+    \entry{Khajah.2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=1,uniquepart=given,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
+           family={Khajah},
+           familyi={K\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
+           family={Lindsey},
+           familyi={L\bibinitperiod},
+           given={Robert\bibnamedelima V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=091907acecffa990a510ca1189a4d722}{%
+           family={Mozer},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{fullhash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{fullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{bibnamehash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authorbibnamehash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{authorfullhash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authorfullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In theoretical cognitive science, there is a tension between highly structured models whose parameters have a direct psychological interpretation and highly complex, general-purpose models whose parameters and representations are difficult to interpret. The former typically provide more insight into cognition but the latter often perform better. This tension has recently surfaced in the realm of educational data mining, where a deep learning approach to predicting students' performance as they work through a series of exercises---termed deep knowledge tracing or DKT---has demonstrated a stunning performance advantage over the mainstay of the field, Bayesian knowledge tracing or BKT. In this article, we attempt to understand the basis for DKT's advantage by considering the sources of statistical regularity in the data that DKT can leverage but which BKT cannot. We hypothesize four forms of regularity that BKT fails to exploit: recency effects, the contextualized trial sequence, inter-skill similarity, and individual variation in ability. We demonstrate that when BKT is extended to allow it more flexibility in modeling statistical regularities---using extensions previously proposed in the literature---BKT achieves a level of performance indistinguishable from that of DKT. We argue that while DKT is a powerful, useful, general-purpose framework for modeling student learning, its gains do not come from the discovery of novel representations---the fundamental advantage of deep learning. To answer the question posed in our title, knowledge tracing may be a domain that does not require `depth'; shallow models like BKT can perform just as well and offer us greater interpretability and explanatory power.}
+      \field{title}{How deep is knowledge tracing?}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf;Khajah, Lindsey et al. 2016 - How deep is knowledge tracing:Attachments/Khajah, Lindsey et al. 2016 - How deep is knowledge tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/1604.02416
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/1604.02416
+      \endverb
+    \endentry
+    \entry{Khajah.2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=350c61291b39caa7a9f1636e9e20ca90}{%
+           family={Khajah},
+           familyi={K\bibinitperiod},
+           given={Mohammad\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=6ac6908476e1c124b41a7e67cbd6627d}{%
+           family={Wing},
+           familyi={W\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
+           family={Lindsey},
+           familyi={L\bibinitperiod},
+           given={Robert\bibnamedelima V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77077fcee6dfa9a4ef5e7b64ec70d54a}{%
+           family={Mozer},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f19080a77513dbf802d10233bcb91eba}
+      \strng{fullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{fullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{bibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authorbibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authornamehash}{f19080a77513dbf802d10233bcb91eba}
+      \strng{authorfullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authorfullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theories of individual dierences among students and problems is proposed. An eective tutor|human or digital|must determine what a student does and does not know. Inferring a student's knowledge state is challenging because behavioral observations (e.g., correct vs. incorrect problem solution) provide only weak evidence. Two classes of models have been proposed to address the challenge. Latent-factor models employ a collaborative ltering approach in which data from a population of students solving a population of problems is used to predict the performance of an individual student on a specic problem. Knowledge-tracing models exploit a student's sequence of problem-solving attempts to determine the point at which a skill is mastered. Although these two approaches are complementary, only preliminary, informal steps have been taken to integrate them. We propose a principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theory of individual dierences among students and problems. We present results from three data sets from the DataShop repository indicating that the integrated architecture outperforms either alone. We nd signicant predictive value in considering the diculty of specic problems (within a skill), a source of information that has rarely been exploited.}
+      \field{journaltitle}{Educational Data Mining}
+      \field{title}{Integrating latent-factor and knowledge-tracing models to predict individual differences in learning}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
+      \endverb
+      \verb{url}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
       \endverb
     \endentry
     \entry{Klieme.2003}{book}{}{}
@@ -2313,6 +2674,73 @@
       \verb 10.1002/tea.20060
       \endverb
     \endentry
+    \entry{Liu.2022}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=66f24261c2154abee0d473b04537f132}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zitao},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=1f97a2e55731da19e6ba317d68d3b5d9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiongqiong},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69bd6c70a08a67d2841abb1b24a5ccfa}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jiahao},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c91511c487760f0a0d7329d6acf4fdd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Shuyan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=854278958e1021c53ca312cc8316e2a6}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jiliang},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e2943e4b0f0ccc30bb35ca7808eca5bc}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Weiqi},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{fullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{fullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \strng{bibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorbibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authornamehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{authorfullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorfullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing (KT) is the task of using students' historical learning interaction data to model their knowledge mastery over time so as to make predictions on their future interaction performance. Recently, remarkable progress has been made of using various deep learning techniques to solve the KT problem. However, the success behind deep learning based knowledge tracing (DLKT) approaches is still left somewhat unknown and proper measurement and analysis of these DLKT approaches remain a challenge. First, data preprocessing procedures in existing works are often private and custom, which limits experimental standardization. Furthermore, existing DLKT studies often differ in terms of the evaluation protocol and are far away real-world educational contexts. To address these problems, we introduce a comprehensive python based benchmark platform, \textsc{pyKT}, to guarantee valid comparisons across DLKT methods via thorough evaluations. The \textsc{pyKT} library consists of a standardized set of integrated data preprocessing procedures on 7 popular datasets across different domains, and 10 frequently compared DLKT model implementations for transparent experiments. Results from our fine-grained and rigorous empirical KT studies yield a set of observations and suggestions for effective DLKT, e.g., wrong evaluation setting may cause label leakage that generally leads to performance inflation; and the improvement of many DLKT approaches is minimal compared to the very first DLKT model proposed by Piech et al. \cite{piech2015deep}. We have open sourced \textsc{pyKT} and our experimental results at https://pykt.org/. We welcome contributions from other research groups and practitioners.}
+      \field{title}{pyKT: A Python Library to Benchmark Deep Learning based Knowledge Tracing Models}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Liu, Liu et al. 23 06 2022 - pyKT A Python Library:Attachments/Liu, Liu et al. 23 06 2022 - pyKT A Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+    \endentry
     \entry{Ma.2014}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=240c27006ef2a710978dce05e4da5cb9}{%
@@ -2367,6 +2795,52 @@
       \verb{doi}
       \verb 10.1037/a0037123
       \endverb
+    \endentry
+    \entry{Manning.2008}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={Prabhakar},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
+           family={Schütze},
+           familyi={S\bibinitperiod},
+           given={Hinrich},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{74f8a4742e6176570536838efea19700}
+      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
+      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521865715}
+      \field{title}{Introduction to information retrieval}
+      \field{year}{2008}
     \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
@@ -2508,6 +2982,41 @@
       \endverb
       \verb{file}
       \verb Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED:Attachments/Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Murphy.1999}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=99413be56c82adf72b6474dcdf8d3023}{%
+           family={Murphy},
+           familyi={M\bibinitperiod},
+           given={Kevin\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{fullhash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{fullhashraw}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{bibnamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorbibnamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authornamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorfullhash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorfullhashraw}{99413be56c82adf72b6474dcdf8d3023}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A broad spectrum of issues related to graphical models (directed and undirected) are discussed, and how BNT was designed to cope with them all are described, at a high-level. The Bayes Net Toolbox (BNT) is an open-source Matlab package for directed graphical models. BNT supports many kinds of nodes (probability distributions), exact and approximate inference, parameter and structure learning, and static and dynamic models. BNT is widely used in teaching and research: the web page has received over 28,000 hits since May 2000. In this paper, we discuss a broad spectrum of issues related to graphical models (directed and undirected), and describe, at a high-level, how BNT was designed to cope with them all. We also compare BNT to other software packages for graphical models, and discuss the nascent OpenBayes e ort.}
+      \field{journaltitle}{A Quarterly Journal of Operations Research}
+      \field{title}{Bayes net toolbox for Matlab}
+      \field{year}{1999}
+      \verb{urlraw}
+      \verb https://www.semanticscholar.org/paper/Bayes-net-toolbox-for-Matlab-Murphy/57c5126455a50113343e0464f9ebc233abcff986
+      \endverb
+      \verb{url}
+      \verb https://www.semanticscholar.org/paper/Bayes-net-toolbox-for-Matlab-Murphy/57c5126455a50113343e0464f9ebc233abcff986
       \endverb
     \endentry
     \entry{Nakamura.2016}{article}{}{}
@@ -2937,6 +3446,49 @@
       \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
       \endverb
     \endentry
+    \entry{Pardos.2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Researchers who make tutoring systems would like to know which sequences of educational content lead to the most effective learning by their... | Find, read and cite all the research you need on ResearchGate}
+      \field{bookpagination}{page}
+      \field{title}{Determining the Significance of Item Order In Randomized Problem Sets}
+      \field{year}{2009}
+      \field{pages}{111\bibrangedash 120}
+      \range{pages}{10}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/221570383_Determining_the_Significance_of_Item_Order_In_Randomized_Problem_Sets
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/221570383_Determining_the_Significance_of_Item_Order_In_Randomized_Problem_Sets
+      \endverb
+    \endentry
     \entry{Pardos.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
@@ -2963,7 +3515,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{1}
+      \field{extraname}{2}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -3013,7 +3565,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -3190,6 +3742,53 @@
       \field{year}{2019}
       \verb{file}
       \verb Paszke, Gross et al. 2019 - PyTorch An Imperative Style:Attachments/Paszke, Gross et al. 2019 - PyTorch An Imperative Style.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Pavlik.2009}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5c468e99bd7cb2be00d57efbc974900d}{%
+           family={Pavlik},
+           familyi={P\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=251ae7d3b7836bb98f1c1c7e19e80d68}{%
+           family={Cen},
+           familyi={C\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d64cf6ad73adb2e93d6842a3ae4e630c}{%
+           family={Koedinger},
+           familyi={K\bibinitperiod},
+           given={Kenneth},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IOS Press}%
+      }
+      \strng{namehash}{5f4f9843ae60e865842e5e540bd62894}
+      \strng{fullhash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{fullhashraw}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{bibnamehash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authorbibnamehash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authornamehash}{5f4f9843ae60e865842e5e540bd62894}
+      \strng{authorfullhash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authorfullhashraw}{2fdb305234dd4cb04cfb276950884a5a}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Artificial Intelligence in Education}
+      \field{series}{Frontiers in Artificial Intelligence and Applications}
+      \field{title}{Performance Factors Analysis: A New Alternative to Knowledge Tracing}
+      \field{year}{2009}
+      \verb{doi}
+      \verb 10.3233/978-1-60750-028-5-531
       \endverb
     \endentry
     \entry{Piech.2015}{misc}{}{}
@@ -4234,6 +4833,46 @@
       \field{labeltitlesource}{title}
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
+    \endentry
+    \entry{Xu.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Z.\bibnamedelimi A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ICML}
+      \field{title}{Scaling cognitive modeling to massive open environments}
+      \field{year}{2015}
     \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
@@ -4550,6 +5189,57 @@
       \field{pages}{101\bibrangedash 117}
       \range{pages}{17}
     \endentry
+    \entry{Berliner.1990}{inbook}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=a4ae12f0583cc7d0853c04d894101279}{%
+           family={Berliner},
+           familyi={B\bibinitperiod},
+           given={David\bibnamedelima C.},
+           giveni={D\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=8c41a0254289a4ac60e936c4da2dd3d9}{%
+           family={Bromme},
+           familyi={B\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=f9ea4fd3000a7f1843eefd8e3789f1b0}{%
+           family={Ben-Peretz},
+           familyi={B\bibinithyphendelim P\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{fullhash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{fullhashraw}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{bibnamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorbibnamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authornamehash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorfullhash}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{authorfullhashraw}{a4ae12f0583cc7d0853c04d894101279}
+      \strng{editorbibnamehash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editornamehash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editorfullhash}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \strng{editorfullhashraw}{e41f40a0d8bb5bb52967c9a0d188a609}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | DAVID C. BERLINER published What's All the Fuss About Instructional Time? | Find, read and cite all the research you need on ResearchGate}
+      \field{booktitle}{The nature of time in schools:}
+      \field{title}{What's All the Fuss About Instructional Time?}
+      \field{year}{1990}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/242745201_What%27s_All_the_Fuss_About_Instructional_Time
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/242745201_What%27s_All_the_Fuss_About_Instructional_Time
+      \endverb
+    \endentry
     \entry{Bernholt.2018}{inbook}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
@@ -4657,6 +5347,78 @@
       \endverb
       \verb{url}
       \verb https://www.researchgate.net/publication/281345446_Kompetenzmodellierung_zwischen_Forschung_und_Unterrichtspraxis
+      \endverb
+    \endentry
+    \entry{Bloom.1976}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=ddc586c6eb221cd90bc71bc15c3e6fc1}{%
+           family={Bloom},
+           familyi={B\bibinitperiod},
+           given={Benjamin\bibnamedelima S.},
+           giveni={B\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {McGraw-Hill}%
+      }
+      \strng{namehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{fullhash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{fullhashraw}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{bibnamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorbibnamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authornamehash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorfullhash}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \strng{authorfullhashraw}{ddc586c6eb221cd90bc71bc15c3e6fc1}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{0070061173}
+      \field{title}{Human characteristics and school learning}
+      \field{year}{1976}
+    \endentry
+    \entry{Carroll.1963}{book}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=f39703848fbf89414c530dc84b731e61}{%
+           family={Carroll},
+           familyi={C\bibinitperiod},
+           given={John\bibnamedelima B.},
+           giveni={J\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{fullhash}{f39703848fbf89414c530dc84b731e61}
+      \strng{fullhashraw}{f39703848fbf89414c530dc84b731e61}
+      \strng{bibnamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorbibnamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authornamehash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorfullhash}{f39703848fbf89414c530dc84b731e61}
+      \strng{authorfullhashraw}{f39703848fbf89414c530dc84b731e61}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{{"}Briefly, our model says that the learner will succeed in learning a given task to the extent that he spends the amount of time that he needs to learn the task. (PsycInfo Database Record (c) 2024 APA, all rights reserved)}
+      \field{title}{A Model of School Learning}
+      \field{volume}{64}
+      \field{year}{1963}
+      \verb{doi}
+      \verb 10.1177/016146816306400801
+      \endverb
+      \verb{urlraw}
+      \verb https://psycnet.apa.org/record/1963-08222-001
+      \endverb
+      \verb{url}
+      \verb https://psycnet.apa.org/record/1963-08222-001
       \endverb
     \endentry
     \entry{Chen.2014}{book}{}{}
@@ -5503,6 +6265,53 @@
       \verb 10.1016/j.tsc.2015.04.008
       \endverb
     \endentry
+    \entry{Goodfellow.2016}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5d2585c11210cf1d4512e6e0a03ec315}{%
+           family={Goodfellow},
+           familyi={G\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=40a8e4774982146adc2688546f54efb2}{%
+           family={Bengio},
+           familyi={B\bibinitperiod},
+           given={Yoshua},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ccec1ccd2e1aa86960eb2e872c6b7020}{%
+           family={Courville},
+           familyi={C\bibinitperiod},
+           given={Aaron},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Cambridge Massachusetts}%
+      }
+      \list{publisher}{1}{%
+        {The MIT Press}%
+      }
+      \strng{namehash}{d17e6557c5836d2d978179999ea1037f}
+      \strng{fullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{fullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{bibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorbibnamehash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authornamehash}{d17e6557c5836d2d978179999ea1037f}
+      \strng{authorfullhash}{3ae53fe582e8a815b118d26947eaa326}
+      \strng{authorfullhashraw}{3ae53fe582e8a815b118d26947eaa326}
+      \field{sortinit}{G}
+      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780262035613}
+      \field{series}{Adaptive computation and machine learning}
+      \field{title}{Deep learning}
+      \field{year}{2016}
+    \endentry
     \entry{Graber.2002}{book}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=de2a29c503d5bbbaf2bb61ead25e1281}{%
@@ -5664,6 +6473,50 @@
       \verb https://www.academia.edu/66010110/Developing_and_Using_Learning_Progressions_as_a_Schema_for_Measuring_Progress
       \endverb
     \endentry
+    \entry{Hidi.2006}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=bd8e4ae110b5a69aef05bc41d7d03d2e}{%
+           family={Hidi},
+           familyi={H\bibinitperiod},
+           given={Suzanne},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=49e9dd2c76689474c96cbce6d85e29d8}{%
+           family={Renninger},
+           familyi={R\bibinitperiod},
+           given={K.\bibnamedelimi Ann},
+           giveni={K\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{fullhash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{fullhashraw}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{bibnamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorbibnamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authornamehash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorfullhash}{f46f18de652d6859cbdf31ff3c39e65f}
+      \strng{authorfullhashraw}{f46f18de652d6859cbdf31ff3c39e65f}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Building on and extending existing research, this article proposes a 4-phase model of interest development. The model describes 4 phases in the development and deepening of learner interest: triggered situational interest, maintained situational interest, emerging (less-developed) individual interest, and well-developed individual interest. Affective as well as cognitive factors are considered. Educational implications of the proposed model are identified. (PsycInfo Database Record (c) 2025 APA, all rights reserved)}
+      \field{title}{The Four-Phase Model of Interest Development}
+      \field{volume}{41}
+      \field{year}{2006}
+      \verb{doi}
+      \verb 10.1207/s15326985ep4102_4
+      \endverb
+      \verb{urlraw}
+      \verb https://psycnet.apa.org/record/2006-06011-004
+      \endverb
+      \verb{url}
+      \verb https://psycnet.apa.org/record/2006-06011-004
+      \endverb
+    \endentry
     \entry{IPN.2021}{misc}{}{}
       \name{author}{1}{}{%
         {{un=0,uniquepart=base,hash=bcc3fc27de600401ba435bc1ee264c5b}{%
@@ -5729,6 +6582,52 @@
       \endverb
       \verb{file}
       \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Junge.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4d16f8e4312357e909eef546fca06fe1}{%
+           family={Junge},
+           familyi={J\bibinitperiod},
+           given={Mark\bibnamedelimb R.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b278dcc20b0ea1fab08c64624bc8196}{%
+           family={Dettori},
+           familyi={D\bibinitperiod},
+           given={Joseph\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{bibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorbibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authornamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2192-5682}
+      \field{journaltitle}{Global spine journal}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{ROC Solid: Receiver Operator Characteristic (ROC) Curves as a Foundation for Better Diagnostic Tests}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{pages}{424\bibrangedash 429}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1177/2192568218778294
+      \endverb
+      \verb{file}
+      \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
       \endverb
     \endentry
     \entry{Kaldaras.2024}{article}{}{}
@@ -5838,6 +6737,107 @@
       \endverb
       \verb{url}
       \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781003170785-6/development-validation-knowledge-use-learning-progressions-leonora-kaldaras-joseph-krajcik
+      \endverb
+    \endentry
+    \entry{Khajah.2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=1,uniquepart=given,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
+           family={Khajah},
+           familyi={K\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
+           family={Lindsey},
+           familyi={L\bibinitperiod},
+           given={Robert\bibnamedelima V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=091907acecffa990a510ca1189a4d722}{%
+           family={Mozer},
+           familyi={M\bibinitperiod},
+           given={Michael\bibnamedelima C.},
+           giveni={M\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{fullhash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{fullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{bibnamehash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authorbibnamehash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{authorfullhash}{c378270f2c1ed233d4c37faeca53b12d}
+      \strng{authorfullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In theoretical cognitive science, there is a tension between highly structured models whose parameters have a direct psychological interpretation and highly complex, general-purpose models whose parameters and representations are difficult to interpret. The former typically provide more insight into cognition but the latter often perform better. This tension has recently surfaced in the realm of educational data mining, where a deep learning approach to predicting students' performance as they work through a series of exercises---termed deep knowledge tracing or DKT---has demonstrated a stunning performance advantage over the mainstay of the field, Bayesian knowledge tracing or BKT. In this article, we attempt to understand the basis for DKT's advantage by considering the sources of statistical regularity in the data that DKT can leverage but which BKT cannot. We hypothesize four forms of regularity that BKT fails to exploit: recency effects, the contextualized trial sequence, inter-skill similarity, and individual variation in ability. We demonstrate that when BKT is extended to allow it more flexibility in modeling statistical regularities---using extensions previously proposed in the literature---BKT achieves a level of performance indistinguishable from that of DKT. We argue that while DKT is a powerful, useful, general-purpose framework for modeling student learning, its gains do not come from the discovery of novel representations---the fundamental advantage of deep learning. To answer the question posed in our title, knowledge tracing may be a domain that does not require `depth'; shallow models like BKT can perform just as well and offer us greater interpretability and explanatory power.}
+      \field{title}{How deep is knowledge tracing?}
+      \field{year}{2016}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf;Khajah, Lindsey et al. 2016 - How deep is knowledge tracing:Attachments/Khajah, Lindsey et al. 2016 - How deep is knowledge tracing.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/1604.02416
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/1604.02416
+      \endverb
+    \endentry
+    \entry{Khajah.2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=350c61291b39caa7a9f1636e9e20ca90}{%
+           family={Khajah},
+           familyi={K\bibinitperiod},
+           given={Mohammad\bibnamedelima M.},
+           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=6ac6908476e1c124b41a7e67cbd6627d}{%
+           family={Wing},
+           familyi={W\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
+           family={Lindsey},
+           familyi={L\bibinitperiod},
+           given={Robert\bibnamedelima V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77077fcee6dfa9a4ef5e7b64ec70d54a}{%
+           family={Mozer},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f19080a77513dbf802d10233bcb91eba}
+      \strng{fullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{fullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{bibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authorbibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authornamehash}{f19080a77513dbf802d10233bcb91eba}
+      \strng{authorfullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{authorfullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theories of individual dierences among students and problems is proposed. An eective tutor|human or digital|must determine what a student does and does not know. Inferring a student's knowledge state is challenging because behavioral observations (e.g., correct vs. incorrect problem solution) provide only weak evidence. Two classes of models have been proposed to address the challenge. Latent-factor models employ a collaborative ltering approach in which data from a population of students solving a population of problems is used to predict the performance of an individual student on a specic problem. Knowledge-tracing models exploit a student's sequence of problem-solving attempts to determine the point at which a skill is mastered. Although these two approaches are complementary, only preliminary, informal steps have been taken to integrate them. We propose a principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theory of individual dierences among students and problems. We present results from three data sets from the DataShop repository indicating that the integrated architecture outperforms either alone. We nd signicant predictive value in considering the diculty of specic problems (within a skill), a source of information that has rarely been exploited.}
+      \field{journaltitle}{Educational Data Mining}
+      \field{title}{Integrating latent-factor and knowledge-tracing models to predict individual differences in learning}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
+      \endverb
+      \verb{url}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
       \endverb
     \endentry
     \entry{Klieme.2003}{book}{}{}
@@ -6651,6 +7651,73 @@
       \verb 10.1002/tea.20060
       \endverb
     \endentry
+    \entry{Liu.2022}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=66f24261c2154abee0d473b04537f132}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zitao},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=1f97a2e55731da19e6ba317d68d3b5d9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiongqiong},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69bd6c70a08a67d2841abb1b24a5ccfa}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jiahao},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c91511c487760f0a0d7329d6acf4fdd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Shuyan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=854278958e1021c53ca312cc8316e2a6}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jiliang},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e2943e4b0f0ccc30bb35ca7808eca5bc}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Weiqi},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{fullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{fullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \strng{bibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorbibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authornamehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{authorfullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorfullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing (KT) is the task of using students' historical learning interaction data to model their knowledge mastery over time so as to make predictions on their future interaction performance. Recently, remarkable progress has been made of using various deep learning techniques to solve the KT problem. However, the success behind deep learning based knowledge tracing (DLKT) approaches is still left somewhat unknown and proper measurement and analysis of these DLKT approaches remain a challenge. First, data preprocessing procedures in existing works are often private and custom, which limits experimental standardization. Furthermore, existing DLKT studies often differ in terms of the evaluation protocol and are far away real-world educational contexts. To address these problems, we introduce a comprehensive python based benchmark platform, \textsc{pyKT}, to guarantee valid comparisons across DLKT methods via thorough evaluations. The \textsc{pyKT} library consists of a standardized set of integrated data preprocessing procedures on 7 popular datasets across different domains, and 10 frequently compared DLKT model implementations for transparent experiments. Results from our fine-grained and rigorous empirical KT studies yield a set of observations and suggestions for effective DLKT, e.g., wrong evaluation setting may cause label leakage that generally leads to performance inflation; and the improvement of many DLKT approaches is minimal compared to the very first DLKT model proposed by Piech et al. \cite{piech2015deep}. We have open sourced \textsc{pyKT} and our experimental results at https://pykt.org/. We welcome contributions from other research groups and practitioners.}
+      \field{title}{pyKT: A Python Library to Benchmark Deep Learning based Knowledge Tracing Models}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Liu, Liu et al. 23 06 2022 - pyKT A Python Library:Attachments/Liu, Liu et al. 23 06 2022 - pyKT A Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+    \endentry
     \entry{Ma.2014}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=240c27006ef2a710978dce05e4da5cb9}{%
@@ -6705,6 +7772,52 @@
       \verb{doi}
       \verb 10.1037/a0037123
       \endverb
+    \endentry
+    \entry{Manning.2008}{book}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2214edb8305f7ccd7cdc310b3a8ae1b4}{%
+           family={Manning},
+           familyi={M\bibinitperiod},
+           given={Christopher\bibnamedelima D.},
+           giveni={C\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=68f523934985e2f967ab2b15f4ded07c}{%
+           family={Raghavan},
+           familyi={R\bibinitperiod},
+           given={Prabhakar},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9a80de0e5ec6df57363aaf321a5d05be}{%
+           family={Schütze},
+           familyi={S\bibinitperiod},
+           given={Hinrich},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {New York}%
+      }
+      \list{publisher}{1}{%
+        {Cambridge University Press}%
+      }
+      \strng{namehash}{74f8a4742e6176570536838efea19700}
+      \strng{fullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{fullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{bibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorbibnamehash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authornamehash}{74f8a4742e6176570536838efea19700}
+      \strng{authorfullhash}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \strng{authorfullhashraw}{56b44e50eec2e98e36ad6aa3a5e7af9b}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780521865715}
+      \field{title}{Introduction to information retrieval}
+      \field{year}{2008}
     \endentry
     \entry{Martins.2020}{article}{}{}
       \name{author}{3}{}{%
@@ -6846,6 +7959,41 @@
       \endverb
       \verb{file}
       \verb Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED:Attachments/Mislevy, Almond et al. 2003 - A BRIEF INTRODUCTION TO EVIDENCE-CENTERED.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Murphy.1999}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=99413be56c82adf72b6474dcdf8d3023}{%
+           family={Murphy},
+           familyi={M\bibinitperiod},
+           given={Kevin\bibnamedelima P.},
+           giveni={K\bibinitperiod\bibinitdelim P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{fullhash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{fullhashraw}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{bibnamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorbibnamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authornamehash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorfullhash}{99413be56c82adf72b6474dcdf8d3023}
+      \strng{authorfullhashraw}{99413be56c82adf72b6474dcdf8d3023}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A broad spectrum of issues related to graphical models (directed and undirected) are discussed, and how BNT was designed to cope with them all are described, at a high-level. The Bayes Net Toolbox (BNT) is an open-source Matlab package for directed graphical models. BNT supports many kinds of nodes (probability distributions), exact and approximate inference, parameter and structure learning, and static and dynamic models. BNT is widely used in teaching and research: the web page has received over 28,000 hits since May 2000. In this paper, we discuss a broad spectrum of issues related to graphical models (directed and undirected), and describe, at a high-level, how BNT was designed to cope with them all. We also compare BNT to other software packages for graphical models, and discuss the nascent OpenBayes e ort.}
+      \field{journaltitle}{A Quarterly Journal of Operations Research}
+      \field{title}{Bayes net toolbox for Matlab}
+      \field{year}{1999}
+      \verb{urlraw}
+      \verb https://www.semanticscholar.org/paper/Bayes-net-toolbox-for-Matlab-Murphy/57c5126455a50113343e0464f9ebc233abcff986
+      \endverb
+      \verb{url}
+      \verb https://www.semanticscholar.org/paper/Bayes-net-toolbox-for-Matlab-Murphy/57c5126455a50113343e0464f9ebc233abcff986
       \endverb
     \endentry
     \entry{Nakamura.2016}{article}{}{}
@@ -7275,6 +8423,49 @@
       \verb https://www.researchgate.net/publication/237091880_Adapting_Bayesian_Knowledge_Tracing_to_a_Massive_Open_Online_Course_in_edX
       \endverb
     \endentry
+    \entry{Pardos.2009}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{fullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{bibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorbibnamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
+      \field{extraname}{1}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Researchers who make tutoring systems would like to know which sequences of educational content lead to the most effective learning by their... | Find, read and cite all the research you need on ResearchGate}
+      \field{bookpagination}{page}
+      \field{title}{Determining the Significance of Item Order In Randomized Problem Sets}
+      \field{year}{2009}
+      \field{pages}{111\bibrangedash 120}
+      \range{pages}{10}
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/221570383_Determining_the_Significance_of_Item_Order_In_Randomized_Problem_Sets
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/221570383_Determining_the_Significance_of_Item_Order_In_Randomized_Problem_Sets
+      \endverb
+    \endentry
     \entry{Pardos.2010}{article}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=81708ac96545578e77ec0d1be1e2ea84}{%
@@ -7301,7 +8492,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{1}
+      \field{extraname}{2}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -7351,7 +8542,7 @@
       \strng{authornamehash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhash}{52481bfe0ed5e2041c5c5f1e2adf8da9}
       \strng{authorfullhashraw}{52481bfe0ed5e2041c5c5f1e2adf8da9}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{P}
       \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
       \field{extradatescope}{labelyear}
@@ -7528,6 +8719,53 @@
       \field{year}{2019}
       \verb{file}
       \verb Paszke, Gross et al. 2019 - PyTorch An Imperative Style:Attachments/Paszke, Gross et al. 2019 - PyTorch An Imperative Style.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Pavlik.2009}{inbook}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5c468e99bd7cb2be00d57efbc974900d}{%
+           family={Pavlik},
+           familyi={P\bibinitperiod},
+           given={Philip},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=251ae7d3b7836bb98f1c1c7e19e80d68}{%
+           family={Cen},
+           familyi={C\bibinitperiod},
+           given={Hao},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d64cf6ad73adb2e93d6842a3ae4e630c}{%
+           family={Koedinger},
+           familyi={K\bibinitperiod},
+           given={Kenneth},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {IOS Press}%
+      }
+      \strng{namehash}{5f4f9843ae60e865842e5e540bd62894}
+      \strng{fullhash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{fullhashraw}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{bibnamehash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authorbibnamehash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authornamehash}{5f4f9843ae60e865842e5e540bd62894}
+      \strng{authorfullhash}{2fdb305234dd4cb04cfb276950884a5a}
+      \strng{authorfullhashraw}{2fdb305234dd4cb04cfb276950884a5a}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Artificial Intelligence in Education}
+      \field{series}{Frontiers in Artificial Intelligence and Applications}
+      \field{title}{Performance Factors Analysis: A New Alternative to Knowledge Tracing}
+      \field{year}{2009}
+      \verb{doi}
+      \verb 10.3233/978-1-60750-028-5-531
       \endverb
     \endentry
     \entry{Piech.2015}{misc}{}{}
@@ -8573,6 +9811,46 @@
       \field{title}{Lehrkräfte Leitfaden Physik}
       \field{year}{n.d.}
     \endentry
+    \entry{Xu.2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=2efac453cb818e3e871c3147d9153d6d}{%
+           family={Xu},
+           familyi={X\bibinitperiod},
+           given={Y.},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3b0c5de61bccfc83104947290be2d32c}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={M.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a1fe43b4e98d432b6e90178f3a7d7f7f}{%
+           family={Pardos},
+           familyi={P\bibinitperiod},
+           given={Z.\bibnamedelimi A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{fullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{fullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \strng{bibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorbibnamehash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authornamehash}{f5f3932671a93ec0b78303ee703bad0a}
+      \strng{authorfullhash}{bcac0bad449d3d98b998c562671525da}
+      \strng{authorfullhashraw}{bcac0bad449d3d98b998c562671525da}
+      \field{sortinit}{X}
+      \field{sortinithash}{1965c258adceecf23ce3d67b05113442}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{ICML}
+      \field{title}{Scaling cognitive modeling to massive open environments}
+      \field{year}{2015}
+    \endentry
     \entry{Yao.2017}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=16daa51911d5b84cc87dc9a752e7945e}{%
@@ -8694,10 +9972,6 @@
       \endverb
     \endentry
   \enddatalist
-  \missing{Khajah.2016}
-  \missing{Pardos.2009}
-  \missing{Pardos.2009b}
-  \missing{[vgl.][]Manning.2008}
 \endrefsection
 \endinput
 
