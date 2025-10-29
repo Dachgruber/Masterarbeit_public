@@ -1607,6 +1607,52 @@
       \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
       \endverb
     \endentry
+    \entry{Junge.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4d16f8e4312357e909eef546fca06fe1}{%
+           family={Junge},
+           familyi={J\bibinitperiod},
+           given={Mark\bibnamedelimb R.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b278dcc20b0ea1fab08c64624bc8196}{%
+           family={Dettori},
+           familyi={D\bibinitperiod},
+           given={Joseph\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{bibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorbibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authornamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2192-5682}
+      \field{journaltitle}{Global spine journal}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{ROC Solid: Receiver Operator Characteristic (ROC) Curves as a Foundation for Better Diagnostic Tests}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{pages}{424\bibrangedash 429}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1177/2192568218778294
+      \endverb
+      \verb{file}
+      \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
+      \endverb
+    \endentry
     \entry{Kaldaras.2024b}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
@@ -1756,7 +1802,7 @@
       \field{year}{2016}
       \field{dateera}{ce}
       \verb{file}
-      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf
+      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf;Khajah, Lindsey et al. 2016 - How deep is knowledge tracing:Attachments/Khajah, Lindsey et al. 2016 - How deep is knowledge tracing.pdf:application/pdf
       \endverb
       \verb{urlraw}
       \verb https://arxiv.org/pdf/1604.02416
@@ -2626,6 +2672,73 @@
       \range{pages}{25}
       \verb{doi}
       \verb 10.1002/tea.20060
+      \endverb
+    \endentry
+    \entry{Liu.2022}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=66f24261c2154abee0d473b04537f132}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zitao},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=1f97a2e55731da19e6ba317d68d3b5d9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiongqiong},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69bd6c70a08a67d2841abb1b24a5ccfa}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jiahao},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c91511c487760f0a0d7329d6acf4fdd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Shuyan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=854278958e1021c53ca312cc8316e2a6}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jiliang},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e2943e4b0f0ccc30bb35ca7808eca5bc}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Weiqi},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{fullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{fullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \strng{bibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorbibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authornamehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{authorfullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorfullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing (KT) is the task of using students' historical learning interaction data to model their knowledge mastery over time so as to make predictions on their future interaction performance. Recently, remarkable progress has been made of using various deep learning techniques to solve the KT problem. However, the success behind deep learning based knowledge tracing (DLKT) approaches is still left somewhat unknown and proper measurement and analysis of these DLKT approaches remain a challenge. First, data preprocessing procedures in existing works are often private and custom, which limits experimental standardization. Furthermore, existing DLKT studies often differ in terms of the evaluation protocol and are far away real-world educational contexts. To address these problems, we introduce a comprehensive python based benchmark platform, \textsc{pyKT}, to guarantee valid comparisons across DLKT methods via thorough evaluations. The \textsc{pyKT} library consists of a standardized set of integrated data preprocessing procedures on 7 popular datasets across different domains, and 10 frequently compared DLKT model implementations for transparent experiments. Results from our fine-grained and rigorous empirical KT studies yield a set of observations and suggestions for effective DLKT, e.g., wrong evaluation setting may cause label leakage that generally leads to performance inflation; and the improvement of many DLKT approaches is minimal compared to the very first DLKT model proposed by Piech et al. \cite{piech2015deep}. We have open sourced \textsc{pyKT} and our experimental results at https://pykt.org/. We welcome contributions from other research groups and practitioners.}
+      \field{title}{pyKT: A Python Library to Benchmark Deep Learning based Knowledge Tracing Models}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Liu, Liu et al. 23 06 2022 - pyKT A Python Library:Attachments/Liu, Liu et al. 23 06 2022 - pyKT A Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2206.11460
       \endverb
     \endentry
     \entry{Ma.2014}{article}{}{}
@@ -6471,6 +6584,52 @@
       \verb Jaccard 1902 - Lois de distribution florale dans:Attachments/Jaccard 1902 - Lois de distribution florale dans.pdf:application/pdf
       \endverb
     \endentry
+    \entry{Junge.2018}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=4d16f8e4312357e909eef546fca06fe1}{%
+           family={Junge},
+           familyi={J\bibinitperiod},
+           given={Mark\bibnamedelimb R.\bibnamedelimi J.},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b278dcc20b0ea1fab08c64624bc8196}{%
+           family={Dettori},
+           familyi={D\bibinitperiod},
+           given={Joseph\bibnamedelima R.},
+           giveni={J\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{fullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{bibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorbibnamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authornamehash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhash}{e23ca36697de1926b9ed9aff25fe0c73}
+      \strng{authorfullhashraw}{e23ca36697de1926b9ed9aff25fe0c73}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2192-5682}
+      \field{journaltitle}{Global spine journal}
+      \field{number}{4}
+      \field{pagination}{page}
+      \field{title}{ROC Solid: Receiver Operator Characteristic (ROC) Curves as a Foundation for Better Diagnostic Tests}
+      \field{volume}{8}
+      \field{year}{2018}
+      \field{pages}{424\bibrangedash 429}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1177/2192568218778294
+      \endverb
+      \verb{file}
+      \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
+      \endverb
+    \endentry
     \entry{Kaldaras.2024}{article}{}{}
       \name{author}{3}{}{%
         {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
@@ -6620,7 +6779,7 @@
       \field{year}{2016}
       \field{dateera}{ce}
       \verb{file}
-      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf
+      \verb Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2):Attachments/Khajah, Lindsey et al. 14 03 2016 - How deep is knowledge tracing (2).pdf:application/pdf;Khajah, Lindsey et al. 2016 - How deep is knowledge tracing:Attachments/Khajah, Lindsey et al. 2016 - How deep is knowledge tracing.pdf:application/pdf
       \endverb
       \verb{urlraw}
       \verb https://arxiv.org/pdf/1604.02416
@@ -7490,6 +7649,73 @@
       \range{pages}{25}
       \verb{doi}
       \verb 10.1002/tea.20060
+      \endverb
+    \endentry
+    \entry{Liu.2022}{misc}{}{}
+      \name{author}{6}{}{%
+        {{un=1,uniquepart=given,hash=66f24261c2154abee0d473b04537f132}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Zitao},
+           giveni={Z\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=1f97a2e55731da19e6ba317d68d3b5d9}{%
+           family={Liu},
+           familyi={L\bibinitperiod},
+           given={Qiongqiong},
+           giveni={Q\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=69bd6c70a08a67d2841abb1b24a5ccfa}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Jiahao},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1c91511c487760f0a0d7329d6acf4fdd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={Shuyan},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=854278958e1021c53ca312cc8316e2a6}{%
+           family={Tang},
+           familyi={T\bibinitperiod},
+           given={Jiliang},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e2943e4b0f0ccc30bb35ca7808eca5bc}{%
+           family={Luo},
+           familyi={L\bibinitperiod},
+           given={Weiqi},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{fullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{fullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \strng{bibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorbibnamehash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authornamehash}{0008c99bb5cbe672d984158b0e43695d}
+      \strng{authorfullhash}{54ec962c72582158ecb35890e45bd580}
+      \strng{authorfullhashraw}{54ec962c72582158ecb35890e45bd580}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Knowledge tracing (KT) is the task of using students' historical learning interaction data to model their knowledge mastery over time so as to make predictions on their future interaction performance. Recently, remarkable progress has been made of using various deep learning techniques to solve the KT problem. However, the success behind deep learning based knowledge tracing (DLKT) approaches is still left somewhat unknown and proper measurement and analysis of these DLKT approaches remain a challenge. First, data preprocessing procedures in existing works are often private and custom, which limits experimental standardization. Furthermore, existing DLKT studies often differ in terms of the evaluation protocol and are far away real-world educational contexts. To address these problems, we introduce a comprehensive python based benchmark platform, \textsc{pyKT}, to guarantee valid comparisons across DLKT methods via thorough evaluations. The \textsc{pyKT} library consists of a standardized set of integrated data preprocessing procedures on 7 popular datasets across different domains, and 10 frequently compared DLKT model implementations for transparent experiments. Results from our fine-grained and rigorous empirical KT studies yield a set of observations and suggestions for effective DLKT, e.g., wrong evaluation setting may cause label leakage that generally leads to performance inflation; and the improvement of many DLKT approaches is minimal compared to the very first DLKT model proposed by Piech et al. \cite{piech2015deep}. We have open sourced \textsc{pyKT} and our experimental results at https://pykt.org/. We welcome contributions from other research groups and practitioners.}
+      \field{title}{pyKT: A Python Library to Benchmark Deep Learning based Knowledge Tracing Models}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{file}
+      \verb Liu, Liu et al. 23 06 2022 - pyKT A Python Library:Attachments/Liu, Liu et al. 23 06 2022 - pyKT A Python Library.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/pdf/2206.11460
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/pdf/2206.11460
       \endverb
     \endentry
     \entry{Ma.2014}{article}{}{}
