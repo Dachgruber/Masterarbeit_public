@@ -1172,6 +1172,65 @@
       \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
       \endverb
     \endentry
+    \entry{Feng.2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e63562a26c33e200e006697119e9ed05}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Mingyu},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdaf600e968b3088a59382b99b028b2b}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d64cf6ad73adb2e93d6842a3ae4e630c}{%
+           family={Koedinger},
+           familyi={K\bibinitperiod},
+           given={Kenneth},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{de3db5b8a886d79e499d1dd4ff8443c9}
+      \strng{fullhash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{fullhashraw}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{bibnamehash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authorbibnamehash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authornamehash}{de3db5b8a886d79e499d1dd4ff8443c9}
+      \strng{authorfullhash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authorfullhashraw}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Secondary teachers across the United States are being asked to use formative assessment data (Black and Wiliam 1998a,b; Roediger and Karpicke 2006) to inform their classroom instruction. At the same time, critics of US government's No Child Left Behind legislation are calling the bill ``No Child Left Untested''. Among other things, critics point out that every hour spent assessing students is an hour lost from instruction. But, does it have to be? What if we better integrated assessment into classroom instruction and allowed students to learn during the test? We developed an approach that provides immediate tutoring on practice assessment items that students cannot solve on their own. Our hypothesis is that we can achieve more accurate assessment by not only using data on whether students get test items right or wrong, but by also using data on the effort required for students to solve a test item with instructional assistance. We have integrated assistance and assessment in the ASSISTment system. The system helps teachers make better use of their time by offering instruction to students while providing a more detailed evaluation of student abilities to the teachers, which is impossible under current approaches. Our approach for assessing student math proficiency is to use data that our system collects through its interactions with students to estimate their performance on an end-of-year high stakes state test. Our results show that we can do a reliably better job predicting student end-of-year exam scores by leveraging the interaction data, and the model based on only the interaction information makes better predictions than the traditional assessment model that uses only information about correctness on the test items.}
+      \field{issn}{1573-1391}
+      \field{journaltitle}{User Modeling and User-Adapted Interaction}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{title}{Addressing the assessment challenge with an online system that tutors as it assesses}
+      \field{volume}{19}
+      \field{year}{2009}
+      \field{pages}{243\bibrangedash 266}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1007/s11257-009-9063-7
+      \endverb
+      \verb{file}
+      \verb Feng, Heffernan et al. 2009 - Addressing the assessment challenge:Attachments/Feng, Heffernan et al. 2009 - Addressing the assessment challenge.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s11257-009-9063-7
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s11257-009-9063-7
+      \endverb
+    \endentry
     \entry{Giest.2008}{book}{}{}
       \name{editor}{3}{}{%
         {{un=0,uniquepart=base,hash=c6d5c8d67d91caaabfeeaff1a42be69b}{%
@@ -1411,6 +1470,46 @@
       \field{title}{Die Entwicklung der Kompetenz im Umgang mit dem Materiekonzept: Entwicklung und Validierung eines Modells zur Beschreibung einer idealisierten Entwicklung des Verständnisses von Materie in der Sekundarstufe I und II}
       \field{type}{Dissertation}
       \field{year}{2014}
+    \endentry
+    \entry{Heffernan.2014}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Worcester, Massachusetts}%
+      }
+      \strng{namehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{fullhash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{fullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{bibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorbibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authornamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorfullhash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorfullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{2009-2010 ASSISTment Data [Data set]}
+      \field{urlday}{31}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2014}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
+      \endverb
+      \verb{url}
+      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
+      \endverb
     \endentry
     \entry{HerrmannAbell.2018}{article}{}{}
       \name{author}{2}{}{%
@@ -2933,6 +3032,42 @@
       \range{pages}{6}
       \verb{doi}
       \verb 10.25080/Majora-92bf1922-00a
+      \endverb
+    \endentry
+    \entry{Miller.2024}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e2fe5cbd0738b8243a3acc48aa7010c0}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Pepper},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7e502011f05a14b810f091e44614bc74}{%
+           family={DiCerbo},
+           familyi={D\bibinitperiod},
+           given={Kristen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{fullhash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{fullhashraw}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{bibnamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorbibnamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authornamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorfullhash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorfullhashraw}{4267ebc1828576ba4e19d38ffc28bed8}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{LLM Based Math Tutoring: Challenges and Dataset}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.35542/osf.io/5zwv3
       \endverb
     \endentry
     \entry{Mislevy.2003}{article}{}{}
@@ -6149,6 +6284,65 @@
       \verb https://fachportal.lernnetz.de/sh/faecher/physik/fachanforderungen.html
       \endverb
     \endentry
+    \entry{Feng.2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=e63562a26c33e200e006697119e9ed05}{%
+           family={Feng},
+           familyi={F\bibinitperiod},
+           given={Mingyu},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=fdaf600e968b3088a59382b99b028b2b}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d64cf6ad73adb2e93d6842a3ae4e630c}{%
+           family={Koedinger},
+           familyi={K\bibinitperiod},
+           given={Kenneth},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{de3db5b8a886d79e499d1dd4ff8443c9}
+      \strng{fullhash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{fullhashraw}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{bibnamehash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authorbibnamehash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authornamehash}{de3db5b8a886d79e499d1dd4ff8443c9}
+      \strng{authorfullhash}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \strng{authorfullhashraw}{bfea1ea4b4f69da2966f8fdf9d501c51}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Secondary teachers across the United States are being asked to use formative assessment data (Black and Wiliam 1998a,b; Roediger and Karpicke 2006) to inform their classroom instruction. At the same time, critics of US government's No Child Left Behind legislation are calling the bill ``No Child Left Untested''. Among other things, critics point out that every hour spent assessing students is an hour lost from instruction. But, does it have to be? What if we better integrated assessment into classroom instruction and allowed students to learn during the test? We developed an approach that provides immediate tutoring on practice assessment items that students cannot solve on their own. Our hypothesis is that we can achieve more accurate assessment by not only using data on whether students get test items right or wrong, but by also using data on the effort required for students to solve a test item with instructional assistance. We have integrated assistance and assessment in the ASSISTment system. The system helps teachers make better use of their time by offering instruction to students while providing a more detailed evaluation of student abilities to the teachers, which is impossible under current approaches. Our approach for assessing student math proficiency is to use data that our system collects through its interactions with students to estimate their performance on an end-of-year high stakes state test. Our results show that we can do a reliably better job predicting student end-of-year exam scores by leveraging the interaction data, and the model based on only the interaction information makes better predictions than the traditional assessment model that uses only information about correctness on the test items.}
+      \field{issn}{1573-1391}
+      \field{journaltitle}{User Modeling and User-Adapted Interaction}
+      \field{number}{3}
+      \field{pagination}{page}
+      \field{title}{Addressing the assessment challenge with an online system that tutors as it assesses}
+      \field{volume}{19}
+      \field{year}{2009}
+      \field{pages}{243\bibrangedash 266}
+      \range{pages}{24}
+      \verb{doi}
+      \verb 10.1007/s11257-009-9063-7
+      \endverb
+      \verb{file}
+      \verb Feng, Heffernan et al. 2009 - Addressing the assessment challenge:Attachments/Feng, Heffernan et al. 2009 - Addressing the assessment challenge.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://link.springer.com/article/10.1007/s11257-009-9063-7
+      \endverb
+      \verb{url}
+      \verb https://link.springer.com/article/10.1007/s11257-009-9063-7
+      \endverb
+    \endentry
     \entry{Giest.2008}{book}{}{}
       \name{editor}{3}{}{%
         {{un=0,uniquepart=base,hash=c6d5c8d67d91caaabfeeaff1a42be69b}{%
@@ -6388,6 +6582,46 @@
       \field{title}{Die Entwicklung der Kompetenz im Umgang mit dem Materiekonzept: Entwicklung und Validierung eines Modells zur Beschreibung einer idealisierten Entwicklung des Verständnisses von Materie in der Sekundarstufe I und II}
       \field{type}{Dissertation}
       \field{year}{2014}
+    \endentry
+    \entry{Heffernan.2014}{misc}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
+           family={Heffernan},
+           familyi={H\bibinitperiod},
+           given={Neil\bibnamedelima T.},
+           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Worcester, Massachusetts}%
+      }
+      \strng{namehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{fullhash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{fullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{bibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorbibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authornamehash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorfullhash}{cd1ecb29774f62c395fccbd1b23c7603}
+      \strng{authorfullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{2009-2010 ASSISTment Data [Data set]}
+      \field{urlday}{31}
+      \field{urlmonth}{10}
+      \field{urlyear}{2025}
+      \field{year}{2014}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
+      \endverb
+      \verb{url}
+      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
+      \endverb
     \endentry
     \entry{HerrmannAbell.2018}{article}{}{}
       \name{author}{2}{}{%
@@ -7910,6 +8144,42 @@
       \range{pages}{6}
       \verb{doi}
       \verb 10.25080/Majora-92bf1922-00a
+      \endverb
+    \endentry
+    \entry{Miller.2024}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=e2fe5cbd0738b8243a3acc48aa7010c0}{%
+           family={Miller},
+           familyi={M\bibinitperiod},
+           given={Pepper},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7e502011f05a14b810f091e44614bc74}{%
+           family={DiCerbo},
+           familyi={D\bibinitperiod},
+           given={Kristen},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{fullhash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{fullhashraw}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{bibnamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorbibnamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authornamehash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorfullhash}{4267ebc1828576ba4e19d38ffc28bed8}
+      \strng{authorfullhashraw}{4267ebc1828576ba4e19d38ffc28bed8}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{LLM Based Math Tutoring: Challenges and Dataset}
+      \field{year}{2024}
+      \verb{doi}
+      \verb 10.35542/osf.io/5zwv3
       \endverb
     \endentry
     \entry{Mislevy.2003}{article}{}{}

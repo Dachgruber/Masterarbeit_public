@@ -563,16 +563,16 @@ Zur besseren Einordnung wurden nun unterschiedliche Modelle aus der Literatur ge
 	\label{tab:auc_values}
 \end{table} 
 
-Die BKT-Varianten erreichen hier die geringsten AUC-Werte (ca. .60). Die Jaccard-Modelle schneiden leicht besser ab (ca. .62 - .66), unterscheiden sich untereinander aber nicht signifikant. Das DKT-Modell erreicht mit .861 die mit Abstand höchste AUC. Sowohl das Ergebnis der BKT-Varianten als auch des DKT-Modells liegen im Bereich publizierter Vergleichswerte : \textcite{Piech.2015} erzielten auf großen Vergleichsdatensätzen wie dem Khan Academy und einem Assistment Benchmark Datenset AUC-Werte mit BKT und BKT+ von .54-.67 bzw. .82-.86 für das DKT-Modell. %\parencite[vgl.][]{Feng.2009,Miller.2024}.   %hier D-long-test?
+Die BKT-Varianten erreichen hier die geringsten AUC-Werte (ca. .60). Die Jaccard-Modelle schneiden leicht besser ab (ca. .62 - .66), unterscheiden sich untereinander aber nicht signifikant. Das DKT-Modell erreicht mit .861 die mit Abstand höchste AUC. 
 
+% hier definitiv noch den "großen" Datensatz mit einfügen. Dabei auch erwähnen, dass die Berechnung aufgrund der Matrix-Bildung super langsam ist und sehr viel Speicherplatz verbraucht
+Sowohl das Ergebnis der BKT-Varianten als auch des DKT-Modells liegen im Bereich publizierter Vergleichswerte : \textcite{Piech.2015} erzielten auf großen Vergleichsdatensätzen wie dem Khan Academy Datensatz \parencite[vgl.][]{Miller.2024} und einem Assistment Benchmark Datenset \parencite[vgl.][]{Feng.2009} AUC-Werte mit BKT und BKT+ von .54-.67 bzw. .82-.86 für das DKT-Modell. Werden die Jaccard-Modelle auf dem Assistment 2009-2010 Datensatz \parencite{Heffernan.2014} getestet, entstehen niedrige AUC-Werte. Außerdem ist eine sehr hohe Ineffizienz im Programmcode zu verzeichnen, wenn mehr als 100k Datensätze zur Analyse herangezogen werden können.
 
-% Es lässt sich schlussfolgern, dass eine deutlich komplexere Abhängigkeit zur Modellperformanz in versteckten Variablen steckt. %hier fehlt noch das DKT - kann das auch per KE AUCs auswerfen?
-
-% Ggf interessant, die Jaccard-Modelle nochmals auf dem Assistment-Datensatz laufen zu lassen.
+%\parencite[vgl.][]{Feng.2009,Miller.2024}.   %hier D-long-test?
 
 \begin{figure}[h]
 	\centering
-				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_vergleich_perKe.png}
+				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_vergleich_einigeKE.png}
 				
 				\captionsetup{format=plain}
 				\caption{Übersicht über AUC-Werte, aufgeschlüsselt nach den \textit{Knowledge Elements}.}	
@@ -599,7 +599,7 @@ Die BKT-Varianten erreichen hier die geringsten AUC-Werte (ca. .60). Die Jaccard
 \end{table}
 
 
-Eine differenzierte Betrachtung nach \textit{Knowledge Elements} (Abbildung \ref{fig:auc_vergleich_perKe} )zeigt:  In den meisten KEs liegen die Jaccard-Modelle vorne, während die BKT-Modelle bei stark vertretenen KEs wie ,,Umwandlung`` punktuell besser abschneiden. 
+Eine differenzierte Betrachtung nach \textit{Knowledge Elements} (Vollständige Abbildung \ref{fig:auc_vergleich_alleKEs} im Anhang)zeigt:  In den meisten KEs liegen die Jaccard-Modelle vorne, während die BKT-Modelle bei stark vertretenen KEs wie ,,Umwandlung`` punktuell besser abschneiden. 
 Berücksichtigt man zusätzlich die Datenmenge, der den Modellen zur Verfügung steht (Tabelle \ref{tab:datenmenge})  zeigt sich, dass in wenig stark vertretenen \textit{KEs} (,,Kinetische Energie``, ,,thermische Energie``) die BKT-Modelle tendenziell schlechter abschneiden (AUC nahe 0.5). Einzelne \textit{KEs} bieten hier Ausnahmen (,,Energieversorgung(Oekologie)``, ,,Elektrische Energie``), sodass man hier nicht von einer echten Korrelation sprechen kann. \\
 
 \begin{figure}[h]
@@ -617,6 +617,7 @@ Berücksichtigt man zusätzlich die Datenmenge, der den Modellen zur Verfügung 
 Ein Vergleich mit Baseline-Modellen (\ref{fig:auc_baseline_perKe}) bestätigt die Aussagekraft der Modelle: Sowohl Jaccard- als auch BKT-Modelle übertreffen Zufallsverfahren wie dem Münzwurf (,,Coinflip``) oder eine kontinuierliche Zufallsverteilung (,,DiceThrow``) deutlich. In einzelnen \textit{Knowledge Elements} zeigt das Null-Modell (,,Identity-Modell``) eine deutlich bessere Performanz. Dies kann ein Hinweis auf eine Daten- oder Klassenimbalance im Datenset sein, welche naive Strategien bevorzugen kann.
 
 \chapter{Diskussion}
+% Dieser Teil muss noch mehr ausgebaut werden, ggf eine neue Struktur ausdenken?
 
 Das Ziel dieser Arbeit war es, für eine bestehende Beispielsituation einen neuen Ansatz zum Knowledge Tracing zu entwickeln und auf die Eignung als Vorhersagemodell zu testen. Die Analyse der Performanz unter Berücksichtigung unterschiedlichster Einflussfaktoren zeigt keinen eindeutigen Gewinner, sodass eine differenzierte Betrachtung der Ergebnisse naheliegt.\\
 
@@ -649,6 +650,16 @@ Der für diese Arbeit entwickelte Programmcode ist über GitHub unter folgenden 
 \end{figure} 
 
 \section{Abbildungen}
+
+\begin{figure}[h]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_vergleich_perKe.png}
+				
+				\captionsetup{format=plain}
+				\caption{Ein Vergleich der AUC-Werte ausgewählter Modelle in allen analyisierten \textit{Knowledge Elements}.}	
+	\label{fig:auc_vergleich_alleKEs}
+\end{figure}
+
 \begin{sidewaysfigure}
 	\centering
 				\includegraphics[width=\textwidth, keepaspectratio] {img/matrix_buckets_errorfuncs.png}
