@@ -5,7 +5,9 @@ import ast # for parsing stringified lists
 from pyBKT.models import Model as BKTBase
 
 
-PATH = 'Masterarbeit/data/student_kes.csv'
+# PATH = 'Masterarbeit/data/student_kes.csv'
+# PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
+PATH_ASSISTMENT = 'Masterarbeit/data/non_skill_builder_data_new.csv'
 class Model:
 
     def prep(self):
@@ -26,7 +28,8 @@ class JaccardModel(Model):
 
     def prep(self):
         
-        prep = utils.DataPrepper(PATH)
+        # prep = utils.DataPrepper(PATH)
+        prep = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
         self.df = prep.get_jaccard_matrix()
         
     def predict(self, present) -> pd.DataFrame:
@@ -69,7 +72,8 @@ class newJaccardModel(Model):
 
     def prep(self):
         
-        prep = utils.DataPrepper(PATH)
+        # prep = utils.DataPrepper(PATH)
+        prep = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
         self.df = prep.get_jaccard_matrix()
         self.task2KEs = prep.get_task2KE_map()
 

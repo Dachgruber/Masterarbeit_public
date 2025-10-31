@@ -111,9 +111,12 @@ def generateErrorFunctionPlot():
     plt.show()
 
 def generateOnePlot():
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    # PATH = 'Masterarbeit/data/student_kes.csv'
+    PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
+    # prepper = utils.DataPrepper(PATH)
+    prepper = utils.DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
 
-    prepper = utils.DataPrepper(PATH)
+
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
 
@@ -260,23 +263,23 @@ def generateAUCsBaseline():
     results.to_csv('Ergebnisse_Baseline.csv')
 
 def generateAUCs():
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    # PATH = 'Masterarbeit/data/student_kes.csv'
     # PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
-
-    prepper = utils.DataPrepper(PATH)
+    PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
+    # prepper = utils.DataPrepper(PATH)
+    prepper = utils.DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
     print(prepper.df)
-    # prepper = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
-
+    # raise AssertionError("Because I am to poor for a proper break statement")
     mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 1)
     mdl1.prep()
 
-    # mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
-    # mdl2.prep()
+    mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
+    mdl2.prep()
 
-    # mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
-    # mdl3.prep()
+    mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
+    mdl3.prep()
 
 
     bucket = "all"
@@ -293,8 +296,8 @@ def generateAUCs():
 
     # Evaluate the 3 models
     results = sim.evaluateModelAUC([
-        # ('erweitertes Jaccard Modell', mdl2),
-        # ('kombiniertes Modell', mdl3),
+        ('erweitertes Jaccard Modell', mdl2),
+        ('kombiniertes Modell', mdl3),
         ('einfaches Jaccard Modell', mdl1)
     ], numOfTestStudents=10)
 
@@ -303,7 +306,7 @@ def generateAUCs():
     results.to_csv('Ergebnisse_Assistment_Jaccard.csv')
 
 def generateAUCComparison():
-    jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
+    jaccard = pd.read_csv('Masterarbeit\py\main\Ergebnisse_Jaccard.csv')['per_ke_auc']
     # parse the strings into dicts
     jaccard_kt = ast.literal_eval(jaccard[0]) # god forgive the cursed order inside the jaccard csv
     jaccard_kombi = ast.literal_eval(jaccard[1])
@@ -335,6 +338,9 @@ def generateAUCComparison():
     # Ordered keys
     keys = list(dkt_forget.keys())
 
+    # or select specific ones
+    keys = ["Thermische Energie", "Elektrische Energie", "Umwandlung"]
+
     # Values in proper order
     bkt_vals = [dkt[k] for k in keys]
     bkt_forget_vals = [dkt_forget[k] for k in keys]
@@ -355,7 +361,7 @@ def generateAUCComparison():
 
     plt.xticks(x, keys, rotation=90)
     plt.title("Vergleich der AUC-Werte pro Knowledge Element")
-    plt.legend()
+    plt.legend(loc="lower right")
     plt.tight_layout()
     plt.show()
 
@@ -418,7 +424,7 @@ def generateAUCBaselineComparison():
 # generateAUCBaselineComparison()
 # generateAUCComparison()
 # generateErrorFunctionPlot()
-generateBucketMethodMatrix()
+# generateBucketMethodMatrix()
 
-# generateOnePlot()
+generateOnePlot()
 # generateSolvingCurve()

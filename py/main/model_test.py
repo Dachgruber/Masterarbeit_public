@@ -322,10 +322,10 @@ class TestSimulation:
                     current_task = self.groundTruth.columns[self.n_currentTask]
                     present = self.getCurrentResults()
                     prediction = model.predict(present, current_task)
-                    print(f"CURRENT GT: {self.groundTruth}")
-                    truth = self.groundTruth.iloc[0][self.n_currentTask]
-                    print(f"PREDICTION VALUE: f{prediction}")
-                    print(f"TRUTH VALUE: f{truth}")
+                    # print(f"CURRENT GT: {self.groundTruth}")
+                    truth = self.groundTruth.iloc[0].iloc[self.n_currentTask]
+                    # print(f"PREDICTION VALUE: f{prediction}")
+                    # print(f"TRUTH VALUE: f{truth}")
                     # collapse KE scores
                     if isinstance(truth, dict):
                         for ke, val in truth.items():
