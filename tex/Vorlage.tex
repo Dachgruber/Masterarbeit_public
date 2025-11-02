@@ -27,8 +27,13 @@
 \renewcommand{\chaptermark}[1]{\markright{\ #1}}
 
 % korrekte Darstellung des Inhaltsverzeichnis (TableOfContents, TOC)
+% \usepackage{tocloft}% to configure the ToC 
+% \setlength{\cftsecnumwidth}{10em}% set the width to the section number in the ToC 
+
+\RedeclareSectionCommand[tocnumwidth=2.6em]{chapter}
 \BeforeStartingTOC{\pagestyle{empty}}
 \AfterStartingTOC{\thispagestyle{empty}}
+
 
 %=====================Schrift=========================
 \usepackage{lmodern}      			% Bessere Schrift in pdf
@@ -131,26 +136,36 @@
 
 \begin{document}
 \includepdf{titlepage/titlepage}
-\clearpage\shipout\null % weiße Seite, sodass der Bumms zusammenpasst
+%\clearpage\shipout\null % weiße Seite, sodass der Bumms zusammenpasst
 
 \tableofcontents
 %\cleardoubleoddpage
 \chapter{Zusammenfassung}
+Olaf ist doof. hehe.
+
+\begin{figure}[H]
+	\centering
+				\includegraphics[width=\textwidth, keepaspectratio] {img/example_pic.jpg}
+				
+				\captionsetup{format=plain}
+				\caption{Beispielfoto.jpg}
+	%\label{fig:uebersicht_ue}
+	\end{figure}
 \setcounter{page}{1}
 \chapter{Einleitung}
-Naturwissenschaftliche Grundbildung ist nach den aktuellen Bildungsstandards für den mittleren Schulabschluss ein wesentlicher Bestandteil der schulischen Allgemeinbildung \parencite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024}.Internationale Vergleichsstudien zeigen jedoch, dass nur ein Bruchteil der deutschen Schülerinnen und Schüler diese notwendige Grundbildung, insbesondere im naturwissenschaftlichem Bereich, erreicht \parencite{Prenzel.2007}. Einigkeit besteht darüber, dass eine stärkere Strukturierung des naturwissenschaftlichen Unterrichts nach übergordneten Konzepten den Lernerfolg fördert  \parencite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024,SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024b,SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024c,
-NationalResearchCouncil.2012, NationalAssessmentGoverningBoard.2024}. Diese sogenannten Basiskonzepte können das kumulative Lernen unterstützen, in dem sie Lernenden ermöglichen, Fachinhalte besser zu verknüpfen und zu verstehen \parencite{Neumann.2008}. \\
+Naturwissenschaftliche Grundbildung ist nach den aktuellen Bildungsstandards ein wesentlicher Bestandteil des mittleren Schulabschlusses \parencite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024}. Diese  Fähigkeit, sich in einer naturwissenschaftlich geprägten Welt sachgerecht orientieren zu können, wird international auch als \textit{Scientific literacy} aufgegriffen \parencite{Graber.2002}. Länderübergreifende Vergleichsstudien zeigen jedoch, dass nur ein Bruchteil der deutschen Schülerinnen und Schüler diese notwendige Grundbildung, insbesondere im naturwissenschaftlichem Bereich, erreicht \parencite{Prenzel.2007}. Es liegt damit nahe, ein tiefergehendes Verständnis darüber zu entwickeln, wie Lernende eine solche Grundbildung optimal erhalten und wie Lehrende diesen Prozess bestmöglichst unterstützen können.\\
+In der Forschung besteht Einigkeit darüber, dass eine stärkere Strukturierung des naturwissenschaftlichen Unterrichts nach übergordneten Konzepten den Lernerfolg fördert. Im deutschsprachigen Raum hat sich die Strukturierung nach sogenannten Basiskonzepten durchgesetzt, im anglo-amerikanischen Raum werden \textit{Core Ideas} oder \textit{Crosscutting Concepts} genutzt  \parencite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024,SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024b,SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024c,
+NationalResearchCouncil.2012, NationalAssessmentGoverningBoard.2024}. Solche Konzepte können das kumulative Lernen unterstützen, in dem sie Lernenden ermöglichen, Fachinhalte besser zu verknüpfen und zu durchdringen. \parencite{Neumann.2008}. \\
 
-Die systematische Erfassung solcher Lernentwicklungen erfolgt über \textit{Kompetenzentwicklungsmodelle} \parencite{Schecker.2006}, international meist als \textit{Learning Progression (LPs)} bezeichnet \parencite{Duschl.2007,Duncan.2018, Bernholt.2018}. \textit{LPs} sind hypothetische Modelle, die beschreiben, wie sich das Verständnis von Lernenden in zentralen Konzepten - sogenannten \textit{Core Ideas} - über die Zeit hinweg entwickelt. Sie dienen der Strukturierung von Standards, Lehrplänen und Unterricht und können damit ein effektives, individualisiertes Lernen unterstützen \parencite{Kaldaras.2024b}. Voraussetzung dafür ist die Entwicklung und empirische Validierung solcher Modelle, die bereits für verschiedene Basiskonzepte wie Energie oder Materie vorliegt \parencite{Neumann.2013, Alonzo.2009, Hadenfeldt.2014}.\\
-In jüngerer Zeit wird versucht, diese Modelle durch digitale Methoden weiterzuentwickeln. In Kombination mit innovativen Unterrichtsformen wie projektbasiertem Lernen \parencite{Krajcik.2014, Schneider.2020} und automatisierter Datenauswertung \parencite{Gobert.2015} entsteht ein neues Forschungsfeld, welches von \textcite{Kubsch.2022} unter den Begriff \textit{Learning Progression Analytics (LPA)} geführt wird. \textit{LPA} nutzt Techniken des maschinellem Lernens, um Lernverläufe automatisiert zu erfassen und zu analysieren. Beispiele sind Intelligente Tutoren-Systeme (ITS), die personalisierte Lernumgebungen schaffen \parencite{Li.2021, Ma.2014} oder Verfahren der generativen KI, die Feedback generieren \parencite{Nakamura.2016, Lee.2019, Zhu.2017} bzw. Muster in Schülerantworten identifizieren \parencite{Kaldaras.2024}. \\
+Grundbildung bedeutet aber auch gleichzeitig Kompetenz: Nach \textcite{Weinert.2014} sollen Lernende ihre kognitiven Fähigkeiten einsetzen können, um eben solche lernbereichspezifische Probleme wie die einer naturwissenschaftlichen geprägten Umwelt lösen zu können. Die Entwicklung einer solchen Kompetenz wird mit \textit{Kompetenzentwicklungsmodellen} \parencite{Schecker.2006, Neumann.2007} abgebildet, die international häufig unter den Begriff der \textit{Learning Progression (LPs)} fallen \parencite{Duschl.2007,Duncan.2018, Bernholt.2018}. \textit{LPs} nutzen außerdem zentrale Konzepte, um die Entwicklung entlang dieser Stolpersteine zu modulieren und mithilfe der Basiskonzepte breit in der Wissensbasis der Lernenden zu verankern. Sie dienen der Strukturierung von Standards, Lehrplänen und Unterricht und können damit ein effektives, individualisiertes Lernen unterstützen \parencite{Kaldaras.2024b}. Ein besonders relevantes Anwendungsfeld für Learning Progressions stellt das Basiskonzept Energie dar. Es gehört zu den vier Basiskonzepten des Kompetenzbereichs Fachwissen \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} und verknüpft verschiedene Teilgebiete der Physik, um Phänomene zu erklären und voherzusagen \parencite{Chen.2014} oder gesellschaftlich relevante Themen wie Klimawandel, Atomkraft oder globale Energieversorgung kompetent zu beurteilen \parencite{Martins.2020}. Empirische Befunde legen Forschungsbedarf nahe, da viele Lernende kein tragfähiges Energiekonzept entwickeln und ihr Wissen nur unzureichend transferieren können \parencite{DeWaters.2011, Kubsch.2019,Liu.2015}. \textcite{Neumann.2013} beschreiben hier eine mögliche \textit{Learning Progression} ausgehend von Energieformen über die Umwandlung bis hin zum Grundprinzip der Energieerhaltung, die in emprischen Studien vielversprechende Ergebnisse liefert \parencite{HerrmannAbell.2018, Yao.2017,Neumann.2013}.\\
 
-Ein besonders relevantes Anwendungsfeld für Learning Progressions stellt das Basiskonzept Energie dar. Es gehört zu den vier Basiskonzepten des Kompetenzbereichs Fachwissen \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} und verknüpft verschiedene Teilgebiete der Physik, um Phänomene zu erklären und voherzusagen \parencite{Chen.2014}. Darüber hinaus ist ein fundiertes Energiekonzept Voraussetzung, um gesellschaftlich relevante Themen wie Klimawandel, Atomkraft oder globale Energieversorgung kompetent zu beurteilen \parencite{Martins.2020}. Dennoch zeigen empirische Befunde, dass viele Lernende kein tragfähiges Energiekonzept entwickeln und ihr Wissen nur unzureichend transferieren können \parencite{DeWaters.2011, Kubsch.2019,Liu.2015}.\\
+Doch wie können \textit{LPs} großflächig in den Unterricht eingesetzt werden? Welchen Einfluss haben sie auf den Lernprozess? Und wo können Lernprozesse verbessert und ausgebaut werden? In Kombination mit innovativen Unterrichtsformen wie projektbasiertem Lernen \parencite{Krajcik.2014, Schneider.2020} und automatisierter Datenauswertung \parencite{Gobert.2015} entsteht hierzu ein neues Forschungsfeld, welches von \textcite{Kubsch.2022} unter den Begriff \textit{Learning Progression Analytics (LPA)} geführt wird. \textit{LPA} nutzt Techniken des maschinellem Lernens, um Lernverläufe automatisiert zu erfassen und zu analysieren. Beispiele sind Intelligente Tutoren-Systeme (ITS), die personalisierte Lernumgebungen schaffen \parencite{Li.2021, Ma.2014} oder Verfahren der generativen KI, die Feedback generieren \parencite{Nakamura.2016, Lee.2019, Zhu.2017} bzw. Muster in Schülerantworten identifizieren \parencite{Kaldaras.2024}. \\
 
-Um diese Lernprozesse gezielter zu fördern, ist es daher notwendig, die Entwicklung des Energiekonzepts genauer zu verstehen. \textcite{Neumann.2007} beschreiben diese Entwicklung in zwei Dimensionen - \textbf{Konzeptualisierung} und \textbf{Komplexität}. Das Verständnis von Energie wächst dabei von einfachen Energieformen über Umwandlung und Entwertung bis hin zur Erhaltung. Learning Progressions ermöglichen es, diesen Prozess detailliert zu modellieren und empirisch zu untersuchen \parencite{HerrmannAbell.2018, Yao.2017,Neumann.2013}.
 
 
 \section{Zielsetzung der Arbeit} % hier noch etwas mehr überführen von Learning Progressions zu dem Algorithmus
-Vor diesem Hintergrund untersucht die vorliegende Arbeit, wie sich das Wissen von Lernenden im Bereich Energie entwickelt und wie diese Entwicklung automatisiert erfasst werden kann. Ziel ist die Entwicklung eines mathematisch-technischen Modells, dass Lernverläufe innerhalb einer digitalen Unterrichtseinheit analysiert und auf dieser Basis Prognosen über weitere Lernfortschritte erstellt. Herfür wird ein Algorithmus entworfen, der die Wissensentwicklung innerhalb definierter Teilaspekte des Energiekonzepts beschreibt. Zur besseren Einordnung wird dieser Algorithmus mit etablierten Techniken des \textit{Knowledge Tracing} verglichen. Langfristig soll ein solches Modell dazu beitragen, Lernprozesse in digitalen Unterrichtseinheiten zu analyiseren, Lernschwierigkeiten frühzeitig zu erkennen und dadurch eine personalisierte Unterstützung zu ermöglichen.
+Hier versucht die vorliegende Arbeit an den aktuellen Forschungsstand anzusetzen. Es soll untersucht werden, wie sich das Wissen von Lernenden im Bereich Energie entwickelt, aber vor allem wie diese Entwicklung automatisiert erfasst werden kann. Hierfür wird ein Algorithmus entwickelt, der diese Wissensentwicklung innerhalb einer Beispielsituation zum Energiekonzept modelliert
+ soll,  und anschließend mit etablierten Techniken des \textit{Knowledge Tracing} verglichen. Langfristig soll ein solches Modell dazu beitragen, Lernprozesse in digitalen Unterrichtseinheiten zu analyiseren, Lernschwierigkeiten frühzeitig zu erkennen und dadurch eine personalisierte Unterstützung zu ermöglichen.
 
 
 
@@ -163,50 +178,56 @@ Nach der Kultusministerkonferenz (KMK) hat das Schulsystem den folgenden Auftrag
 	 ,,Schülerinnen und Schüler [...] zu mündigen Bürgerinnen und Bürgern [zu erziehen], die verantwortungsvoll, selbstkritisch und konstruktiv ihr berufliches und privates Leben gestalten und am politischen und gesellschaftlichen Leben teilnehmen können`` \parencite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2005}.
 \end{quotation}
 
-Dieser Bildungsauftrag wird durch die Formulierung von Bildungszielen konkretisiert, welche die von Lernenden zu erreichenden Kompetenzen festlegen. Unter Kompetenz versteht \textcite{Weinert.2014} die verfügbaren oder erlernbaren kognitiven Fähigkeiten, bestimmte lernbereichspezifische Probleme zu bewältigen und die gefundenen Lösungen erfolgreich einsetzen zu können. \\
- 
-In den Bildungsstandards für den mittleren Schulabschluss der \textcite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024d} wird naturwissenschaftliche Kompetenz in vier Bereiche gegliedert: \textbf{Fachwissen, Erkenntnisgewinnung, Kommunikation} und \textbf{Bewertung}. 
+Dieser Bildungsauftrag wird durch die Formulierung von Bildungszielen konkretisiert, welche die von Lernenden zu erreichenden Kompetenzen festlegen. \\
+Kompetenz ist dabei ein vielschichtiger Begriff. \textcite{Weinert.2014} versteht ihn als die verfügbaren oder erlernbaren kognitiven Fähigkeiten, bestimmte lernbereichspezifische Probleme zu bewältigen und die gefundenen Lösungen erfolgreich einzusetzen. In den Bildungsstandards für den mittleren Schulabschluss der \textcite{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2024d} wird (naturwissenschaftliche) Kompetenz in vier Bereiche gegliedert: \textbf{Fachwissen, Erkenntnisgewinnung, Kommunikation} und \textbf{Bewertung}. 
 Quer dazu werden drei Anforderungsbereiche beschrieben, die Aufgaben zur Kompetenzerfassung in diesen Bereichen mit einem Schwierigkeitsgrad verknüpfen.
-In der naturwissenschaftlichen Bildungsforschung wird Kompetenz häufig im Sinne der \textit{Scientific Literacy} verstanden \parencite{Graber.2002} - also die Fähigkeit, sich in einer durch Naturwissenschaft und Technik geprägten Welt sachgerecht zu orientieren und handlungsfähig zu sein, ohne in allen Bereichen Spezialwissen besitzen zu müssen.  Stattdessen sollte schulische Bildung auf die Vermittlung von einigen grundlegenden Konzepten, sogennante  \textit{Core Concepts}, fokussieren \parencite{Duschl.2007, Prenzel.2002}. \\
+In der internationalen Forschung wird der Kompetenzbegriff im naturwissenschaftlichem Bereich im Sinne der \textit{Scientific Literacy} verstanden \parencite{Graber.2002} - also die Fähigkeit, sich in einer durch Naturwissenschaft und Technik geprägten Welt sachgerecht zu orientieren und handlungsfähig zu sein, ohne in allen Bereichen Spezialwissen besitzen zu müssen.  Stattdessen sollte schulische Bildung auf die Vermittlung von einigen grundlegenden Konzepten, sogennante  \textit{Core Concepts}, fokussieren \parencite{Duschl.2007, Prenzel.2002}. \\
 
-Über die Bildungsstandards hinaus bieten fachspezifische Kompetenzmodelle eine feinere Ausdifferenzierung.  \textcite{Schecker.2006} unterscheiden dabei zwischen \textbf{Kompetenzstrukturmodellen}, die Aufbau und Dimension einer Kompetenz beschreiben, und \textbf{Kompetenzentwicklungsmodellen}, die deren zeitliche Entwicklung in Folge schulischer Lernprozesse abbilden \parencite[vgl.][]{Neumann.2007,Klieme.2003, Giest.2008}. Während für die Strukturmodelle häufig auf das Konstrukt der \textbf{Komplexität} in Aufgabenstellung oder Lernendenlösung rekurrieren \parencite{Einhaus.2007, Bernholt.2009, Commons.1998}, betonen Entwicklungsmodellen zusätzlich die Rolle von \textbf{Konzeptualisierungen}. Studien aus unterschiedlichen Schulstufen zeigen, dass sich das Verständnis typischerweise von alltagsnahen zu wissenschaftlich fundierten Konzeptualisierungen entwickelt \parencite{Beinbrech.2008,Liu.2005,Liu.2006}.\\
+Jede dieser Auffassungen von Kompetenz besitzt einen gemeinsamen Kern: Sie beruhen auf Modellen, die versuchen, Kompetenz abzubilden  \textcite{Schecker.2006} unterscheiden dabei zwischen \textbf{Kompetenzstrukturmodellen}, die Aufbau und Dimension einer Kompetenz beschreiben, und \textbf{Kompetenzentwicklungsmodellen}, die deren zeitliche Entwicklung in Folge schulischer Lernprozesse abbilden \parencite[vgl.][]{Neumann.2007,Klieme.2003, Giest.2008}. \\
+Strukturmodelle beschreiben Kompetenz statisch. Dabei wird häufig eine inhaltliche, eine tätigkeitsspezifische und eine fordernde Komponente unterschieden \parencite{Bernholt.2009}. \textcite{Neumann.2007} beschreiben beispielsweise die Dimensionen ,,Komplexität``, ,,kognitive Aktivität`` und ,,Leitideen``, die das Strukturmodell inhaltlich an den Unterricht eingliedern soll \parencite[vlg. a.][]{Einhaus.2007, Commons.1998}. \\
+Entwicklungsmodelle beschreiben hingegen die dynamischen Veränderungen der Kompetenz, z.B. aufgrund Lernsituationen. Daher sind sie aus fachdidaktischer Perspektive besonders interessant, da sie Einblicke in den Erwerb oder die Entwicklung von Kompetenzen im Schulunterricht geben können \parencite{Beinbrech.2008}. \textcite{Viering.2010} schlagen vor, das Strukturmodell von \textcite{Neumann.2007} um eine naheliegende Dimension zu erweitern: der Konzeptentwicklung. Sie soll respektieren, dass Kompetenz über verschiedene inhaltlichen Entwicklungsstufen stattfindet. Studien aus unterschiedlichen Schulstufen zeigen, dass sich die Konzeptentwicklung von alltagsnahen zu wissenschaftlich fundierten Konzeptualisierungen (,,Schülervorstellungen``) entwickelt \parencite{Beinbrech.2008,Liu.2005,Liu.2006}. % Ferner teilen sie Komplexität in Text- und Lösungskomplexität, um sowohl anspruchsvollere Aufgabenstellungen als auch Lösungswege abzubilden.
 
-Damit lässt sich festhalten: Kompetenzentwicklung findet entlang zentraler Konzepte einer Disziplin statt. Entscheidend ist nicht nur die steigende Komplexität der bearbeiteten Aufgaben oder gegebenen Lösungen, sondern vor allem zunehmend wissenschaftliche Konzeptualisierung \parencite{Neumann.2007}.
-Dieses Verständnis wird international unter dem Begriff der \textit{Learning Progressions (LPs)} diskutiert. \textit{LPs} sind lernbereichspezifisch und reduzieren die umfangreichen inhaltlichen Anforderungen eines Fachs auf zentrale Inhalte. Diese werden breit in Unterricht, Curriculum und Assesment implementiert und fördern so ein tiefergehendes, versatileres Verständnis \parencite{Duschl.2007,Stevens.2010,  Smith.2006}. \textit{LPs} werden in der Forschung theoretisch entwickelt, empirisch validiert und fortlaufend angepasst \parencite{Hess.2008}.
+%Diverse andere Studien haben sich mit der Entwicklungsmodellierung auseinandergesetzt \parencite[vgl.][]{Neumann.2007, Beinbrech.2008,Liu.2005,Liu.2006}. \\% Als ein wichtiger Begriff taucht das Konstrukt der \textbf{Konzeptualisierungen} auf. .\\
 
-Eine ergänzende Perspektive zur Kompetenzentwicklung bietet das Modell der \textit{Knowledge Integration}. Sie basiert auf der Annahme, dass Wissen in einem Netz strukturiert wird. Das Netz besteht aus untereinander verknüpften Bausteinen, dessen Aufbau in einem dynamischen Prozess fortlaufend über das Prinzip der \textit{Knowledge Integration} verändert werden kann.  Lernende erhalten so ein tiefergehendes Verständnis innerhalb einer Domäne \parencite{Clark.2013, Linn.2005}. Die Bausteine werden als \textit{Ideas} aufgefasst, welche Beobachtungen, Modellvorstellungen, Fakten etc. sein können. Sowohl aus Alltagserfahrungen als auch aus dem Schulunterricht können diese \textit{Ideas} miteinander auf unterschiedliche Art und Weise verknüpft werden. Über die Zeit erlernen die SuS neue Ideen und Verknüpfungen, bauen alte Verknüpfungen ab oder restrukturieren ihre bestehende Wissensbasis in ein neues, verbessertes Netz. Man spricht in diesem Falle von \textit{Conceptual Change} bzw. \textit{Growth}. Außerdem können Verknüpfungen zwischen zwei zunächst disjunkten Netzen entstehen, welche durch fortschreitender Vernüpfung zusammenwachsen können. Ferner wird beschrieben, dass Fehlvorstellungen in den Wissensnetzen als isolierte Inseln auftreten, in denen zentrale Verknüpfungen fehlen oder wissenschaftlich falsch gezogen wurden. Ziel einer Bildungseinrichtung sollte es also sein, den Lernenden die Konstruktion eines komplexen, Domänen-übergreifenden Wissensnetzes zu ermöglichen. Die Theorie beschreibt aber auch den Gegenfall: bei mangelnder Unterstützung entwickeln SuS nur kleine, fragmentierte Wissensinseln, welche nur wenige Bausteine beinhalten (vergleiche: \textit{Knowledge in pieces}, \textcite{diSessa.1988} ).\\
 
-Studien legen nahe, dass \textit{Core Concepts} zentrale Bausteine bilden können, die für die Vernetzung in und über Netze hinweg eine besonders wichtige Rolle spielen \parencite{Clark.2013}. Somit können in der Praxis sich die Perspektive der \textit{Knowledge Integration} und die \textit{Learning Progressions} ideal ergänzen \parencite{Kubsch.2023c}. \textcite{Neumann.2007} fassen diese Idee in einem Kompetenzentwicklungsmodell mit den zwei Dimensionen \textbf{Komplexität} und \textbf{Konzeptualisierung} zusammen. Lernende erweitern und vernetzen im Verlaufe der Kompetenzentwicklung ihre Wissensbasis, wodurch sie nicht nur die Konzeptualisierung der Leitideen weiter verfeinern, sondern auch fortschreitend komplexere Aufgabenstellungen erfolgreich lösen können  \parencite[siehe auch:][]{Viering.2010}. 
+Eine ergänzende Perspektive zur Kompetenzentwicklung bietet das Modell der \textit{Knowledge Integration}. Sie basiert auf der Annahme, dass Wissen in einem Netz strukturiert wird. Das Netz besteht aus untereinander verknüpften Bausteinen, dessen Aufbau in einem dynamischen Prozess fortlaufend über das Prinzip der \textit{Knowledge Integration} verändert werden kann.  Lernende erhalten so ein tiefergehendes Verständnis innerhalb einer Domäne \parencite{Clark.2013, Linn.2005}. Die Bausteine werden als \textit{Ideas} aufgefasst, welche Beobachtungen, Modellvorstellungen, Fakten etc. sein können. Sowohl aus Alltagserfahrungen als auch aus dem Schulunterricht können diese \textit{Ideas} miteinander auf unterschiedliche Art und Weise verknüpft werden. Über die Zeit erlernen die SuS neue Ideen und Verknüpfungen, bauen alte Verknüpfungen ab oder restrukturieren ihre bestehende Wissensbasis in ein neues, verbessertes Netz. Man spricht in diesem Falle von \textit{Conceptual Change} bzw. \textit{Growth}. Außerdem können Verknüpfungen zwischen zwei zunächst disjunkten Netzen entstehen, welche somit stückweise zusammenwachsen können. Ferner wird beschrieben, dass Fehlvorstellungen in den Wissensnetzen als isolierte Inseln auftreten, in denen zentrale Verknüpfungen fehlen oder wissenschaftlich falsch gezogen wurden. Ziel einer Bildungseinrichtung sollte es also sein, den Lernenden die Konstruktion eines komplexen, Domänen-übergreifenden Wissensnetzes zu ermöglichen. Die Theorie beschreibt aber auch den Gegenfall: bei mangelnder Unterstützung entwickeln SuS nur kleine, fragmentierte Wissensinseln, welche nur wenige Bausteine beinhalten (vergleiche: \textit{Knowledge in pieces}, \textcite{diSessa.1988} ).\\
+
+Studien legen nahe, dass \textit{Core Concepts} zentrale Bausteine bilden können, die für die Vernetzung in und über Netze hinweg eine besonders wichtige Rolle spielen \parencite{Clark.2013}. Sollte sich schulischer Unterricht auf diese \textit{Core Concepts} konzentrieren, könnte die Kompetenzentwicklung entlang einiger zentraler Ideen optimal stattfinden (vergleiche: ,,Konzeptentwicklung`` \textcite{Viering.2010}) und den Aufbau eines dichten, domänenübergreifenden Wissensnetzes fordern. Dieses Verständnis wird international unter dem Begriff der \textit{Learning Progressions (LPs)} diskutiert \parencite{Duschl.2007}. \textit{LPs} beschreiben Fachwissen, Fähigeiten und Kompetenzen zur Lösung von alltagsnahen Problemen  \parencite{Schwarz.2009, Smith.2006, Songer.2009} 
+Diese Inhalte werden in verschiedene Zwischenstufen geteilt, wobei die erste (niedrigste) und letzte (höchste) Stufe als ,,Anker``, also als Start- und Zielpunkt verstanden wird. Diese Zwischenstufen beschreiben sowohl das Verhalten der Lernenden (,,Welche Aufgaben sollen Schüler und Schülerinnen auf dieser Stufe bearbeiten können?``) als auch der Lehrenden (,,Wie muss der begleitende Unterricht aussehen, um diese Stufe zu erreichen?``) \parencite{Krajcik.2012}. Somit können sie das Curriculum grundlegend formen und über Klassenstufen hinweg ein tiefergehendes, versatileres Verständnis fördern \parencite{Duschl.2007,Stevens.2010,  Smith.2006}. \textit{LPs} werden in der Forschung theoretisch entwickelt, empirisch validiert und fortlaufend angepasst \parencite{Duschl.2007,Hess.2008}. Für verschiedene Basiskonzepte wie Energie oder Materie liegen bereits validierte Vorschläge vor \parencite{Neumann.2013, Alonzo.2009, Hadenfeldt.2014}.\\
+
+Somit können in der Praxis sich die Perspektive der \textit{Knowledge Integration} und die \textit{Learning Progressions} ideal ergänzen \parencite{Kubsch.2023c}. Lernende erweitern und vernetzen im Verlaufe der Kompetenzentwicklung ihre Wissensbasis, wodurch sie nicht nur die Konzeptualisierung der Leitideen weiter verfeinern, sondern auch fortschreitend komplexere Aufgabenstellungen erfolgreich lösen können  \parencite[siehe auch:][]{Viering.2010}. Es ist somit sinnvoll, bei der Beschreibung von Kompetenz und vor allem -entwicklung auf einzelne Bausteine einzugehen, die als hierachische Entwicklungsstufen die Kompetenzentwicklung beschreiben können. Die Entscheidung, welche Bausteine nun entscheidend sind, muss domänspezifisch erfolgen.
 
 
 \section{Kompetenz im Energiekonzept}
 
-In der Physikdidaktik wurden zwei zentrale Konzepte besonders stark beforscht: Materie \parencite{Andersson.1990}
-sowie  Energie \parencite{Duit.1986, Driver.1985}. Das Energiekonzept ist sowohl in den nationalen Bildungsstandards \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} als auch in internationalen Curricula \parencite{NationalResearchCouncil.2012} fest verankert. Im Sinne der \textit{Scientific Literacy} erlaubt es, sowohl physikalische Phänomenen wie das Fadenpendel zu verstehen als auch gesellschaftliche Fragestellungen wie die Energieversorgung oder den Klimawandel zu bearbeiten.\\
+Neben Materie \parencite{Andersson.1990} ist Energie \parencite{Duit.1986, Driver.1985} eins der zentralsten physikalischen Konzepte in der fachdidaktischen Forschung. In den nationalen Bildungsstandards \parencite{MinisteriumfurBildungWissenschaftundKulturdesLandesSchleswigHolstein.2022} sowie in internationalen Curricula \parencite{NationalResearchCouncil.2012} ist Energie als grundlegendes Thema in vielen Fachinhalten fest verankert. Im Sinne der \textit{Scientific Literacy} erlaubt es, sowohl physikalische Phänomenen wie das Fadenpendel zu verstehen \parencite{Chen.2014} als auch gesellschaftliche Fragestellungen wie die Energieversorgung oder den Klimawandel zu bearbeiten \parencite{Martins.2020}. Trotzdem legen aktuelle Studien nahe, dass viele Lernende im Verlauf ihrer Schulkarriere kein tragfähiges Energiekonzept entwickeln \parencite{DeWaters.2011, Kubsch.2019,Liu.2015}. Das Energiekonzept ist damit als Beispiel für die Analyse von Kompetenzentwicklung besonders interessant.\\
 
-Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen zum Energiekonzept erlernen sollten \parencite{Duit.1986,Neumann.2013,Chen.2014}: 
-\begin{itemize}
+Es ist als allgemeinen Konsens anzusehen, dass Lernende vier grundlegende Ideen zum Energiekonzept erlernen sollten, welche von \parencite{Liu.2005} erstmals postuliert wurden \parencite[vgl. a.][]{Duit.1986,Neumann.2013,Chen.2014}. 
+\begin{itemize}[itemsep=1pt, topsep=12pt, partopsep=0pt]
 	\item Energie tritt in verschiedenen Formen auf
 	\item Energie kann zwischen diesen Formen umgewandelt werden
 	\item Umwandlungen sind mit Entwertung verbunden
 	\item die Gesamtenergie bleibt erhalten 
 \end{itemize}	 
-Empirische Studien zeigen, dass diese Ideen idealerweise in einer festen Lernabfolge erworben werden: Lernende unterscheiden zunächst mehrere Energieformen, bevor sie Umwandlung und Entwertung verstehen. Die Energieerhaltung wird, wenn überhaupt, erst am Ende der Schulkarriere durchdrungen und verstanden \parencite{HerrmannAbell.2018,Neumann.2013,Lee.2010}. % Learning Progression noch erwähnen
- Damit eignet sich das Energiekonzept auf besonderer Weise als Beispiel für eine Learning Progression, da es so
- wohl domänspezifisch klar definiert als auch empirisch gut beforscht ist.\\
+Empirische Studien zeigen, dass diese Ideen hierachisch strukturiert sind. Das bedeutet, dass sie idealerweise in einer festen Lernabfolge erworben werden: Lernende unterscheiden zunächst mehrere Energieformen, bevor sie Umwandlung und Entwertung verstehen \parencite{Liu.2005}. Die Energieerhaltung wird, wenn überhaupt, erst am Ende der Schulkarriere durchdrungen und verstanden \parencite{HerrmannAbell.2018,Neumann.2013,Lee.2010}. \\ 
+
+Aus diesen Grundideen lässt sich daher eine \textit{Learning Progression} formen, die die Kompetenzentwicklung entlang dieser inhaltlichen Dimension beschreibt  \parencite{Neumann.2013}  % Learning Progression noch erwähnen
+
 
 \section{Learning Progression Analytics und das \textit{Knowledge Tracing} Problem}
 
-In den voherigen Abschnitten wurde erläutert, wie Kompetenz im naturwissenschaftlichem Sinne verstanden und mit domänspezifischen Modellen in ihrer Entwicklung beschrieben werden kann. \textcite{Kubsch.2022} schlagen nun vor, diese Modelle zusammen mit Erkenntnissen aus Lehrforschung und Technik zu kombinieren, um adaptive, individualisierte Lernumgebungen zu gestalten. Solche intelligente Lernplattformen zeigten in vergangenen Studien positive Effekte auf den Lernprozess \parencite{Polson.2013}. Sie basieren auf dem Prinzip, Lernprozesse mit hohem Betreuungsschlüssel (,,1-to-1 Tutoring``) individuell zu begleiten und damit positiv zu beeinflussen \parencite{Corbett.2001} - mithilfe von intelligenten Lernumgebungen kann dieses Prinzip digital skaliert und somit für alle Lernenden verfügbar gemacht werden. \\
-Dieses Forschungsfeld wird als \textit{Learning Progression Analytics} zusammengefasst \parencite{Kubsch.2022}. Neben der fachdidaktischen Fundierung (z.B. durch Frameworks wie der Storyline \parencite{Nordine.2019} oder projektbasiertem Lernen \parencite{Krajcik.2014}) stellt LPA die Herausfordeung, Lernverläufe automatisch zu erfassen und voherzusagen. \\ 
-\textit{Knowledge Tracing} bietet hier einen Ansatz, den Wissensstand der Lernenden zu modellieren und die Veränderung während des Lernens zu analysieren \parencite{Corbett.1995}. Das Produkt sind Algorithmen, die bei geeigneter Datenerhebung begründete Vermutungen zum Lernprozess erstellen können. Gelingt eine solche Modellierung, kann das System adaptive Entscheidungen treffen, z.B. zusätzliche Übungsaufgaben bei Lernschwächen auswählen oder gezieltes Feedback geben. Zu den bekanntesten Ansätzen gehören das klassische  Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} und das Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015}, welches auf KI-Verfahren setzt. Beide Verfahren sind auf großen Datensätzen validiert und zeigen vielversprechende Ergebnisse, die zur Datenanalyse im Rahmen von LPA genutzt werden können.\\
+In den voherigen Abschnitten wurde erläutert, wie Kompetenz im naturwissenschaftlichem Sinne verstanden und mit domänspezifischen Modellen in ihrer Entwicklung beschrieben werden kann. \textcite{Kubsch.2022} schlagen nun vor, mithilfe solcher Modelle digitale Lernumgebungen zu erstellen. Solche intelligente Lernplattformen zeigten in vergangenen Studien positive Effekte auf den Lernprozess \parencite{Polson.2013}. Sie basieren auf dem Prinzip, Lernprozesse mit hohem Betreuungsschlüssel (,,1-to-1 Tutoring``) individuell zu begleiten und damit positiv zu beeinflussen \parencite{Corbett.2001} - mithilfe von intelligenten Lernumgebungen kann dieses Prinzip digital skaliert und somit für alle Lernenden verfügbar gemacht werden. Gleichzeitig kann die Fülle an Daten, die innerhalb solcher Lernplattformen abfallen, verarbeitet werden, um wissenschaftliche Erkenntnisse über Lernprozesse und Fortschritte zu gewinnen. Sie nennen dieses Forschungsfeld \textit{Learning Progression Analytics} \parencite{Kubsch.2022}. \\
+
+Neben der fachdidaktischen Fundierung bei der Erstellung solcher Lernumgebungen (z.B. durch Frameworks wie der Storyline \parencite{Nordine.2019} oder projektbasiertem Lernen \parencite{Krajcik.2014}) stellt \textit{LPA} insbesondere die Herausforderung, wie aus den vorhandenen Daten Lernverläufe automatisch erfasst und z.B. zukünftige Leistungen in Abschlusstests vorhergesagt werden können. Informatisch bewegt man sich hier im Bereich der \textit{Learning Analytics (LA)} bzw. dem \textit{Educational Data Mining (EDM)} \parencite[für einen Überblick:][]{Romero.2020}. Während \textit{LA} sich auf das Erheben, Sammeln, Analyiseren und Interpretieren von Daten aus Lernsituationen bezieht \parencite{Lang.2017}, geht \textit{EDM} auf die Identifizierung von Mustern und Gewinnung von neuen Erkenntnissen aus großen vorhandenen Datensätzen ein \parencite{Bakhshinategh.2018,Romero.2013}. \\
 
 
+\textit{EDM} zeichnet sich vor allem daraus aus, dass informatisch wohldefinierte Probleme auf den Lernkontext angewendet werden \parencite{Romero.2020, Siemens.2012}. Als ein vielversprechende Lösung bietet \textit{Knowledge Tracing} hier einen Ansatz, den Wissensstand der Lernenden zu modellieren und die Veränderung während des Lernens zu analysieren \parencite{Corbett.1995}. Das Produkt sind Algorithmen, die bei geeigneter Datenerhebung begründete Vermutungen zum Lernprozess erstellen können. Gelingt eine solche Modellierung, kann ein aufbauendes System adaptive Entscheidungen treffen, z.B. zusätzliche Übungsaufgaben bei Lernschwächen auswählen oder gezieltes Feedback geben. Zu den bekanntesten Ansätzen gehören das klassische  Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} und das Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015}, welches auf modernere KI-Verfahren setzt. Beide Verfahren sind auf großen Datensätzen validiert und zeigen vielversprechende Ergebnisse, die zur Datenanalyse im Rahmen von LPA genutzt werden können.\\
 
 \section{Forschungsfragen}
-Die vorgestellten Ansätze verbinden fachdidaktische Theorien der Kompetenzentwicklung mit datenbasierten Modellen des Lernens. Learning Progressions bieten eine inhaltlich-theoretische Grundlage, um Lernprozesse entlang zentraler Konzepte - wie hier am Beispiel der Energie - zu beschreiben. Knowledge Tracing ermöglicht es, diese Lernprozesse algorithmisch zu erfassen und Vorhersagen über zukünftige Performanz zu treffen. \\
+Aus den vorgestellten Ideen zur Kompetenzmodellierung entsteht also ein fachdidaktisch-theoretischer Vorschlag, wie Kompetenzentwicklung beschrieben werden kann. Basierend auf diesen Beschreibungen lassen sich \textit{Learning Progressions} formulieren, die konkrete inhaltliche Domänen und Handlungsempfehlungen beschreiben. Wird diese Idee auf ein digitales Fundament gestellt, können über \textit{Learning Progression Analytics} und letzendlich \textit{Educational Data Mining} tiefgehende Erkenntnisse über Konzeptentwicklung, Kompetenz und letzendlich auch generelles Lernen gewonnen werden. \\
 
-Damit eröffnet sich die Perspektive, Learning Progressions als Grundlage für datenbasierte Lernstandsmodelle zu nutzen, die sich auch unter begrenzter Datenlage anwenden lassen. Ziel der vorliegenden Arbeit ist es, diesen theoretischen Zusammenhang empirisch zu prüfen und zu evaluieren, inwiefern sich Lernverläufe im Themenfeld Energie datenbasiert modellieren und zur Vorhersage von Lernerfolg einsetzen lassen.\\
+Es bleibt also die Aufgabe, konkrete algorithmische Lösungen für bestehende Datensätze zu entwickeln, um daraufhin aus dem Aufbau dieser Lösungen weitere Erkenntnisse zu ziehen. Ziel der vorliegenden Arbeit soll es nun sein, eine solche Lösung zu entwickeln und empirisch zu überprüfen. Aus den Ergebnissen sollen begründete Annahmen gemacht werden, wie die Kompetenzentwicklung im konkreten Beispiel beschrieben werden kann - und welche Beschreibung ggf. nicht ausreichend ist. Gleichzeitig wird evaluiert, inwieweit das entwickelte Modell für den praxisnahen Einsatz, z.B. zur Vorhersage von Lernerfolg, geeignet ist.\\
+
 
 Aufbauend auf den dargestellten theoretischen Grundlagen ergeben sich zwei leitende Forschungsfragen, die die vorliegende Arbeit strukturieren:
 \begin{enumerate}
@@ -217,24 +238,40 @@ Aufbauend auf den dargestellten theoretischen Grundlagen ergeben sich zwei leite
 
 \chapter{Methoden}
 \section{Kontext}
-Vom April 2021 bis zum März 2024 untersuchten Wissenschaftler und Wissenschaftlerinnen verschiedener Forschungsinstitute, inwieweit Interaktionsdaten von Lernenden genutzt werden können, um eine stärkere Individualisierung im naturwissenschaftlichem Schulunterricht zu schaffen. An diesem gennanten ,,ALICE``-Projekt (\textbf{A}nalyzing \textbf{L}earning for a more \textbf{I}ndividualized development of \textbf{C}ompetence in mathematics and science \textbf{E}ducation) waren Forschende vom Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik (IPN), das Leibniz-Institut für Wissensmedien (IWM) und das Leibniz-Institut für Bildungsforschung und Bildungsinformation (DIPF) sowie die Ruhr Universität Bochum (RUB) beteiligt \parencite{IPN.2021,DIPF.2024}.
+Als konkrete Beispielsituation soll ein Datensatz des Projekts ,,ALICE`` dienen. Unter dem Namen ,,\textbf{A}nalyzing \textbf{L}earning for a more \textbf{I}ndividualized development of \textbf{C}ompetence in mathematics and science \textbf{E}ducation`` untersuchten Wissenschaftler und Wissenschaftlerinnen verschiedener Forschungsinstitute, inwieweit Interaktionsdaten von Lernenden genutzt werden können, um eine stärkere Individualisierung im naturwissenschaftlichem Schulunterricht zu schaffen. Die dabei entstehenden Datensätze bieten aufgrund ihrer Struktur und ihrer Menge an Interaktionsdaten eine solide Grundlage, um algorithmische Lösungen im Sinne des \textit{EDM} zu entwickeln und zu evaluieren. Gleichzeitig bietet der Datensatz einen fachdidaktisch fundierten Hintergrund, da die zugrundeliegende Unterrichtseinheit auf Projektorientierung nach \textcite{Krajcik.2014} basiert und nach einem ECD-Framework entwickelt wurde \parencite{Kubsch.2024, Mislevy.2003}. \\
 
-Als ein Baustein dieses Großprojektes wurde eine zehn-wöchige Unterrichtseinheit zum Basiskonzept Energie entwickelt. Sie ist für die Sekundarstufe I (9./10. Jahrgang) konzipiert. Über den Verlauf von ca 20 vorbereiteten Unterrichtsstunden werden zentrale Aspekte wie Effizienz, Energietransport und -speicherung vermittelt und diskutiert. Die gesamte Unterrichtseinheit besteht aus drei Untereinheiten, den sogennanten \textit{Lesson-Sets}. Jedes dieser Sets wird in die einzelnen Unterrichtsstunden von jeweils 90-180 Minuten gegliedert, in denen eine oder mehrere Aufgaben, die \textit{Tasks} bearbeitet werden. Diese strukturierte Unterteilung folgt dem Prinzip des ECD4LPA-Frameworks nach \textcite{Kubsch.2022}, welches eine Erweiterung des klassischen ECD-Frameworks darstellt \parencite{Mislevy.2003}. Zwischen den \textit{Lesson-Sets} erfolgte ein \textit{Lesson-Set Level Assesment} - eine Art Zwischenstandsüberprüfung - und die gesamte Unterrichtseinheit ist mit einem Prä- und Posttest eingerahmt. Die Ergebnisse dieser Lernstandsprüfungen wurden nicht für diese Arbeit herangezogen.\\
+Das Projekt lief im Zeitraum vom April 2021 bis zum März 2024 und beschäftigte Forschende vom Leibniz-Institut für die Pädagogik der Naturwissenschaften und Mathematik (IPN), das Leibniz-Institut für Wissensmedien (IWM) und das Leibniz-Institut für Bildungsforschung und Bildungsinformation (DIPF) sowie die Ruhr Universität Bochum (RUB) \parencite{IPN.2021,DIPF.2024}. Als ein Baustein dieses Großprojektes wurde eine zehn-wöchige Unterrichtseinheit zum Basiskonzept Energie entwickelt und in diversen Schulen in der Sekundarstufe I (9./10. Jahrgang) durchgeführt. Über den Verlauf von ca 20 vorbereiteten Unterrichtsstunden werden entlang einer \textit{LP} für das Energiekonzept schrittweise die Konzeptentwicklung im Bereich Energie gefördert und gesellschaftlich zentrale Aspekte wie Effizienz, Energietransport und -speicherung diskutiert. \\
 
-Grundlage für diese Strukturierung ist zusätzlich die Projektorientierung nach \textcite{Krajcik.2014} bzw. dem Aufbau nach einer Storyline. Nach der Identifizierung der zu vermittelnden Kompetenzen werden Phänomene und Kontexte gesucht, die zusammen einen ansprechenden und motivierenden roten Faden durch die Unterrichtseinheit legen können. Außerdem wird der Unterrichtsflusses an einer sogennanten \textit{Driving Questions} orientiert. Diese Leitfrage: ,,Was ist die beste Energieversorgung unserer Schule?`` stellt damit das Fundament für mehrere \textit{Sub-Driving Questions}, die die einzelnen \textit{Lesson-Sets} strukturieren und ein phänomenologisches Lernen ermöglichen. Diese \textit{Sub-Driving Questions} lauten: ,,Welche Energieformen benötigen wir in unserer Schule und wie können diese verglichen werden?``, ,,Welche Eigenschaften besitzen Energieformen?`` und ,,Welche Energieformen bieten sich für unsere Schule an?``. Eine Übersicht über diese Strukturierung findet sich in Abbildung \ref{fig:uebersicht_ue}
 
 \begin{figure}[H]
 	\centering
 				\includegraphics[width=\textwidth, keepaspectratio] {img/uebersicht_ue.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die Unterrichtseinheit ist rekursiv in kleinere Subeinheiten gegliedert. Nach eine Post-Test bearbeiten die Lernenden drei \textit{Lesson-Sets (LS)}, welche einzelne \textit{Lessons (L)} mit mehreren \textit{Tasks(T)} beinhalten. Die Einheit schließt mit einem Post-Test ab. Die Grafik ist übersetzt entnommen aus \textcite{Wyrwich.2025}}
+				\caption{Die Unterrichtseinheit ist rekursiv in kleinere Subeinheiten gegliedert. Nach eine Prä-Test bearbeiten die Lernenden drei \textit{Lesson-Sets (LS)}, welche einzelne \textit{Lessons (L)} mit mehreren \textit{Tasks(T)} beinhalten. Die Einheit schließt mit einem Post-Test ab. Die Grafik ist übersetzt entnommen aus \textcite{Wyrwich.2025}}
 	\label{fig:uebersicht_ue}
 	\end{figure}
 
-Über den Verlauf der Unterrichtsstunden werden Aufgaben im Single-Choice, Multiple-Choice, Drag-and-Drop oder Freitext-Format im digitalen Arbeitsbuch bearbeitet, welche über die Lernplattform Moodle bereitgestellt werden \parencite{Dougiamas.2003}. Eine Aufgabe verfolgt dabei eine für die Aufgabe einzigartige \textit{Learning Performance (LP)}, welche vollständing (Score 2), teilweise (1) oder gar nicht (0) gezeigt werden kann. Weiter sind in der Aufgabe die Anwendung von wissenschaftlichen Arbeitsweisen, sogennanten \textit{Scientific Practicies} \parencite{Krajcik.2014} sowie die Arbeit in inhaltlichen Domänen, den \textit{Knowledge Elements}, gefordert. Pro \textit{Knowledge Element} oder \textit{Scientific Practice} kann in der Auswertung der Lösungen ein Score von 0-2 ähnlich der \textit{Learning Performance} vergeben werden.
+Abbildung \ref{fig:uebersicht_ue} zeigt die grundlegende Struktur der Unterrichseinheit. Die gesamte Einheit besteht aus drei Untereinheiten, den sogennanten \textit{Lesson-Sets}. Jedes dieser Sets wird in die einzelnen Unterrichtsstunden von jeweils 90-180 Minuten gegliedert, in denen eine oder mehrere Aufgaben, sogenannte \textit{Tasks}, bearbeitet werden.  Zwischen den \textit{Lesson-Sets} erfolgte ein \textit{Lesson-Set Level Assessment} - eine Art Zwischenstandsüberprüfung - und die gesamte Unterrichtseinheit ist mit einem Prä- und Posttest eingerahmt. Die Ergebnisse dieser Lernstandsprüfungen wurden nicht für diese Arbeit herangezogen.\\
+Zusätzlich wurde eine Orientierung an einer sogennanten \textit{Driving Questions} implementiert. Über eine Storyline (\parencite{Nordine.2019}) stellt eine Leitfrage: ,,Was ist die beste Energieversorgung unserer Schule?`` ein Fundament für mehrere \textit{Sub-Driving Questions}, die die einzelnen \textit{Lesson-Sets} strukturieren und ein phänomenologisches Lernen ermöglichen. Diese \textit{Sub-Driving Questions} lauten: ,,Welche Energieformen benötigen wir in unserer Schule und wie können diese verglichen werden?``, ,,Welche Eigenschaften besitzen Energieformen?`` und ,,Welche Energieformen bieten sich für unsere Schule an?``. \\
 
-Die genaue Strukturierung sowie die Inhalte der Unterrichtsstunden sind in einem Leitfaden für Lehrkräfte zusammengefasst \parencite{Wyrwich.n.d.}. Für Bewertung der Lösungen der Schüler und Schülerinnen ist für jede Aufgabe ein \textit{Scoring Guide} vorbereitet worden, welcher den Erwartungshorizont für die \textit{Knowledge Elements} sowie \textit{Scientific Practicies} vorgibt.
+Die zu analyiserenden Daten des Datensatzes entstammen aus den Bearbeitungen der einzelnen \textit{Tasks}. Eine \textit{Task} kann als Single-Choice, Multiple-Choice, Drag-and-Drop oder Freitext-Aufgabe vorliegen und wird grundsätzlich im digitalen Arbeitsbuch bearbeitet,  welches über die Lernplattform Moodle bereitgestellt werden \parencite{Dougiamas.2003}. Eine Aufgabe verfolgt dabei eine für die \textit{Task} einzigartige \textit{Learning Performance (LP)}, welche vollständing (Score 2), teilweise (1) oder gar nicht (0) gezeigt werden kann. Weiter sind in der Aufgabe die Anwendung von wissenschaftlichen Arbeitsweisen, sogennanten \textit{Scientific Practicies} \parencite{Krajcik.2014} sowie die Arbeit in inhaltlichen Domänen, den \textit{Knowledge Elements}, gefordert. Pro \textit{Knowledge Element} oder \textit{Scientific Practice} kann in der Auswertung der Lösungen ein Score von 0-2 ähnlich der \textit{Learning Performance} vergeben werden.
+
+Die genaue Strukturierung sowie die Inhalte der Unterrichtsstunden sind in einem Leitfaden für Lehrkräfte zusammengefasst \parencite{Wyrwich.n.d.}. Für Bewertung der Lösungen der Schüler und Schülerinnen ist für jede Aufgabe ein \textit{Scoring Guide} (siehe Abbildung \ref{fig:scoring_guide_part} und \ref{fig:scoring_guide_full} vorbereitet worden, welcher den Erwartungshorizont für die \textit{Knowledge Elements} sowie \textit{Scientific Practicies} vorgibt.
+\begin{table}
+	\begin{tabularx}{\textwidth}{cp{2cm}p{4cm}p{4cm}}
+		Score & Rule & Beschreibung & Beispiel \\
+		0 & Keine Nennung 					&	Begriff oder ähnliche Bedeutungen werden nicht genannt.	& - Energie ist verloren/ weg\\
+		1 & nicht zielgerichtete Verwendung	& Die SuS beschreiben, dass die Energie umgewandelt wurde, aber in falschem Zusammenhang	& - Die restliche Energie wurde in Lichtenergie umgewandelt\\
+
+		2 &	zielgerichtete Verwendung		& Die SuS beschreiben, dass die elektrische Energie umgewandelt wurde (in was ist irrelevant).	& - Die restliche Energie wurde umgewandelt\\
+		
+	\end{tabularx}
+	
+	\captionsetup{format=plain}
+	\caption{Ein Beispiel-\textit{Scoring-Guide} für das \textit{KE} ,,Umwandlung`` der Aufgabe 2.5.4. Die Bezeichnungen wurden leicht angepasst, ein vollständiges, unangepasstes Beispiel findet sich im Anhang unter Abbildung \ref{fig:scoring_guide_full}}
+	\label{fig:scoring_guide_part}
+\end{table}
 
 
 \section{Datengrundlage}
@@ -260,7 +297,7 @@ Im Schuljahr 2023/24 in Schleswig-Holstein besuchten insgesamt 49.283 Schülerin
 Die Single- und Multiple-Choice-Aufgaben sowie die Drag-and-Drop-Aufgaben wurden vom Moodle-System automatisch ausgewertet, die Freitextaufgaben sind von zwei unabhängigen Codierern basierend auf einem Coding-Manual codiert worden (Cohens Kappa $ \kappa =.70$ und $\kappa = .91$, \textcite{Wyrwich.2025}). Diese pseudonymisierten Daten wurden daraufhin aufbereitet und mithilfe der Python-Bibliotheken pandas und pytorch analysiert \parencite{McKinney.2010, Thepandasdevelopmentteam.2025,Paszke.2019}.  % Es wurden drei Ansätze zur Modellierung verfolgt: Ein selbstwentwickeltes Modell, welches auf den Koeffizienten nach \textcite{Jaccard.1902} basiert, sowie zwei vielversprechende Algorithmen der in der Literatur als \textit{Knowledge Tracing}-Familie bekannten Algorithmengruppe \parencite{Abdelrahman.2023,Corbett.1995,Piech.2015}
 
 \section{Verfahren}
-\subsection*{Das Jaccard-Index-Modell}
+\subsection*{Der Ähnlichkeitsansatz nach Jaccard}
 Im Verlaufe dieser Arbeit werden mehrere Modelle entwickelt, die auf dem Ähnlichkeitsindex nach \textcite{Jaccard.1902} basieren. Der \textbf{Jaccard-Index} ist ein Maß für die Ähnlichkeit zweier Mengen $A$ und $B$ und wird als das Verhältnis der Schnittmenge zur Vereinigungsmenge definiert (vgl. auch ,,Intersection-over-Union``, \textcite{Subramanyam.2021}):
 
 $$ J(A,B) = \frac{\abs{A \cap B}}{ \abs{A \cup B}}$$
@@ -301,19 +338,18 @@ Im Verlaufe der Unterrichtseinheit werden die Aufgabenknoten schrittweise mit de
 
 
 \subsection*{Die Erweiterung zum \textit{Knowledge Tracing}}
-Diese Basisversion ist mathematisch simpel, weist jedoch mehrere Einschränkungen auf. Bei der Vorhersage, die alleine auf einem Ähnlichkeitswert zwischen zwei Aufgaben basiert, gehen Informationen über die Lernentwicklungen in einzelnen \textit{Knowledge Elements} verloren. Das Modell behandelt alle Aufgaben und \textit{KEs} gleich und kann somit individuelle Lernfortschritte nicht abbilden. \\
+Diese Basisversion ist mathematisch simpel, weist jedoch mehrere Einschränkungen auf. Bei der Vorhersage, die alleine auf einem Ähnlichkeitswert zwischen zwei Aufgaben basiert, gehen Informationen über die Lernentwicklungen in einzelnen \textit{Knowledge Elements} verloren. Das Modell behandelt alle Aufgaben und \textit{KEs} gleich und kann somit nicht abbilden, ob individuelle Lernfortschritte zu verzeichnen sind. \\
 
-Dies steht im Widerspruch zu einer zentralen Annahme des Lernens: Lernende, die in der Vergangenheit ein bestimmtes \textit{KE} gut bearbeitet haben, werden mit hoher Wahrscheinlichkeit auch zukünftig gute Leistungen in diesem Bereich zeigen \parencite{Corbett.1995, Pavlik.2009}. 
+Dies steht im Widerspruch zu einer zentralen Annahme des Lernens: Lernende, die in der Vergangenheit einen Bereich gut bearbeitet haben, können mit hoher Wahrscheinlichkeit auch zukünftig gute Leistungen in diesem Bereich zeigen \parencite{Corbett.1995, Pavlik.2009}. Diese Annahme lässt sich auf die Idee der \textit{KEs} übertragen. Außerdem werden Leistungen in häufig genutzten \textit{KEs} aussagekräftiger sein als in \textit{KEs}, welche zum ersten Mal auftauchen \parencite{Piech.2015}. Daher ist es sinnvoll, die Wissensentwicklung über die einzelnen \textit{Knowledge Elements} differenzierter zu betrachten und damit die Prognose dynamischer und individueller zu gestalten \parencite{Khajah.2014}, ähnlich den Algorthmen des \textit{Knowledge Tracing (KT)}.\\
 
-Außerdem werden Leistungen in häufig genutzten \textit{KEs} aussagekräftiger sein als in \textit{KEs}, welche zum ersten Mal auftauchen \parencite{Piech.2015}. Daher ist es sinnvoll, die Wissensentwicklung über die einzelnen \textit{Knowledge Elements} differenzierter zu betrachten und damit die Prognose dynamischer und individueller zu gestalten \parencite{Khajah.2014}.
-\\
+Das um diesen Aspekt erweiterte Modell verfolgt also die \textit{Knowledge Elements} der bereits bearbeiteten Aufgaben. Für jedes \textit{KE} werden die Vorkommen gezählt sowie die zugehörige \textit{Scores} der Lernenden kumuliert. Für eine neue Aufgabe kann erneut durch eine gewichtete Summe der bisherigen\textit{(KE-)Scores} eine Vorhersage gebildet werden. Dabei dienen die Häufigkeiten der jeweiligen \textit{KEs} - also der Grad ihrer bisherigen Bearbeitung (,,Beherrschung``, \textit{Mastery}) -  als Gewichte. \\
 
-Das um diesen Aspekt erweiterte Modell verfolgt also die \textit{Knowledge Elements} der bereits bearbeiteten Aufgaben. Für jedes \textit{KE} werden die Vorkommen gezählt sowie die zugehörige \textit{Scores} der Lernenden kumuliert. Für eine neue Aufgabe kann erneut durch eine gewichtete Summe der bisherigen\textit{(KE-)Scores} eine Vorhersage gebildet werden. Dabei dienen die Häufigkeiten der jeweiligen \textit{KEs} - also der Grad ihrer bisherigen Bearbeitung (,,Beherrschung``, \textit{Mastery}) -  als Gewichte. Um nun unterschiedliche ,,Mengen`` an \textit{Knowledge Tracing} zu analysieren, wird der resultierende Wert wird dann mit dem Wert der ,,Basis-Version`` verrechnet.
+Die Erweiterung selbst nutzt nicht den Jaccard-Index für ihre Prognosen. Um nun unterschiedliche ,,Mengen`` an \textit{Knowledge Tracing} zu analysieren, wird der resultierende \textit{Knowledge Tracing}-Wert mit dem Jaccard-basiertem Wert verrechnet. Daher werden beide Versionen - sowohl die ,,Basis-Version`` ohne \textit{KT} als auch die erweiterte Version mit \textit{KT} - als Varianten des Jaccard-Modells geführt.
 
 \subsection*{Baysian und Deep Knowledge Tracing}
 Neben dem beschriebenen Jaccard-basierten Ansätzen wurden zur Einordnung zwei weitere, in der Literatur etablierte Modelle implementiert und zum Vergleich herangezogen: das klassische Baysian Knowledge Tracing (BKT) nach \textcite{Corbett.1995} und die modernere Erweiterung Deep Knowledge Tracing (DKT) nach \textcite{Piech.2015}. 
 
-Beim BKT wird die Wissensentwicklung in einem Markov-Modell erfasst. Jedes lernbare Element (im orginalen Paper von \textcite{Corbett.1995} als \textit{Coding Rule} beschrieben) kann sich in zwei Zuständen befinden: erlernt oder nicht-erlernt. Das Erlernen eines Elements erfolgt entweder vor der Aufgabenbearbeitung ( z.B. durch eines Einführungstextes) oder während einer geeigneten Lerngelegenheit (z.B. beim Bearbeiten einer Aufgaben). Ein Vergessen von Elementen wird in der ursprünglichen Modellvariante des BKT nicht berücksichtigt. Während der Aufgabenbearbeitung erfasst das BKT-Modell die Wahrscheinlichkeit, mit der ein Element bereits erlernt wurde - also den Übergang vom nicht-erlernten zum erlernten Zustand. Dabei werden zwei typische Fehlerquellen berücksichtigt: Ein Lernender kann trotz Kenntnis eines Elements eine Aufgabe falsch lösen  (benannt als \textit{,,Slip``}) oder eine Aufgabe richtig beantworten, obwohl er das Element noch nicht beherrscht. (\textit{,,Guess``}).\\
+Beim BKT wird die Wissensentwicklung in einem Markov-Modell erfasst. Jedes lernbare Element (im orginalen Paper von \textcite{Corbett.1995} als \textit{Coding Rule} beschrieben) kann sich in zwei Zuständen befinden: erlernt oder nicht-erlernt. Das Erlernen eines Elements erfolgt entweder vor der Aufgabenbearbeitung ( z.B. durch eines Einführungstextes) oder während einer geeigneten Lerngelegenheit (z.B. beim Bearbeiten einer Aufgaben). Ein Vergessen von Elementen wird in der ursprünglichen Modellvariante des BKT nicht berücksichtigt. Während der Aufgabenbearbeitung erfasst das BKT-Modell die Wahrscheinlichkeit, mit der ein Element bereits erlernt wurde - also den Übergang vom nicht-erlernten zum erlernten Zustand. Dabei werden zwei typische Fehlerquellen berücksichtigt: Ein Lernender kann trotz Kenntnis eines Elements eine Aufgabe falsch lösen  (benannt als \textit{,,Slip``}) oder eine Aufgabe richtig beantworten, obwohl er das Element noch nicht beherrscht (\textit{,,Guess``}).\\
 
 Das DKT erweitert diesen Ansatz grundlegend. \textcite{Piech.2015} gehen davon aus, dass Lernen nicht binär (,,gelernt``/,,nicht-gelernt``) abgebildet werden kann, sondern von einer Vielzahl weiterer Faktoren wie Material, Kontext, Zeitpunkt der Unterrichtsstunde etc. abhängt. Um diese komplexen Abhängigkeiten zu modellieren, setzt DKT auf sogennante \textit{Recurrent Neural Networks} (\textit{RNN}), die aus den Sequenzen der Schülerlösungen latente Abhängigkeitsstrukturen und Zusammenhänge erlernen können. Damit entfällt die manuelle Codierung von Aufgaben in \textit{KEs} - das Modell lernt die relevanten Wissenseinheiten direkt aus den Rohdaten der Schülerlösungen (\textit{End-to-End-Learning}, vgl. \textcite{LeCun.2015}).
 
@@ -337,21 +373,50 @@ Ein fiktiver „Sim-Schüler“ bearbeitet Aufgaben nacheinander in aufsteigende
 
 
 
-Im Programm wird dazu zufällig ein Datensatz aus den vorliegenden Schülerlösungen ausgewählt und als ,,Sim-Schüler $S$`` gespeichert (Vergleiche den Algorithmus: \ref{alg:Teststimulation}). Jede Aufgabe besitzt nun eine von $S$ definierte Lösung mit einem zugehörigen Score (\textit{ground truth}). In sogenannten \textit{steps}, die die Zeitpunkte $t$ der Bearbeitung simulieren, werden schrittweise die bereits gelösten Aufgaben dem Modell übergeben. Auf Basis dieser bekannten Lösungen erstellt das Modell eine Vorhersage (\textit{predicition}) für die nächste Aufgabe. Die Abweichung zwischen Vorhersage und tatsächlicher Leistung wird als Fehler gespeichert. Nach Abschluss der Simulation über alle Aufgaben und Testschüler können die mittleren Abweichungen pro Zeitschritt ausgewertet und grafisch dargestellt werden.\\
+Im Programm wird dazu zufällig ein Datensatz aus den vorliegenden Schülerlösungen ausgewählt und als ,,Sim-Schüler $S$`` gespeichert (siehe Algorithmus \ref{alg:Teststimulation}). Jede Aufgabe besitzt nun eine von $S$ definierte Lösung mit einem zugehörigen Score (\textit{ground truth}). In sogenannten \textit{steps}, die die Zeitpunkte $t$ der Bearbeitung simulieren, werden schrittweise die bereits gelösten Aufgaben dem Modell übergeben. Auf Basis dieser bekannten Lösungen erstellt das Modell eine Vorhersage (\textit{predicition}) für die nächste Aufgabe. Die Abweichung zwischen Vorhersage und tatsächlicher Leistung wird als Fehler gespeichert. Nach Abschluss der Simulation über alle Aufgaben und Testschüler können die mittleren Fehler pro Zeitschritt ausgewertet und z.B. als Kurve der Genauigkeit pro bearbeitete Aufgabe grafisch dargestellt werden. \\
+
+\begin{algorithm}
+	\caption{Simulation}
+	\label{alg:Teststimulation}
+	\begin{algorithmic}
+		\Function{evaluateModel}{$model, numOfTestStudents$}
+			\State performancePerStep $\gets$ Array der Länge $|\,$groundTruth.columns$|$ mit Nullen
+	
+			\For{$n\_std \gets 1$ bis numOfTestStudents}
+				\State groundTruth $=$ loadGroundTruth()
+	
+				\For{$stp \gets 1$ bis $|\,$groundTruth.columns$|$}
+					\State present $=$ getCurrentResults()
+					\State prediction $=$ model.predict(present)
+	
+					\State error  $=$ scorePredictions(groundTruth, prediction)
+					
+	
+					\State performancePerStep[stp] $=$ performancePerStep[stp] + error
+					\State step()
+				\EndFor
+			\EndFor
+	
+			\State performancePerStep $=$  performancePerStep / numOfTestStudents
+			\State \Return performancePerStep
+		\EndFunction
+	\end{algorithmic}
+	\end{algorithm}
 
 % Dieser Scheiß gehört in den Methodenteil
-Die Bearbeitungsquote der Lernenden ist im Datensatz stark heterogen verteilt (vgl. Abschnitt \ref{sec:Daten}). Viele Lernende bearbeiten weniger als 20 Aufgaben, während nur wenige nahezu alle Aufgaben ($>50$) abschließen. Um diese Ungleichheit systematisch zu untersuchen, wurden die Lernenden anhand ihrer Bearbeitungsquote $B$ in vier disjunkte Gruppen (\textit{Buckets}), eingeteilt:
+Die Bearbeitungsquote der Lernenden ist im Datensatz stark heterogen verteilt (vgl. Abschnitt \ref{sec:Daten}). Viele Lernende bearbeiten weniger als 20 Aufgaben, während nur wenige nahezu alle Aufgaben ($>50$) abschließen. Um diese Ungleichheit systematisch zu untersuchen, wurden die Lernenden anhand ihrer Bearbeitungsquote $B$ in vier disjunkte Gruppen (\textit{Buckets}) eingeteilt:
 
 \begin{itemize}
-\item ,,cold``: $B < 20$ Aufgaben, ,,Kaltstart`` der Modelle
+\item ,,cold``: $B < 20$ Aufgaben, ,,Kaltstart`` der Modelle mit sehr wenig Daten
 \item ,,mid``: $21 < B < 40$ Aufgaben
 \item ,,long``: $41 < B < 55$ Aufgaben
 \item ,,complete``: $B > 55$ Aufgaben, fast alle Aufgaben wurden bearbeitet.
 \end{itemize}
 In der Standardoption wurden alle Modelle mit allen Buckets, also über den gesamten Datensatz, evaluiert. Zusätzlich erfolgte eine Evaluation für jeden Bucket separat. Nicht bearbeitete Aufgaben wurden gemäß üblicher Bewertungspraxis als Score = 0 gewertet (unabhängig vom Grund der Nichtlösung).
 
+
 %Die Scheiße gehört auch in den Methodenteil
-Als weiterer Hyperparameter wurde die Fehlerfunktion variiert. Sie bestimmt, wie stark Abweichungen zwischen Vorhersage und tatsächlichem Score gewichtet werden. Untersucht wurden sechs etablierte Funktionen: Exponential, Linear, Gauß, Sigmoid, MSE sowie die Stufenfunktion (,,Accuracy``, ACC)
+Als weiterer Parameter wurde die Fehlerfunktion variiert. Sie bestimmt, wie stark Abweichungen zwischen Vorhersage und tatsächlichem Score gewichtet werden. Untersucht wurden sechs etablierte Funktionen: Exponential, Linear, Gauß, Sigmoid, MSE sowie die Stufenfunktion (,,Accuracy``, ACC)
 
 \begin{itemize}
 \item Exponential:  $S = \exp( \frac{-|d|}{ 0.25})$
@@ -381,44 +446,18 @@ Abbildung \ref{fig:fehlerfunktionen} zeigt eine Übersicht über die Verläufe d
 
 % Dieses Testprogramm dient als simulierte Einsatzumgebung, um die Verfahren in einer praxisnahen Art und Weise zu testen und zu evaluieren. Es wurden nun mehrere Modelle implementiert, die jeweils die dargestellten Daten erhalten und basierend auf den vorgestellten Verfahren eine Prognose errechnen. 
 
-\begin{algorithm}
-\caption{Simulation}
-\label{alg:Teststimulation}
-\begin{algorithmic}
-	\Function{evaluateModel}{$model, numOfTestStudents$}
-		\State performancePerStep $\gets$ Array der Länge $|\,$groundTruth.columns$|$ mit Nullen
-
-		\For{$n\_std \gets 1$ bis numOfTestStudents}
-			\State groundTruth $=$ loadGroundTruth()
-
-			\For{$stp \gets 1$ bis $|\,$groundTruth.columns$|$}
-				\State present $=$ getCurrentResults()
-				\State prediction $=$ model.predict(present)
-
-				\State error  $=$ scorePredictions(groundTruth, prediction)
-				
-
-				\State performancePerStep[stp] $=$ performancePerStep[stp] + error
-				\State step()
-			\EndFor
-		\EndFor
-
-		\State performancePerStep $=$  performancePerStep / numOfTestStudents
-		\State \Return performancePerStep
-	\EndFunction
-\end{algorithmic}
-\end{algorithm}
 
 
-\subsection*{Jaccard-Index-Modell}
 
+\subsection*{Das Basis-Jaccard-Modell}
+\label{sec:JaccardBasis}
 Jede Aufgabe $A$ beinhaltet eine Menge $M$ an geforderten \textit{Knowledge Elements}. Diese Information kann aus den zugrundeliegendem Datensatz abgeleitet werden: Für jedes \textit{KE} jeder Aufgabe liegt pro Lernender ein \textit{Score} vor, selbst wenn die Aufgabe fehlerhaft oder vollständig nicht bearbeitet wurde (\textit{Score} $=0$). Aus einem Datensatz können also für jede Aufgabe $A$ die notwendigen \textit{Knowledge Elements} gezählt und als Menge gespeichert werden. \\
 Vergleicht man nun zwei Aufgaben $A_1$ und $A_2$, ergibt sich aus den Mengen $M_1$ und $M_2$ der Jaccard-Index. Werden alle Aufgaben paarweise verglichen, ergibt sich die Jaccard-Matrix $J = A \crossproduct A$ mit einem Index für jede mögliche Kombination. Aufgrund der Symmetrie des Jaccard-Indexes handelt es sich um eine Dreiecksmatrix. 
 
 Für eine Vorhersage zu einer neuen Aufgabe $A_{neu}$ werden alle bisherigen Aufgabenlösungen eines Lernenden herangezogen. Jede gelöste Aufgabe wird hierfür durch einen Score im Intervall $[0,1]$ bewertet, welche als normierter Mittelwert der einzelnen \textit{KE-Scores} gesehen werden kann. Anschließend wird für die Aufgabe $A_{neu}$ die entsprechende Spalte $J_{A_{neu}}$ aus der Jaccard-Matrix $J$ ausgewählt. Der Prognosewert für $A_ {neu}$ ergibt sich nun aus einer gewichteten Summe der bisherigen Scores  (Zeilenindex $i$) gewichtet mit den Jaccard-Indices $J_{i,A_{neu}}$. Formal handelt es sich hierbei um das Skalarprodukt aus dem Gewichtsvektor $\vec{w} = J_{A_{neu}}$ und dem Scorevektor $\vec{S}$. In der Netzwerk-Visualisierung würde dies das Summieren aller Nachbarknoten mit dem Gewicht der eingehenden Kanten bedeuten.\\
 %Hier bedarf es noch eine Visualisierung denke ich
 
-\subsection*{Erweiterung durch Knowledge Tracing}
+\subsection*{Das erweiterte Jaccard-Modell}
 Für jedes \textit{KE} werden drei Größen während der Simulation fortlaufend aktualisiert:
 \begin{enumerate}
 	\item \textit{mastery}: der Mittelwert von allen bisherigen Scores des jeweiligen \textit{KE}. Interpretiertbar als Maß dafür, wie gut ein Lernender dieses Element aktuell beherrscht.
@@ -434,7 +473,7 @@ $$ contrib = confidence * ke\_mastery[ke] + (1-confidence) * 0.5 $$
 
 
 Mit steigender \textit{confidence} gewinnt der individuelle \textit{mastery}-Wert an Einfluss, während bei dünner Datenlage (z.B. zu Beginn der Unterrichtseinheit) stärker ein neutraler Baseline-Wert (0.5, ,,Coinflip-Baseline``,, \textcite{Goodfellow.2016} )
-herangezogen wird. Es ensteht ein Beitragswert pro \textit{KE} (vgl. Abbildung \ref{fig:prognose_prediction}) Durch Mittelung dei Beitragswerte über alle KEs von $A_{neu}$ ergibt sich ein einzelner Prognosewert. 
+herangezogen wird. Es ensteht ein Beitragswert pro \textit{KE} (vgl. Abbildung \ref{fig:prognose_prediction}) Durch Mittelung der Beitragswerte über alle KEs von $A_{neu}$ ergibt sich ein einzelner Prognosewert. 
 
 
 \begin{figure}[H]
@@ -453,12 +492,12 @@ Ein ,,Vermischungsfaktor`` (\textit{blendingRatio}) dient nun als Stellschraube,
 
 $$pred = (self.blendingRatio * base\_pred + (1-self.blendingRatio) * ke\_adjusted)  $$
 
-Für \textit{blendingRatio} $= 1$ agiert das Modell vollständig nach dem Funktionsprinzip des Jaccard-Ansatzes. Bei \textit{blendingRatio} $= 0$ wird die Vorhersage vollständig aus der \textit{Knowledge-Tracing}-Erweiterung. Werte $\in ]0,1[$ beschreiben eine Kombination dieser Ansätze.
+Für \textit{blendingRatio} $= 1$ agiert das Modell vollständig nach dem Funktionsprinzip des Basis-Jaccard-Ansatzes (siehe Abschnitt \ref{sec:JaccardBasis}). Bei \textit{blendingRatio} $= 0$ wird die Vorhersage vollständig aus der \textit{Knowledge-Tracing}-Erweiterung gezogen. Werte $\in ]0,1[$ beschreiben eine Kombination dieser Ansätze.
 
 \subsection*{Baysien Knowledge Tracing}
 
-Um die Jaccard-Modelle mit etablierten Methoden aus der Literatur zu vergleichen, wurde zunächst eine neue Berechnungsmetrik eingeführt: die ROC-Kurve. Eine ROC-Kurve zeigt die Rate der Treffer (\textit{true positive rate}) gegen die Rate der Typ-I-Fehler (\textit{false positive rate}) an und zeigt damit das Verhalten eines binären Klassifikators bei der Prognose von Klassenzugehörigkeit an. Wird die Fläche unter dieser ROC-Kurve (\textit{Area-Under-the-Curve, AUC}) berechnet, kann eine einzelne Metrik zum Vergleich unterschiedlicher Modelle genutzt werden. Ein Wert von $AUC = 0.5$ gilt dabei als neutraler Basiswert zur Interpretation, da ein zufälliger Klassifikator eine diagnonale mit $AUC = 0.5$ erzeugen würde (,,Coinflip-Baseline``, \textcite{Goodfellow.2016}) Dieser Wert hat sich in der Forschung als simple Vergleichszahl für generelle Performanz bei Vorhersagemodellen etabliert \parencite{Junge.2018}.\\
-Hierfür wurde der Datensatz mit einer neuen Spalte erweitert: Jedes \textit{Knowledge Element} erhielt ein neues Label: ,,bestanden`` für einen erreichten Score $ > 0$, ,,nicht bestanden`` für Score $ = 0$. Diese Einteilung wurde gewählt, um die Größen der Klassen ,,bestanden`` und ,,nicht-bestanden`` auszubalancieren. Ein Modell soll nun die Wahrscheinlichkeit generieren, dass der Lernende das nächste Knowledge Element erfolgreich zeigt (,,bestanden``, Score $> 0$). Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
+Um die Jaccard-Modelle mit etablierten Methoden aus der Literatur zu vergleichen, wurde zunächst eine neue Berechnungsmetrik eingeführt: die ROC-Kurve. Eine ROC-Kurve zeigt die Rate der Treffer (\textit{true positive rate}) gegen die Rate der Typ-I-Fehler (\textit{false positive rate}) an und beschreibt damit das Verhalten eines binären Klassifikators bei der Prognose von Klassenzugehörigkeiten. Wird die Fläche unter dieser ROC-Kurve (\textit{Area-Under-the-Curve, AUC}) berechnet, kann eine einzelne Metrik zum Vergleich unterschiedlicher Modelle genutzt werden. Ein Wert von $AUC = 0.5$ gilt dabei als neutraler Basiswert zur Interpretation, da ein zufälliger Klassifikator eine diagnonale mit $AUC = 0.5$ erzeugen würde (,,Coinflip-Baseline``, \textcite{Goodfellow.2016}) Dieser Wert hat sich in der Forschung als simple Vergleichszahl für generelle Performanz bei Vorhersagemodellen etabliert \parencite{Junge.2018}.\\
+Zur Generierung von AUC-Werten müssen die Modelle als Klassifikator getestet werden. Hierfür wurde der Datensatz mit einer neuen Spalte erweitert: Jedes \textit{Knowledge Element} erhielt ein neues Label: ,,bestanden`` für einen erreichten Score $ > 0$ und ,,nicht bestanden`` für Score $ = 0$. Diese Einteilung wurde gewählt, um die Größen der Klassen ,,bestanden`` und ,,nicht-bestanden`` auszubalancieren. Ein Modell soll nun die Wahrscheinlichkeit generieren, dass der Lernende das nächste Knowledge Element erfolgreich zeigt (,,bestanden``, Score $> 0$). Dies entspricht dem Durchlaufen des Testprogramms mit einer Stufenfunktion als Fehlerfunktion.\\
 
 Das BKT-Modell wurde mithilfe der \textit{pyBKT}-Bibliothek von \textcite{Badrinath.2021} implementiert. Diese Implementierung besitzt zwei wesentliche Vorteile gegenüber anderen Implementationen: Effizienzverbesserung und Erweiterung durch unterschiedliche BKT-Varianten. Die Authoren beschreiben eine 4-fache Geschwindigkeitsverbesserung gegenüber dem Vorläufer ,,xBKT`` von \textcite{Xu.2015} und sogar bis zu 30.000-fach gegenüber der häufig genutzten Standard-Implementation ,,Bayes Net Toolbox`` für MATLAB \parencite{Murphy.1999}. 
 Desweiteren werden unterschiedliche Weiterentwicklungen und Abwandlungen des originalen Basismodells nach \textcite{Corbett.1995} zur Verfügung gestellt, unter Anderem:  KT-IDEM \parencite{Pardos.2011}, KT-PPS (Prior Per Student) \parencite{Pardos.2010},Item Order Effect \parencite{Pardos.2009} and Item Learning Effect \parencite{Pardos.2013,Pardos.2009}. 
@@ -485,7 +524,8 @@ In Abbildung \ref{fig:rohdaten_dreiModelle} sind die Genauigkeitskurven dreier M
 	\label{fig:rohdaten_dreiModelle}
 	\end{figure}
 
-Die Modelle zeigen insgesamt ähnliche Performanzniveaus zwischen $75-80\%$ Genauigkeit. Die Varianz ist jedoch über den gesamten Aufgabenverlauf hinweg hoch. In der frühen Phase (0-10 Aufgaben) unterscheiden sich die Modelle noch kaum, da sie aufgrund der geringen Datenlage kaum differenzieren können. Im mittleren Abschnitt (10-40 Aufgaben) zeigt das erweiterte Modell stärkere Schwankungen, während das einfache und kombinierte Modell glattere Verlaufe aufweisen. In der Endphase (40-60 Aufgaben) kovergieren die Modelle grob um $80\%$ Genauigkeit. Ein klarer Trend zu vebesserter Modellleistung mit wachsender Datenmenge ist nicht zu erkennen.
+Die Modelle zeigen insgesamt ähnliche Performanzniveaus zwischen $75-80\%$ Genauigkeit. Die Varianz ist jedoch über den gesamten Aufgabenverlauf hinweg hoch. In der frühen Phase (0-10 Aufgaben) unterscheiden sich die Modelle noch kaum, da sie aufgrund der geringen Datenlage kaum differenzieren können. Im mittleren Abschnitt (10-40 Aufgaben) zeigt das erweiterte Modell stärkere Schwankungen, während das einfache und kombinierte Modell glattere Verlaufe aufweisen. In der Endphase (40-60 Aufgaben) kovergieren die Modelle grob um $80\%$ Genauigkeit. Ein klarer Trend zu vebesserter Modellleistung mit wachsender Datenmenge ist nicht zu erkennen.\\
+
 \begin{figure}[h]
 	\centering
 				\includegraphics[width=\textwidth, keepaspectratio] {img/smoothed_allebuckets_mse.png}
@@ -514,18 +554,18 @@ Abbildung \ref{fig:cumSum_dreiModelle} zeigt schließlich die Werte des \textit{
 				\includegraphics[width=\textwidth, keepaspectratio] {img/bucket_vergleich_mse.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben.}
+				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben. Pro Kurve wurden 2 Lernende simuliert.}
 	\label{fig:buckets_dreiModelle}
 	\end{figure}
 
-Abbildung \ref{fig:buckets_dreiModelle} zeigt die geglätteten Performanzkurven (SMA, Fenster= 10) mit jeweils zwei simulierten Lernenden pro \textit{Bucket}. Dieser Schritt ist mit Vergleichbarkeitsgründen begründet, da sich im \textit{Bucket} ,,complete`` nur zwei Lernende befinden. Das erweiterte Modell zeigt in dieser Simulation eine hohe Varianz mit keinen sichtbaren Trends. Bei sehr geringer Datenlage (\textit{Bucket} ,,cold``) erscheinen die Kurven der anderen Modelle hingegen stark geglättet und wenig aussagekräftig. Mit zunehmender Datenmenge nehmen die Ausschläge der Signale zu, und übergreifende Muster wie z.B. der gemeinsame Peak um Aufgabe 15 oder der Leistungseinbruch um Aufgabe 40 treten deutlicher hervor.  Insgesamt steigt mit zunehmender Datenbasis auch die durschnittliche Genauigkeit nur leicht an.
+Es folgt die Untersuchung der unterschiedlichen \textit{Buckets}. Abbildung \ref{fig:buckets_dreiModelle} zeigt die geglätteten Performanzkurven (SMA, Fenster= 10) mit jeweils zwei simulierten Lernenden pro \textit{Bucket}. Dieser Schritt ist mit Vergleichbarkeitsgründen begründet, da sich im \textit{Bucket} ,,complete`` nur zwei Lernende befinden. Das erweiterte Modell zeigt in dieser Simulation eine hohe Varianz mit keinen sichtbaren Trends. Bei sehr geringer Datenlage (\textit{Bucket} ,,cold``) erscheinen die Kurven der anderen Modelle hingegen stark geglättet und wenig aussagekräftig. Mit zunehmender Datenmenge nehmen die Ausschläge der Signale zu, und übergreifende Muster wie z.B. der gemeinsame Peak um Aufgabe 15 oder der Leistungseinbruch um Aufgabe 40 treten deutlicher hervor.  Insgesamt steigt mit zunehmender Datenbasis auch die durschnittliche Genauigkeit nur leicht an.
 
 \begin{figure}[H]
 	\centering
 				\includegraphics[width=\textwidth, keepaspectratio] {img/bucket_vergleich_ohne_complete_mse.png}
 				
 				\captionsetup{format=plain}
-				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Die ,,Buckets`` stehen jeweils für eine Gruppe an Lernende, die nur 20, 40, 55 oder alle 60 Aufgaben der Unterrichtseinheit bearbeitet haben.}
+				\caption{Die geglätteten Genauigkeitskurven bei unterschiedlicher Datenmenge. Pro Kurve wurden 10 Lernende simuliert.}
 	\label{fig:buckets_ohne_complete_dreiModelle}
 	\end{figure}
 
@@ -543,7 +583,8 @@ Um die Generalisierbarkeit zu erhöhen, wurde der Bucket \textit{complete} in ei
 	\label{fig:fehler_vergleich}
 	\end{figure}
 	
-Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an ausgewählten geglätteten Genauigkeitskurven. Die vollständige Matrix mit allen Fehlerfunktionen findet sich in Anhang unter Abbildung \ref{fig:matrix_buckets_errorfuncs}. Jede Spalte repräsentiert eine Simulation mit dergleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert. Es zeigt sich, dass die Wahl der Fehlerfunktion die durchschnittliche Genauigkeit der Modelle stark beeinflusst: Während in Simulationen mit MSE die Modelle eine Genauigkeit von über 80\% erreichen, liegt die durchschnittliche Genaugkeit bei den Simulationen mit exponentieller Fehlerfunktion bei nur 10-20\%. An der Rangfolge oder den Zeitpunkten der Extrema scheint sich nicht viel zu ändern, einzig die Seperation der Genauigeitskurven tritt bei der Gausschen oder Sigmoid-Fehlerfunktion stärker hervor. 
+Abbildung \ref{fig:fehler_vergleich} zeigt eine Matrix an ausgewählten geglätteten Genauigkeitskurven.  Jede Spalte repräsentiert eine Simulation mit der gleichen Fehlerfunktion, jede Zeile mit dem gleichen \textit{Bucket}. In jedem Sub-Diagram wurden alle drei Modelle mit 10 ,,Sim-Schülern`` simuliert. Die vollständige Matrix mit allen Fehlerfunktionen findet sich in Anhang unter Abbildung \ref{fig:matrix_buckets_errorfuncs}.\\
+Es zeigt sich, dass die Wahl der Fehlerfunktion die durchschnittliche Genauigkeit der Modelle stark beeinflusst: Während in Simulationen mit MSE die Modelle eine Genauigkeit von über 80\% erreichen, liegt die durchschnittliche Genaugkeit bei den Simulationen mit exponentieller Fehlerfunktion bei nur 10-20\%. An der Rangfolge oder den Zeitpunkten der Extrema scheint sich nicht viel zu ändern, einzig die Seperation der Genauigeitskurven tritt bei der Gausschen oder Sigmoid-Fehlerfunktion stärker hervor. 
 
 
 \section{Vergleich mit Literatur-Modellen}
@@ -566,7 +607,8 @@ Zur besseren Einordnung wurden nun unterschiedliche Modelle aus der Literatur ge
 Die BKT-Varianten erreichen hier die geringsten AUC-Werte (ca. .60). Die Jaccard-Modelle schneiden leicht besser ab (ca. .62 - .66), unterscheiden sich untereinander aber nicht signifikant. Das DKT-Modell erreicht mit .861 die mit Abstand höchste AUC. 
 
 % hier definitiv noch den "großen" Datensatz mit einfügen. Dabei auch erwähnen, dass die Berechnung aufgrund der Matrix-Bildung super langsam ist und sehr viel Speicherplatz verbraucht
-Sowohl das Ergebnis der BKT-Varianten als auch des DKT-Modells liegen im Bereich publizierter Vergleichswerte : \textcite{Piech.2015} erzielten auf großen Vergleichsdatensätzen wie dem Khan Academy Datensatz \parencite[vgl.][]{Miller.2024} und einem Assistment Benchmark Datenset \parencite[vgl.][]{Feng.2009} AUC-Werte mit BKT und BKT+ von .54-.67 bzw. .82-.86 für das DKT-Modell. Werden die Jaccard-Modelle auf dem Assistment 2009-2010 Datensatz \parencite{Heffernan.2014} getestet, entstehen niedrige AUC-Werte. Außerdem ist eine sehr hohe Ineffizienz im Programmcode zu verzeichnen, wenn mehr als 100k Datensätze zur Analyse herangezogen werden können.
+Sowohl das Ergebnis der BKT-Varianten als auch des DKT-Modells liegen im Bereich publizierter Vergleichswerte : \textcite{Piech.2015} erzielten auf großen Vergleichsdatensätzen wie dem Khan Academy Datensatz \parencite[vgl.][]{Miller.2024} und einem Assistment Benchmark Datenset \parencite[vgl.][]{Feng.2009} AUC-Werte mit BKT und BKT+ von .54-.67 bzw. .82-.86 für das DKT-Modell. Werden die Jaccard-Modelle auf dem Assistment 2009-2010 Datensatz \parencite{Heffernan.2014} getestet, entstehen niedrige AUC-Werte\footnote{Hier müssen noch Werte eingefügt werden}. Außerdem ist aufgrund der Matrixerstellung für die Jaccard-Indizes eine sehr hohe Ineffizienz im Programmcode zu verzeichnen, wenn mehr als 100k Datensätze zur Analyse herangezogen werden können.\\
+
 
 %\parencite[vgl.][]{Feng.2009,Miller.2024}.   %hier D-long-test?
 
@@ -594,13 +636,14 @@ Sowohl das Ergebnis der BKT-Varianten als auch des DKT-Modells liegen im Bereich
 		Energieversorgung (Oekologie)     & 12 &   491 \\
 		
 	\end{tabularx}
-	\caption{Datenmenge pro \textit{Knowledge Element}, welche den Modellen zur Verfügung steht. Es wurden sowohl die Aufgaben gezählt, die as \textit{KE} fordern, als auch die ,,echte`` Anzahl an abgegebenen Schülerlösungen pro \textit{KE}. }
+	\captionsetup{format=plain}
+	\caption{Datenmenge pro \textit{Knowledge Element}, welche den Modellen zur Verfügung steht. Es wurden sowohl die Aufgaben gezählt, die das \textit{KE} fordern, als auch die ,,echte`` Anzahl an abgegebenen Schülerlösungen pro \textit{KE}. }
 	\label{tab:datenmenge}
 \end{table}
 
 
-Eine differenzierte Betrachtung nach \textit{Knowledge Elements} (Vollständige Abbildung \ref{fig:auc_vergleich_alleKEs} im Anhang)zeigt:  In den meisten KEs liegen die Jaccard-Modelle vorne, während die BKT-Modelle bei stark vertretenen KEs wie ,,Umwandlung`` punktuell besser abschneiden. 
-Berücksichtigt man zusätzlich die Datenmenge, der den Modellen zur Verfügung steht (Tabelle \ref{tab:datenmenge})  zeigt sich, dass in wenig stark vertretenen \textit{KEs} (,,Kinetische Energie``, ,,thermische Energie``) die BKT-Modelle tendenziell schlechter abschneiden (AUC nahe 0.5). Einzelne \textit{KEs} bieten hier Ausnahmen (,,Energieversorgung(Oekologie)``, ,,Elektrische Energie``), sodass man hier nicht von einer echten Korrelation sprechen kann. \\
+Zur differenzierten Betrachtung werden die BKT- und Jaccard-Varianten nochmal auf Prognosen einzelner \textit{Knowledge Elements} getestet (Abbildung \ref{fig:auc_vergleich_perKe}, vollständige Abbildung \ref{fig:auc_vergleich_alleKEs} im Anhang) Es zeigt sich, dass in den meisten KEs  die Jaccard-Modelle vorne liegen, während die BKT-Modelle bei stark vertretenen KEs wie ,,Umwandlung`` punktuell besser abschneiden. 
+Berücksichtigt man zusätzlich die Datenmenge, der den Modellen zur Verfügung steht (Tabelle \ref{tab:datenmenge}),  zeigt sich, dass in wenig stark vertretenen \textit{KEs} (,,Kinetische Energie``, ,,thermische Energie``) die BKT-Modelle tendenziell schlechter abschneiden (AUC nahe 0.5). Einzelne \textit{KEs} bieten hier Ausnahmen (,,Energieversorgung(Oekologie)``, ,,Elektrische Energie``), sodass man hier nicht von einer echten Korrelation sprechen kann. \\
 
 \begin{figure}[h]
 	\centering
@@ -614,10 +657,19 @@ Berücksichtigt man zusätzlich die Datenmenge, der den Modellen zur Verfügung 
 
 
 
-Ein Vergleich mit Baseline-Modellen (\ref{fig:auc_baseline_perKe}) bestätigt die Aussagekraft der Modelle: Sowohl Jaccard- als auch BKT-Modelle übertreffen Zufallsverfahren wie dem Münzwurf (,,Coinflip``) oder eine kontinuierliche Zufallsverteilung (,,DiceThrow``) deutlich. In einzelnen \textit{Knowledge Elements} zeigt das Null-Modell (,,Identity-Modell``) eine deutlich bessere Performanz. Dies kann ein Hinweis auf eine Daten- oder Klassenimbalance im Datenset sein, welche naive Strategien bevorzugen kann.
+Ein Vergleich mit Baseline-Modellen (\ref{fig:auc_baseline_perKe}) bestätigt die Aussagekraft der Modelle: Sowohl Jaccard- als auch BKT-Modelle übertreffen Zufallsverfahren wie dem Münzwurf (,,Coinflip``) oder eine kontinuierliche Zufallsverteilung (,,DiceThrow``) deutlich. In einzelnen \textit{Knowledge Elements} zeigt das Null-Modell (,,Identity-Modell``) eine deutlich bessere Performanz. Dies kann ein Hinweis auf eine Daten- oder Klassenimbalance im Datenset sein, da fehlende Ergebnisse pauschal mit dem Score $0$ bewertet wurden. Somit kann der bearbeitete Datensatz naive Strategien bevorzugen. 
 
 \chapter{Diskussion}
 % Dieser Teil muss noch mehr ausgebaut werden, ggf eine neue Struktur ausdenken?
+
+% neue Struktur: Nach Forschungsfragen arbeiten.
+1. Wie kann die Entwicklung von Wissen zum Thema Energie auf Basis einer
+Learning Progression mithilfe datenbasierter Modelle (z. B. Knowledge Tracing)
+abgebildet werden, insbesondere unter der Bedingung begrenzter Datenmengen?
+
+2. In welchem Maße eignen sich solche Modelle, um zukünftige Lernperformanz
+(den Erfolg bei der Bearbeitung neuer Aufgaben) vorherzusagen?
+
 
 Das Ziel dieser Arbeit war es, für eine bestehende Beispielsituation einen neuen Ansatz zum Knowledge Tracing zu entwickeln und auf die Eignung als Vorhersagemodell zu testen. Die Analyse der Performanz unter Berücksichtigung unterschiedlichster Einflussfaktoren zeigt keinen eindeutigen Gewinner, sodass eine differenzierte Betrachtung der Ergebnisse naheliegt.\\
 
@@ -637,7 +689,7 @@ Abschließend zeigt sich, dass eine Modellierung nach dem \textit{Deep Knowledge
 \chapter{Konklusion und Aussicht}
 Zusammenfassung und Heranführen von Ansätzen, wie die Modellierung verbessert werden kann. Hier Zukunftsvisionen von DKT aufgreifen.
 \chapter{Anhang}
-\section{Programmcode}
+\section*{Programmcode}
 Der für diese Arbeit entwickelte Programmcode ist über GitHub unter folgenden Link einzusehen. 
 \begin{figure}[h]
 	\centering
@@ -649,16 +701,26 @@ Der für diese Arbeit entwickelte Programmcode ist über GitHub unter folgenden 
 	
 \end{figure} 
 
-\section{Abbildungen}
+\section*{Abbildungen}
 
-\begin{figure}[h]
+\begin{sidewaysfigure}
 	\centering
-				\includegraphics[width=\textwidth, keepaspectratio] {img/auc_vergleich_perKe.png}
+				\includegraphics[width=\textwidth, keepaspectratio] {img/scoring_guide.jpg}
+				
+				\captionsetup{format=plain}
+				\caption{Ein vollständiger Scoring-Guide für die \textit{Task} 2.5.4. In der ursprünglichen Arbeit wird von ,,Coding`` gesprochen, sodass sogenannte \textit{Codes} von 0-3 vergeben werden. Aufgrund veränderten Studiendesigns ist Code 2 in einigen Kategorien in Code 1 aufgegangen.}
+	\label{fig:scoring_guide_full}
+	\end{sidewaysfigure}
+
+
+\begin{sidewaysfigure}
+	\centering
+				\includegraphics[width=0.7\textwidth, keepaspectratio] {img/auc_vergleich_perKe.png}
 				
 				\captionsetup{format=plain}
 				\caption{Ein Vergleich der AUC-Werte ausgewählter Modelle in allen analyisierten \textit{Knowledge Elements}.}	
 	\label{fig:auc_vergleich_alleKEs}
-\end{figure}
+\end{sidewaysfigure}
 
 \begin{sidewaysfigure}
 	\centering
@@ -668,8 +730,8 @@ Der für diese Arbeit entwickelte Programmcode ist über GitHub unter folgenden 
 				\caption{Eine Matrix mit Genauigkeitskurven aller analysierten Kombinationen aus Fehlerfunktion und Bucket.}
 	\label{fig:matrix_buckets_errorfuncs}
 	\end{sidewaysfigure}
-
-\section{Hinweis zu genutzten Hilfsmitteln}
+\newpage
+\section*{Hinweis zu genutzten Hilfsmitteln}
 \begin{itemize}
 \item \textbf{GPT-5 und 4o} Das ChatGPT-5 und ChatGPT-4o Modell von OpenAI wurden genutzt, um vereinzelte Textabschnitte zu kürzen, auf Rechtschreibung zu überprüfen oder den Schreibstil zu verbessern. Frei erstellte und übernommene Textabschnitte sind, falls vorhanden, im Rahmen gängiger Zitierregeln als solche kenntlich gemacht. Genutzte Prompts lauteten in etwa ,,Bitte kürze folgenden Text auf ca. zwei Seiten, ohne den Inhalt zu verändern.``, ,,Bitte verbessere den Lesefluss des folgenden Textes unter Berücksichtigung folgender Stichpunkte.``, ,,Bitte formuliere konkrete Verbesserungsvorschläge für den folgenden wissenschaftlichen Text.``
 \end{itemize}

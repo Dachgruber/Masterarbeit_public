@@ -149,6 +149,71 @@
       \verb http://arxiv.org/pdf/2105.00385
       \endverb
     \endentry
+    \entry{Bakhshinategh.2018}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4c0da2a9e29ad145d720c53a2284b7bc}{%
+           family={Bakhshinategh},
+           familyi={B\bibinitperiod},
+           given={Behdad},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=582ca6ab886b323a15386f46026a71b9}{%
+           family={Zaiane},
+           familyi={Z\bibinitperiod},
+           given={Osmar\bibnamedelima R.},
+           giveni={O\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b6685fe510344f52c9e3fe632dee1ab6}{%
+           family={ElAtia},
+           familyi={E\bibinitperiod},
+           given={Samira},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59a91a49eea290cbc74382a42812225}{%
+           family={Ipperciel},
+           familyi={I\bibinitperiod},
+           given={Donald},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94b894878b0962ff7d4c76defbb96e47}
+      \strng{fullhash}{ba9665fa2444b09786762490e859348b}
+      \strng{fullhashraw}{ba9665fa2444b09786762490e859348b}
+      \strng{bibnamehash}{ba9665fa2444b09786762490e859348b}
+      \strng{authorbibnamehash}{ba9665fa2444b09786762490e859348b}
+      \strng{authornamehash}{94b894878b0962ff7d4c76defbb96e47}
+      \strng{authorfullhash}{ba9665fa2444b09786762490e859348b}
+      \strng{authorfullhashraw}{ba9665fa2444b09786762490e859348b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Request PDF | Educational data mining applications and tasks: A survey of the last 10 years | Educational Data Mining (EDM) is the field of using data mining techniques in educational environments. There exist various methods and... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1360-2357}
+      \field{journaltitle}{Education and Information Technologies}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{title}{Educational data mining applications and tasks: A survey of the last 10 years}
+      \field{volume}{23}
+      \field{year}{2018}
+      \field{pages}{537\bibrangedash 553}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1007/s10639-017-9616-z
+      \endverb
+      \verb{file}
+      \verb Bakhshinategh, Zaiane et al. 2018 - Educational data mining applications:Attachments/Bakhshinategh, Zaiane et al. 2018 - Educational data mining applications.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/318187079_Educational_data_mining_applications_and_tasks_A_survey_of_the_last_10_years
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/318187079_Educational_data_mining_applications_and_tasks_A_survey_of_the_last_10_years
+      \endverb
+    \endentry
     \entry{Beinbrech.2008}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=bdb828f8d6eda663089f6804ab4a00a8}{%
@@ -2065,6 +2130,81 @@
       \verb https://www.pedocs.de/frontdoor.php?source_opus=20901
       \endverb
     \endentry
+    \entry{Krajcik.2012}{inbook}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=13184ae5554066f2ef902a8b095b82f0}{%
+           family={Drago},
+           familyi={D\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=937d12374e45cc2f567dec8f6b878835}{%
+           family={Sutherland},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f8ba0ef2afef4904d4507d0da4eb5a7}{%
+           family={Merrit},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
+           family={Bernholt},
+           familyi={B\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b4e84593a1f54f67ea60848be70c201f}{%
+           family={Nentwik},
+           familyi={N\bibinitperiod},
+           given={Peter.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{3}{%
+        {Münster}%
+        {München}%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Waxmann}%
+      }
+      \strng{namehash}{be1a1e4fa22a28c876c613c096616100}
+      \strng{fullhash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{fullhashraw}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{bibnamehash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authorbibnamehash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authornamehash}{be1a1e4fa22a28c876c613c096616100}
+      \strng{authorfullhash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authorfullhashraw}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{editorbibnamehash}{0c9b4d298844acf83adb840a46734ac0}
+      \strng{editornamehash}{2675bf9f3e87d4d793119bd76c5500f3}
+      \strng{editorfullhash}{0c9b4d298844acf83adb840a46734ac0}
+      \strng{editorfullhashraw}{0c9b4d298844acf83adb840a46734ac0}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Making it tangible}
+      \field{isbn}{9783830976448}
+      \field{title}{The promise and value of learning progression research}
+      \field{year}{2012}
+    \endentry
     \entry{Krajcik.2014}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
@@ -2106,7 +2246,6 @@
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{The Cambridge Handbook of the Learning Sciences - November 2014}
@@ -2343,6 +2482,148 @@
       \endverb
       \verb{file}
       \verb Kubsch, Strau{\ss} et al. 2023 - Integrating Perspectives to Promote Knowledge:Attachments/Kubsch, Strau{\ss} et al. 2023 - Integrating Perspectives to Promote Knowledge.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Kubsch.2024}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=285c61bf23dc54fb3da836dde416983e}{%
+           family={Grimm},
+           familyi={G\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcd16bd09f5a72ad96d43ca7d776b2ab}{%
+           family={Rummel},
+           familyi={R\bibinitperiod},
+           given={Nikol},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=47750f92c59406e5edeabe9edc26a1b1}{%
+           family={Zhai},
+           familyi={Z\bibinitperiod},
+           given={Xiaoming},
+           giveni={X\bibinitperiod}}}%
+        {{hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{location}{2}{%
+        {Oxford United Kingdom}%
+        {New York NY}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{fullhashraw}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{bibnamehash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authorbibnamehash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authorfullhashraw}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{editorbibnamehash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editornamehash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editorfullhash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editorfullhashraw}{c8918e42941b3abf0c84811ec37fcde1}
+      \field{extraname}{4}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{booktitle}{Uses of artificial intelligence in STEM education}
+      \field{isbn}{0198882076}
+      \field{title}{Using Evidence-Centered Design to Develop an Automated System for Tracking Students' Physics Learning in a Digital Learning Environment}
+      \field{year}{2024}
+      \field{pages}{230\bibrangedash 249}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1093/oso/9780198882077.003.0011
+      \endverb
+    \endentry
+    \entry{Lang.2017}{book}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=0cc9120affd2101cf11034bdf4b98b56}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfdf8964f401ce9decf9684053aba17e}{%
+           family={Siemens},
+           familyi={S\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aee4a26dc1621fad902303e663493d02}{%
+           family={Wise},
+           familyi={W\bibinitperiod},
+           given={Alyssa},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e08321e64a9bf38b24a236e9ed0511f4}{%
+           family={Gasevic},
+           familyi={G\bibinitperiod},
+           given={Dragan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Society for Learning Analytics Research (SoLAR)}%
+      }
+      \strng{namehash}{6a6bcf14f1cb3199de3d2e3e2820f277}
+      \strng{fullhash}{403e369c861d1f19390aa25e486ac921}
+      \strng{fullhashraw}{403e369c861d1f19390aa25e486ac921}
+      \strng{bibnamehash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authorbibnamehash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authornamehash}{6a6bcf14f1cb3199de3d2e3e2820f277}
+      \strng{authorfullhash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authorfullhashraw}{403e369c861d1f19390aa25e486ac921}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | The Handbook of Learning Analytics is designed to meet the needs of a new and growing field. It aims to balance rigor, quality, open access and... | Find, read and cite all the research you need on ResearchGate}
+      \field{isbn}{978-0-9952408-0-3}
+      \field{title}{Handbook of Learning Analytics}
+      \field{year}{2017}
+      \verb{doi}
+      \verb 10.18608/hla17
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/324687610_Handbook_of_Learning_Analytics
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/324687610_Handbook_of_Learning_Analytics
       \endverb
     \endentry
     \entry{LeCun.2015}{article}{}{}
@@ -4167,6 +4448,108 @@
       \verb https://www.researchgate.net/publication/277008576_PISA_2006_Die_Ergebnisse_der_dritten_internationalen_Vergleichsstudie
       \endverb
     \endentry
+    \entry{Romero.2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3de8d4fa8a3181c079c4958bb9d27e8}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{bibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorbibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authornamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \field{extraname}{1}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Applying data mining (DM) in education is an emerging interdisciplinary research field also known as educational data mining (EDM). It is... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1942-4795}
+      \field{journaltitle}{Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{title}{Data mining in education}
+      \field{volume}{3}
+      \field{year}{2013}
+      \field{pages}{12\bibrangedash 27}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1002/widm.1075
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/260355884_Data_Mining_in_Education
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/260355884_Data_Mining_in_Education
+      \endverb
+    \endentry
+    \entry{Romero.2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3de8d4fa8a3181c079c4958bb9d27e8}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{bibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorbibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authornamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \field{extraname}{2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This survey is an updated and improved version of the previous one published in 2013 in this journal with the title data mining in education. It reviews in a comprehensible and very general way how Educational Data Mining and Learning Analytics have been applied over educational data. In the last decade, this research area has evolved enormously and a wide range of related terms are now used in the bibliography such as Academic Analytics, Institutional Analytics, Teaching Analytics, Data-Driven Education, Data-Driven Decision-Making in Education, Big Data in Education, and Educational Data Science. This paper provides the current state of the art by reviewing the main publications, the key milestones, the knowledge discovery cycle, the main educational environments, the specific tools, the free available datasets, the most used methods, the main objectives, and the future trends in this research area.}
+      \field{issn}{1942-4795}
+      \field{journaltitle}{Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery}
+      \field{number}{3}
+      \field{title}{Educational data mining and learning analytics: An updated survey}
+      \field{volume}{10}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1002/widm.1355
+      \endverb
+      \verb{file}
+      \verb Romero, Ventura 2020 - Educational data mining and learning:Attachments/Romero, Ventura 2020 - Educational data mining and learning.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2402.07956
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2402.07956
+      \endverb
+    \endentry
     \entry{Schecker.2006}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=c8d858713cb9e889098f2b3d8f50041a}{%
@@ -4266,6 +4649,94 @@
       \field{isbn}{9780300227383}
       \field{title}{Learning science: The value of crafting engagement in science environments}
       \field{year}{2020}
+    \endentry
+    \entry{Schwarz.2009}{article}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=84f3ef13472b45c228f8a61080e3d98c}{%
+           family={Schwarz},
+           familyi={S\bibinitperiod},
+           given={Christina\bibnamedelima V.},
+           giveni={C\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7a239f9471e84bbe0c7491c6e74f4de2}{%
+           family={Reiser},
+           familyi={R\bibinitperiod},
+           given={Brian\bibnamedelima J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2692d77673a67efdc0cdfdf6ca7dd5fd}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1eb8677b809156b7000b016922fb4cb0}{%
+           family={Kenyon},
+           familyi={K\bibinitperiod},
+           given={Lisa},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5125bc16d09a35ff59b112319dd4e171}{%
+           family={Achér},
+           familyi={A\bibinitperiod},
+           given={Andres},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7c953162158e70457f2d287e32140a4}{%
+           family={Shwartz},
+           familyi={S\bibinitperiod},
+           given={Yael},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e412b4471fca06ee1d47005c8562415}{%
+           family={Hug},
+           familyi={H\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc2070900772efa67fc1a9d3b7e8ad64}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joe},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdad540fa1569fe24c62fb455c23798e}
+      \strng{fullhash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{fullhashraw}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{bibnamehash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authorbibnamehash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authornamehash}{bdad540fa1569fe24c62fb455c23798e}
+      \strng{authorfullhash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authorfullhashraw}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{6}
+      \field{pagination}{page}
+      \field{title}{Developing a learning progression for scientific modeling: Making scientific modeling accessible and meaningful for learners}
+      \field{volume}{46}
+      \field{year}{2009}
+      \field{pages}{632\bibrangedash 654}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1002/tea.20311
+      \endverb
+      \verb{file}
+      \verb Schwarz, Reiser et al. 2009 - Developing a learning progression:Attachments/Schwarz, Reiser et al. 2009 - Developing a learning progression.pdf:application/pdf
+      \endverb
     \endentry
     \entry{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2005}{misc}{}{}
       \name{author}{1}{}{%
@@ -4499,6 +4970,49 @@
       \verb https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Physik_MSA.pdf
       \endverb
     \endentry
+    \entry{Siemens.2012}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cfdf8964f401ce9decf9684053aba17e}{%
+           family={Siemens},
+           familyi={S\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=62ead1a7c201d3b4bd5e04a83534ec2b}{%
+           family={Baker},
+           familyi={B\bibinitperiod},
+           given={Ryan\bibnamedelimb S.\bibnamedelimi J.\bibnamedelimi d.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim d\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{fullhash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{fullhashraw}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{bibnamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorbibnamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authornamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorfullhash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorfullhashraw}{a4031989dab33c87349ca07f95f4f1d5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Growing interest in data and analytics in education, teaching, and learning raises the priority for increased, high-quality research into the... | Find, read and cite all the research you need on ResearchGate}
+      \field{title}{Learning analytics and educational data mining}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.1145/2330601.2330661
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/254462827_Learning_analytics_and_educational_data_mining_Towards_communication_and_collaboration
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/254462827_Learning_analytics_and_educational_data_mining_Towards_communication_and_collaboration
+      \endverb
+    \endentry
     \entry{Smith.2006}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=ad0a24e1f216b5e8274f9c6454f5a41a}{%
@@ -4545,13 +5059,65 @@
       \field{journaltitle}{Measurement: Interdisciplinary Research {\&} Perspective}
       \field{number}{1-2}
       \field{pagination}{page}
-      \field{title}{FOCUS ARTICLE: Implications of Research on Children's Learning for Standards and Assessment: A Proposed Learning Progression for Matter and the Atomic-Molecular Theory}
+      \field{title}{Implications of Research on Children's Learning for Standards and Assessment: A Proposed Learning Progression for Matter and the Atomic-Molecular Theory}
       \field{volume}{4}
       \field{year}{2006}
       \field{pages}{1\bibrangedash 98}
       \range{pages}{98}
       \verb{doi}
       \verb 10.1080/15366367.2006.9678570
+      \endverb
+    \endentry
+    \entry{Songer.2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4ed08f55f3c34cfde1c68c0c36ebd2a3}{%
+           family={Songer},
+           familyi={S\bibinitperiod},
+           given={Nancy\bibnamedelima Butler},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9b8085b8a8cc4514567dc0817b7c95f}{%
+           family={Kelcey},
+           familyi={K\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7df7474725ab7a884c7e093434dcb1e}{%
+           family={Gotwals},
+           familyi={G\bibinitperiod},
+           given={Amelia\bibnamedelima Wenk},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7a94b0940b26665f16c250164e984d4f}
+      \strng{fullhash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{fullhashraw}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{bibnamehash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authorbibnamehash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authornamehash}{7a94b0940b26665f16c250164e984d4f}
+      \strng{authorfullhash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authorfullhashraw}{7702f0e3ac7f6eeeb407677c0d423092}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{6}
+      \field{pagination}{page}
+      \field{title}{How and when does complex reasoning occur? Empirically driven development of a learning progression focused on complex reasoning about biodiversity}
+      \field{volume}{46}
+      \field{year}{2009}
+      \field{pages}{610\bibrangedash 631}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1002/tea.20313
+      \endverb
+      \verb{file}
+      \verb Songer, Kelcey et al. 2009 - How and when does complex:Attachments/Songer, Kelcey et al. 2009 - How and when does complex.pdf:application/pdf
       \endverb
     \endentry
     \entry{StatistischesBundesamt.2025}{misc}{}{}
@@ -5261,6 +5827,71 @@
       \verb http://arxiv.org/pdf/2105.00385
       \endverb
     \endentry
+    \entry{Bakhshinategh.2018}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=4c0da2a9e29ad145d720c53a2284b7bc}{%
+           family={Bakhshinategh},
+           familyi={B\bibinitperiod},
+           given={Behdad},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=582ca6ab886b323a15386f46026a71b9}{%
+           family={Zaiane},
+           familyi={Z\bibinitperiod},
+           given={Osmar\bibnamedelima R.},
+           giveni={O\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b6685fe510344f52c9e3fe632dee1ab6}{%
+           family={ElAtia},
+           familyi={E\bibinitperiod},
+           given={Samira},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a59a91a49eea290cbc74382a42812225}{%
+           family={Ipperciel},
+           familyi={I\bibinitperiod},
+           given={Donald},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{94b894878b0962ff7d4c76defbb96e47}
+      \strng{fullhash}{ba9665fa2444b09786762490e859348b}
+      \strng{fullhashraw}{ba9665fa2444b09786762490e859348b}
+      \strng{bibnamehash}{ba9665fa2444b09786762490e859348b}
+      \strng{authorbibnamehash}{ba9665fa2444b09786762490e859348b}
+      \strng{authornamehash}{94b894878b0962ff7d4c76defbb96e47}
+      \strng{authorfullhash}{ba9665fa2444b09786762490e859348b}
+      \strng{authorfullhashraw}{ba9665fa2444b09786762490e859348b}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Request PDF | Educational data mining applications and tasks: A survey of the last 10 years | Educational Data Mining (EDM) is the field of using data mining techniques in educational environments. There exist various methods and... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1360-2357}
+      \field{journaltitle}{Education and Information Technologies}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{title}{Educational data mining applications and tasks: A survey of the last 10 years}
+      \field{volume}{23}
+      \field{year}{2018}
+      \field{pages}{537\bibrangedash 553}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1007/s10639-017-9616-z
+      \endverb
+      \verb{file}
+      \verb Bakhshinategh, Zaiane et al. 2018 - Educational data mining applications:Attachments/Bakhshinategh, Zaiane et al. 2018 - Educational data mining applications.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/318187079_Educational_data_mining_applications_and_tasks_A_survey_of_the_last_10_years
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/318187079_Educational_data_mining_applications_and_tasks_A_survey_of_the_last_10_years
+      \endverb
+    \endentry
     \entry{Beinbrech.2008}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=bdb828f8d6eda663089f6804ab4a00a8}{%
@@ -7177,6 +7808,81 @@
       \verb https://www.pedocs.de/frontdoor.php?source_opus=20901
       \endverb
     \endentry
+    \entry{Krajcik.2012}{inbook}{}{}
+      \name{author}{4}{}{%
+        {{un=1,uniquepart=given,hash=e4a22f73ef050073659ec847e1fda0e8}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph},
+           giveni={J\bibinitperiod},
+           givenun=1}}%
+        {{un=0,uniquepart=base,hash=13184ae5554066f2ef902a8b095b82f0}{%
+           family={Drago},
+           familyi={D\bibinitperiod},
+           given={K.},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=937d12374e45cc2f567dec8f6b878835}{%
+           family={Sutherland},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0f8ba0ef2afef4904d4507d0da4eb5a7}{%
+           family={Merrit},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{3}{}{%
+        {{hash=cdb0fcdd43416ea8eb989e8938dd77ae}{%
+           family={Bernholt},
+           familyi={B\bibinitperiod},
+           given={Sascha},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b4e84593a1f54f67ea60848be70c201f}{%
+           family={Nentwik},
+           familyi={N\bibinitperiod},
+           given={Peter.},
+           giveni={P\bibinitperiod}}}%
+        {{hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod}}}%
+      }
+      \list{location}{3}{%
+        {Münster}%
+        {München}%
+        {Berlin}%
+      }
+      \list{publisher}{1}{%
+        {Waxmann}%
+      }
+      \strng{namehash}{be1a1e4fa22a28c876c613c096616100}
+      \strng{fullhash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{fullhashraw}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{bibnamehash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authorbibnamehash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authornamehash}{be1a1e4fa22a28c876c613c096616100}
+      \strng{authorfullhash}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{authorfullhashraw}{8d5122a0054ce18d844469acbe74f05f}
+      \strng{editorbibnamehash}{0c9b4d298844acf83adb840a46734ac0}
+      \strng{editornamehash}{2675bf9f3e87d4d793119bd76c5500f3}
+      \strng{editorfullhash}{0c9b4d298844acf83adb840a46734ac0}
+      \strng{editorfullhashraw}{0c9b4d298844acf83adb840a46734ac0}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{Making it tangible}
+      \field{isbn}{9783830976448}
+      \field{title}{The promise and value of learning progression research}
+      \field{year}{2012}
+    \endentry
     \entry{Krajcik.2014}{inbook}{}{}
       \name{author}{2}{}{%
         {{un=1,uniquepart=given,hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
@@ -7218,7 +7924,6 @@
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{The Cambridge Handbook of the Learning Sciences - November 2014}
@@ -7334,6 +8039,89 @@
       \verb Kubsch, Czinczel et al. 2022 - Toward learning progression analytics:Attachments/Kubsch, Czinczel et al. 2022 - Toward learning progression analytics.pdf:application/pdf
       \endverb
     \endentry
+    \entry{Kubsch.2024}{inbook}{}{}
+      \name{author}{5}{}{%
+        {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
+           family={Kubsch},
+           familyi={K\bibinitperiod},
+           given={Marcus},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=285c61bf23dc54fb3da836dde416983e}{%
+           family={Grimm},
+           familyi={G\bibinitperiod},
+           given={Adrian},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1f9b8ad3d69dbb7eca4c75b818d3610e}{%
+           family={Neumann},
+           familyi={N\bibinitperiod},
+           given={Knut},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=689f38ff40be056c3d65176f8e5c0cf6}{%
+           family={Drachsler},
+           familyi={D\bibinitperiod},
+           given={Hendrik},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dcd16bd09f5a72ad96d43ca7d776b2ab}{%
+           family={Rummel},
+           familyi={R\bibinitperiod},
+           given={Nikol},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \name{editor}{2}{}{%
+        {{hash=47750f92c59406e5edeabe9edc26a1b1}{%
+           family={Zhai},
+           familyi={Z\bibinitperiod},
+           given={Xiaoming},
+           giveni={X\bibinitperiod}}}%
+        {{hash=ccc9b1eb9792702eaed550f6f1a4b253}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joseph\bibnamedelima S.},
+           giveni={J\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \list{location}{2}{%
+        {Oxford United Kingdom}%
+        {New York NY}%
+      }
+      \list{publisher}{1}{%
+        {Oxford University Press}%
+      }
+      \strng{namehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{fullhash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{fullhashraw}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{bibnamehash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authorbibnamehash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
+      \strng{authorfullhash}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{authorfullhashraw}{714a00ff2d32f57e7f7cff493730128f}
+      \strng{editorbibnamehash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editornamehash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editorfullhash}{c8918e42941b3abf0c84811ec37fcde1}
+      \strng{editorfullhashraw}{c8918e42941b3abf0c84811ec37fcde1}
+      \field{extraname}{2}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{bookpagination}{page}
+      \field{booktitle}{Uses of artificial intelligence in STEM education}
+      \field{isbn}{0198882076}
+      \field{title}{Using Evidence-Centered Design to Develop an Automated System for Tracking Students' Physics Learning in a Digital Learning Environment}
+      \field{year}{2024}
+      \field{pages}{230\bibrangedash 249}
+      \range{pages}{20}
+      \verb{doi}
+      \verb 10.1093/oso/9780198882077.003.0011
+      \endverb
+    \endentry
     \entry{Kubsch.2019}{article}{}{}
       \name{author}{5}{}{%
         {{un=0,uniquepart=base,hash=772c57f0fe10cb13c8e59a17ce38ddfd}{%
@@ -7375,7 +8163,7 @@
       \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
       \strng{authorfullhash}{944cccdfadc96e7424ab1ecc178e5027}
       \strng{authorfullhashraw}{944cccdfadc96e7424ab1ecc178e5027}
-      \field{extraname}{2}
+      \field{extraname}{3}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
@@ -7435,7 +8223,7 @@
       \strng{authornamehash}{6e228c2e43a792bb85134bda123e9130}
       \strng{authorfullhash}{a73584667a161a2b48fc74081526d868}
       \strng{authorfullhashraw}{a73584667a161a2b48fc74081526d868}
-      \field{extraname}{3}
+      \field{extraname}{4}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
@@ -7455,6 +8243,65 @@
       \endverb
       \verb{file}
       \verb Kubsch, Strau{\ss} et al. 2023 - Integrating Perspectives to Promote Knowledge:Attachments/Kubsch, Strau{\ss} et al. 2023 - Integrating Perspectives to Promote Knowledge.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{Lang.2017}{book}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=0cc9120affd2101cf11034bdf4b98b56}{%
+           family={Lang},
+           familyi={L\bibinitperiod},
+           given={Charles},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfdf8964f401ce9decf9684053aba17e}{%
+           family={Siemens},
+           familyi={S\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=aee4a26dc1621fad902303e663493d02}{%
+           family={Wise},
+           familyi={W\bibinitperiod},
+           given={Alyssa},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=e08321e64a9bf38b24a236e9ed0511f4}{%
+           family={Gasevic},
+           familyi={G\bibinitperiod},
+           given={Dragan},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Society for Learning Analytics Research (SoLAR)}%
+      }
+      \strng{namehash}{6a6bcf14f1cb3199de3d2e3e2820f277}
+      \strng{fullhash}{403e369c861d1f19390aa25e486ac921}
+      \strng{fullhashraw}{403e369c861d1f19390aa25e486ac921}
+      \strng{bibnamehash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authorbibnamehash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authornamehash}{6a6bcf14f1cb3199de3d2e3e2820f277}
+      \strng{authorfullhash}{403e369c861d1f19390aa25e486ac921}
+      \strng{authorfullhashraw}{403e369c861d1f19390aa25e486ac921}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | The Handbook of Learning Analytics is designed to meet the needs of a new and growing field. It aims to balance rigor, quality, open access and... | Find, read and cite all the research you need on ResearchGate}
+      \field{isbn}{978-0-9952408-0-3}
+      \field{title}{Handbook of Learning Analytics}
+      \field{year}{2017}
+      \verb{doi}
+      \verb 10.18608/hla17
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/324687610_Handbook_of_Learning_Analytics
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/324687610_Handbook_of_Learning_Analytics
       \endverb
     \endentry
     \entry{LeCun.2015}{article}{}{}
@@ -9279,6 +10126,108 @@
       \verb https://link.springer.com/chapter/10.1007/978-3-663-11042-2_5
       \endverb
     \endentry
+    \entry{Romero.2013}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3de8d4fa8a3181c079c4958bb9d27e8}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{bibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorbibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authornamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \field{extraname}{1}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Applying data mining (DM) in education is an emerging interdisciplinary research field also known as educational data mining (EDM). It is... | Find, read and cite all the research you need on ResearchGate}
+      \field{issn}{1942-4795}
+      \field{journaltitle}{Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery}
+      \field{number}{1}
+      \field{pagination}{page}
+      \field{title}{Data mining in education}
+      \field{volume}{3}
+      \field{year}{2013}
+      \field{pages}{12\bibrangedash 27}
+      \range{pages}{16}
+      \verb{doi}
+      \verb 10.1002/widm.1075
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/260355884_Data_Mining_in_Education
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/260355884_Data_Mining_in_Education
+      \endverb
+    \endentry
+    \entry{Romero.2020}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
+           family={Romero},
+           familyi={R\bibinitperiod},
+           given={Cristobal},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a3de8d4fa8a3181c079c4958bb9d27e8}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{fullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{bibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorbibnamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authornamehash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhash}{b1d507e0040e0f9452ea0b20c86033e2}
+      \strng{authorfullhashraw}{b1d507e0040e0f9452ea0b20c86033e2}
+      \field{extraname}{2}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This survey is an updated and improved version of the previous one published in 2013 in this journal with the title data mining in education. It reviews in a comprehensible and very general way how Educational Data Mining and Learning Analytics have been applied over educational data. In the last decade, this research area has evolved enormously and a wide range of related terms are now used in the bibliography such as Academic Analytics, Institutional Analytics, Teaching Analytics, Data-Driven Education, Data-Driven Decision-Making in Education, Big Data in Education, and Educational Data Science. This paper provides the current state of the art by reviewing the main publications, the key milestones, the knowledge discovery cycle, the main educational environments, the specific tools, the free available datasets, the most used methods, the main objectives, and the future trends in this research area.}
+      \field{issn}{1942-4795}
+      \field{journaltitle}{Wiley Interdisciplinary Reviews: Data Mining and Knowledge Discovery}
+      \field{number}{3}
+      \field{title}{Educational data mining and learning analytics: An updated survey}
+      \field{volume}{10}
+      \field{year}{2020}
+      \verb{doi}
+      \verb 10.1002/widm.1355
+      \endverb
+      \verb{file}
+      \verb Romero, Ventura 2020 - Educational data mining and learning:Attachments/Romero, Ventura 2020 - Educational data mining and learning.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/pdf/2402.07956
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/pdf/2402.07956
+      \endverb
+    \endentry
     \entry{Schecker.2006}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=c8d858713cb9e889098f2b3d8f50041a}{%
@@ -9378,6 +10327,94 @@
       \field{isbn}{9780300227383}
       \field{title}{Learning science: The value of crafting engagement in science environments}
       \field{year}{2020}
+    \endentry
+    \entry{Schwarz.2009}{article}{}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=84f3ef13472b45c228f8a61080e3d98c}{%
+           family={Schwarz},
+           familyi={S\bibinitperiod},
+           given={Christina\bibnamedelima V.},
+           giveni={C\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7a239f9471e84bbe0c7491c6e74f4de2}{%
+           family={Reiser},
+           familyi={R\bibinitperiod},
+           given={Brian\bibnamedelima J.},
+           giveni={B\bibinitperiod\bibinitdelim J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2692d77673a67efdc0cdfdf6ca7dd5fd}{%
+           family={Davis},
+           familyi={D\bibinitperiod},
+           given={Elizabeth\bibnamedelima A.},
+           giveni={E\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1eb8677b809156b7000b016922fb4cb0}{%
+           family={Kenyon},
+           familyi={K\bibinitperiod},
+           given={Lisa},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5125bc16d09a35ff59b112319dd4e171}{%
+           family={Achér},
+           familyi={A\bibinitperiod},
+           given={Andres},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9734cb9e5bf52779d251d9f04a1f2cd1}{%
+           family={Fortus},
+           familyi={F\bibinitperiod},
+           given={David},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c7c953162158e70457f2d287e32140a4}{%
+           family={Shwartz},
+           familyi={S\bibinitperiod},
+           given={Yael},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e412b4471fca06ee1d47005c8562415}{%
+           family={Hug},
+           familyi={H\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=dc2070900772efa67fc1a9d3b7e8ad64}{%
+           family={Krajcik},
+           familyi={K\bibinitperiod},
+           given={Joe},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{bdad540fa1569fe24c62fb455c23798e}
+      \strng{fullhash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{fullhashraw}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{bibnamehash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authorbibnamehash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authornamehash}{bdad540fa1569fe24c62fb455c23798e}
+      \strng{authorfullhash}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \strng{authorfullhashraw}{1badf7ee5fa2bca8c14625dd321ee3f5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{6}
+      \field{pagination}{page}
+      \field{title}{Developing a learning progression for scientific modeling: Making scientific modeling accessible and meaningful for learners}
+      \field{volume}{46}
+      \field{year}{2009}
+      \field{pages}{632\bibrangedash 654}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1002/tea.20311
+      \endverb
+      \verb{file}
+      \verb Schwarz, Reiser et al. 2009 - Developing a learning progression:Attachments/Schwarz, Reiser et al. 2009 - Developing a learning progression.pdf:application/pdf
+      \endverb
     \endentry
     \entry{SekreteriatderStandigenKonferenzderKultumsministerderLanderinderBundesrepubilikDeutschlan.2005}{misc}{}{}
       \name{author}{1}{}{%
@@ -9611,6 +10648,49 @@
       \verb https://www.kmk.org/fileadmin/Dateien/veroeffentlichungen_beschluesse/2024/2024_06_13-WeBiS_Physik_MSA.pdf
       \endverb
     \endentry
+    \entry{Siemens.2012}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=cfdf8964f401ce9decf9684053aba17e}{%
+           family={Siemens},
+           familyi={S\bibinitperiod},
+           given={George},
+           giveni={G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=62ead1a7c201d3b4bd5e04a83534ec2b}{%
+           family={Baker},
+           familyi={B\bibinitperiod},
+           given={Ryan\bibnamedelimb S.\bibnamedelimi J.\bibnamedelimi d.},
+           giveni={R\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim d\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{fullhash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{fullhashraw}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{bibnamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorbibnamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authornamehash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorfullhash}{a4031989dab33c87349ca07f95f4f1d5}
+      \strng{authorfullhashraw}{a4031989dab33c87349ca07f95f4f1d5}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{PDF | Growing interest in data and analytics in education, teaching, and learning raises the priority for increased, high-quality research into the... | Find, read and cite all the research you need on ResearchGate}
+      \field{title}{Learning analytics and educational data mining}
+      \field{year}{2012}
+      \verb{doi}
+      \verb 10.1145/2330601.2330661
+      \endverb
+      \verb{urlraw}
+      \verb https://www.researchgate.net/publication/254462827_Learning_analytics_and_educational_data_mining_Towards_communication_and_collaboration
+      \endverb
+      \verb{url}
+      \verb https://www.researchgate.net/publication/254462827_Learning_analytics_and_educational_data_mining_Towards_communication_and_collaboration
+      \endverb
+    \endentry
     \entry{Smith.2006}{article}{}{}
       \name{author}{4}{}{%
         {{un=0,uniquepart=base,hash=ad0a24e1f216b5e8274f9c6454f5a41a}{%
@@ -9657,13 +10737,65 @@
       \field{journaltitle}{Measurement: Interdisciplinary Research {\&} Perspective}
       \field{number}{1-2}
       \field{pagination}{page}
-      \field{title}{FOCUS ARTICLE: Implications of Research on Children's Learning for Standards and Assessment: A Proposed Learning Progression for Matter and the Atomic-Molecular Theory}
+      \field{title}{Implications of Research on Children's Learning for Standards and Assessment: A Proposed Learning Progression for Matter and the Atomic-Molecular Theory}
       \field{volume}{4}
       \field{year}{2006}
       \field{pages}{1\bibrangedash 98}
       \range{pages}{98}
       \verb{doi}
       \verb 10.1080/15366367.2006.9678570
+      \endverb
+    \endentry
+    \entry{Songer.2009}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=4ed08f55f3c34cfde1c68c0c36ebd2a3}{%
+           family={Songer},
+           familyi={S\bibinitperiod},
+           given={Nancy\bibnamedelima Butler},
+           giveni={N\bibinitperiod\bibinitdelim B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d9b8085b8a8cc4514567dc0817b7c95f}{%
+           family={Kelcey},
+           familyi={K\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=d7df7474725ab7a884c7e093434dcb1e}{%
+           family={Gotwals},
+           familyi={G\bibinitperiod},
+           given={Amelia\bibnamedelima Wenk},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{7a94b0940b26665f16c250164e984d4f}
+      \strng{fullhash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{fullhashraw}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{bibnamehash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authorbibnamehash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authornamehash}{7a94b0940b26665f16c250164e984d4f}
+      \strng{authorfullhash}{7702f0e3ac7f6eeeb407677c0d423092}
+      \strng{authorfullhashraw}{7702f0e3ac7f6eeeb407677c0d423092}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{0022-4308}
+      \field{journaltitle}{Journal of Research in Science Teaching}
+      \field{number}{6}
+      \field{pagination}{page}
+      \field{title}{How and when does complex reasoning occur? Empirically driven development of a learning progression focused on complex reasoning about biodiversity}
+      \field{volume}{46}
+      \field{year}{2009}
+      \field{pages}{610\bibrangedash 631}
+      \range{pages}{22}
+      \verb{doi}
+      \verb 10.1002/tea.20313
+      \endverb
+      \verb{file}
+      \verb Songer, Kelcey et al. 2009 - How and when does complex:Attachments/Songer, Kelcey et al. 2009 - How and when does complex.pdf:application/pdf
       \endverb
     \endentry
     \entry{StatistischesBundesamt.2025}{misc}{}{}
