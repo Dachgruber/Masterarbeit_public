@@ -143,9 +143,9 @@ class TestSimulation:
             pred = pred[0]
         
         # print(f'ERRORFUNC: Comparing {pred} and {truth}')
-        d = abs(truth - pred)
+        d = abs(truth - pred) # low vals for d mean good predicition 
         kwargs = self.methodArgs
-        returnVal = 0
+        returnVal = 0 # high vals mean good prediction
         match self.method:
             case "abs":
                 returnVal = 1 / (1 + d)
@@ -210,6 +210,13 @@ class TestSimulation:
         truth = self.groundTruth.iloc[0][self.n_currentTask ]
         pred = predictedTruth.iloc[0]
         error = self.errorFunction(truth, pred) 
+        # if type(truth) == dict:
+        #     truth = self.collapse_scores(truth)
+
+        # if type(pred) == pd.Series:
+        #     pred = pred[0]
+        
+        # error = abs(truth - pred) # low vals for d mean good predicition 
 
         # if method == "auc":
         #     truths, preds = zip(*results)

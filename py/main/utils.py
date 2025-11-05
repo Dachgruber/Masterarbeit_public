@@ -522,12 +522,15 @@ main program. Loads in the data, performs all necessary steps on it and outputs 
 '''
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
-    PATH_ASSISTMENT_SB = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
-    PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
-    dp = DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
+    # PATH_ASSISTMENT_SB = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
+    # PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
+    # dp = DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
+    dp = DataPrepper(PATH_ASSISTMENT)
     # dp.prepareAssistment()
 
     df = dp.df
+
+    
     # dp = DataPrepper(PATH)
     # df = dp.get_scores('Score')
     # stat = StatisticHelper(df)

@@ -8,7 +8,8 @@ Visualizes a graph from manual input or CSV-data using pyvis (visjs).
 class Visualizer:
 
     def __init__(self,directed):
-        self.net = Network(directed=directed, height='800px', width='100%', bgcolor='#ffffff', font_color='black', select_menu=True, filter_menu=True)
+        # Normally use font_color='black', but #10000000 makes them transparent for cleaner look
+        self.net = Network(directed=directed, height='800px', width='100%', bgcolor='#ffffff', font_color='#10000000', select_menu=True, filter_menu=True)
         self.net.inherit_edge_colors(True)
         self.net.force_atlas_2based(gravity=-300)
         self.layout = None
@@ -46,7 +47,7 @@ class Visualizer:
 
     def togglePhysics(self,enabled=True):
         self.net.toggle_physics(enabled)   
-    
+
     def setLayout(self, form):
         match form:
             case "circle":
@@ -69,8 +70,19 @@ class Visualizer:
         #     pass
             # G = nx.
 
+        # use something better than random colours
         for node in unique_nodes:
-            self.net.add_node(node, label=node, color=self._getRandomColour(), value=1)
+            if "ls1" in node:
+                color = "red"
+            elif "ls2" in node:
+                color = "green"
+            elif "ls3" in node:
+                color = "blue"
+            else:
+                color = "gray"  # default color if no match
+
+            # self.net.add_node(node, label=node, color=self._getRandomColour(), value=1)
+            self.net.add_node(node, label=node, color=color, value=1)
 
         for _, row in df.iterrows():
             self.net.add_edge(row.iloc[0], row.iloc[1], value=row.iloc[2],label=str(row.iloc[2]),arrowStrikethrough = False)
