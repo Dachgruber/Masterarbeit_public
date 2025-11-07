@@ -495,6 +495,23 @@
            giveni={E\bibinitperiod},
            givenun=0}}%
       }
+      \name{editor}{3}{}{%
+        {{hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod}}}%
+        {{hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod}}}%
+      }
       \list{publisher}{1}{%
         {Springer, Berlin, Heidelberg}%
       }
@@ -506,6 +523,10 @@
       \strng{authornamehash}{2675bf9f3e87d4d793119bd76c5500f3}
       \strng{authorfullhash}{0f7908c954c4353f8b87fff3b20f510e}
       \strng{authorfullhashraw}{0f7908c954c4353f8b87fff3b20f510e}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
       \field{extraname}{2}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -1698,6 +1719,23 @@
            giveni={A\bibinitperiod},
            givenun=0}}%
       }
+      \name{editor}{3}{}{%
+        {{hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod}}}%
+        {{hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod}}}%
+      }
       \list{publisher}{1}{%
         {Springer, Berlin, Heidelberg}%
       }
@@ -1709,6 +1747,10 @@
       \strng{authornamehash}{74c16b810bd4a5af7958394878e61f60}
       \strng{authorfullhash}{74c16b810bd4a5af7958394878e61f60}
       \strng{authorfullhashraw}{74c16b810bd4a5af7958394878e61f60}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -1964,46 +2006,6 @@
       \endverb
       \verb{file}
       \verb Harris, Millman et al. 2020 - Array programming with NumPy:Attachments/Harris, Millman et al. 2020 - Array programming with NumPy.pdf:application/pdf
-      \endverb
-    \endentry
-    \entry{Heffernan.2014}{misc}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
-           family={Heffernan},
-           familyi={H\bibinitperiod},
-           given={Neil\bibnamedelima T.},
-           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {Worcester, Massachusetts}%
-      }
-      \strng{namehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{fullhash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{fullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{bibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorbibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authornamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorfullhash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorfullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{2009-2010 ASSISTment Data [Data set]}
-      \field{urlday}{31}
-      \field{urlmonth}{10}
-      \field{urlyear}{2025}
-      \field{year}{2014}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
-      \endverb
-      \verb{url}
-      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
       \endverb
     \endentry
     \entry{HerrmannAbell.2018}{article}{}{}
@@ -2283,123 +2285,68 @@
       \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
       \endverb
     \endentry
-    \entry{Kaldaras.2024b}{inbook}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
-           family={Kaldaras},
-           familyi={K\bibinitperiod},
-           given={Leonora},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=1,uniquepart=given,hash=e4a22f73ef050073659ec847e1fda0e8}{%
-           family={Krajcik},
-           familyi={K\bibinitperiod},
-           given={Joseph},
-           giveni={J\bibinitperiod},
-           givenun=1}}%
-      }
-      \list{publisher}{1}{%
-        {Routledge}%
-      }
-      \strng{namehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{fullhash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{fullhashraw}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{bibnamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorbibnamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authornamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorfullhash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorfullhashraw}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Recent educational reforms in the US and worldwide emphasize the need to support learners in developing the ability to apply the content knowledge and skills}
-      \field{bookpagination}{page}
-      \field{booktitle}{Handbook of Research on Science Learning Progressions}
-      \field{title}{Development and Validation of Knowledge-In-Use Learning Progressions}
-      \field{year}{2024}
-      \field{pages}{70\bibrangedash 87}
-      \range{pages}{18}
-      \verb{doi}
-      \verb 10.4324/9781003170785-6
-      \endverb
-      \verb{urlraw}
-      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781003170785-6/development-validation-knowledge-use-learning-progressions-leonora-kaldaras-joseph-krajcik
-      \endverb
-      \verb{url}
-      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781003170785-6/development-validation-knowledge-use-learning-progressions-leonora-kaldaras-joseph-krajcik
-      \endverb
-    \endentry
-    \entry{Kaldaras.2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
-           family={Kaldaras},
-           familyi={K\bibinitperiod},
-           given={Leonora},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=3ab00ea1786c508f65e6ced8d9ca25af}{%
-           family={Haudek},
-           familyi={H\bibinitperiod},
-           given={Kevin},
-           giveni={K\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
-           family={Krajcik},
-           familyi={K\bibinitperiod},
-           given={Joseph},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{7abba743ca8714e4a9573fef750e889b}
-      \strng{fullhash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{fullhashraw}{ad3046055858e09c37566fc64a37f42a}
-      \strng{bibnamehash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authorbibnamehash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authornamehash}{7abba743ca8714e4a9573fef750e889b}
-      \strng{authorfullhash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authorfullhashraw}{ad3046055858e09c37566fc64a37f42a}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{We discuss transforming STEM education using three aspects: learning progressions (LPs), constructed response performance assessments, and artificial intelligence (AI). Using LPs to inform instruction, curriculum, and assessment design helps foster students' ability to apply content and practices to explain phenomena, which reflects deeper science understanding. To measure the progress along these LPs, performance assessments combining elements of disciplinary ideas, crosscutting concepts and practices are needed. However, these tasks are time-consuming and expensive to score and provide feedback for. Artificial intelligence (AI) allows to validate the LPs and evaluate performance assessments for many students quickly and efficiently. The evaluation provides a report describing student progress along LP and the supports needed to attain a higher LP level. We suggest using unsupervised, semi-supervised ML and generative AI (GAI) at early LP validation stages to identify relevant proficiency patterns and start building an LP. We further suggest employing supervised ML and GAI for developing targeted LP-aligned performance assessment for more accurate performance diagnosis at advanced LP validation stages. Finally, we discuss employing AI for designing automatic feedback systems for providing personalized feedback to students and helping teachers implement LP-based learning. We discuss the challenges of realizing these tasks and propose future research avenues.}
-      \field{issn}{2196-7822}
-      \field{journaltitle}{International Journal of STEM Education}
-      \field{number}{1}
-      \field{pagination}{page}
-      \field{title}{Employing automatic analysis tools aligned to learning progressions to assess knowledge application and support learning in STEM}
-      \field{volume}{11}
-      \field{year}{2024}
-      \field{pages}{1\bibrangedash 17}
-      \range{pages}{17}
-      \verb{doi}
-      \verb 10.1186/s40594-024-00516-0
-      \endverb
-      \verb{file}
-      \verb Kaldaras, Haudek et al. 2024 - Employing automatic analysis tools aligned:Attachments/Kaldaras, Haudek et al. 2024 - Employing automatic analysis tools aligned.pdf:application/pdf
-      \endverb
-      \verb{urlraw}
-      \verb https://stemeducationjournal.springeropen.com/articles/10.1186/s40594-024-00516-0
-      \endverb
-      \verb{url}
-      \verb https://stemeducationjournal.springeropen.com/articles/10.1186/s40594-024-00516-0
-      \endverb
-    \endentry
-    \entry{Khajah.2016}{misc}{}{}
-      \name{author}{3}{}{%
-        {{un=1,uniquepart=given,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
+    \entry{Khajah.2014}{article}{}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
            family={Khajah},
            familyi={K\bibinitperiod},
            given={Mohammad},
            giveni={M\bibinitperiod},
-           givenun=1}}%
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6ac6908476e1c124b41a7e67cbd6627d}{%
+           family={Wing},
+           familyi={W\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
+           family={Lindsey},
+           familyi={L\bibinitperiod},
+           given={Robert\bibnamedelima V.},
+           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=77077fcee6dfa9a4ef5e7b64ec70d54a}{%
+           family={Mozer},
+           familyi={M\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{fullhash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{fullhashraw}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{bibnamehash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authorbibnamehash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{authorfullhash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authorfullhashraw}{28dc166cc13498aaa482ff002eefa65d}
+      \field{extraname}{1}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{A principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theories of individual dierences among students and problems is proposed. An eective tutor|human or digital|must determine what a student does and does not know. Inferring a student's knowledge state is challenging because behavioral observations (e.g., correct vs. incorrect problem solution) provide only weak evidence. Two classes of models have been proposed to address the challenge. Latent-factor models employ a collaborative ltering approach in which data from a population of students solving a population of problems is used to predict the performance of an individual student on a specic problem. Knowledge-tracing models exploit a student's sequence of problem-solving attempts to determine the point at which a skill is mastered. Although these two approaches are complementary, only preliminary, informal steps have been taken to integrate them. We propose a principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theory of individual dierences among students and problems. We present results from three data sets from the DataShop repository indicating that the integrated architecture outperforms either alone. We nd signicant predictive value in considering the diculty of specic problems (within a skill), a source of information that has rarely been exploited.}
+      \field{journaltitle}{Educational Data Mining}
+      \field{title}{Integrating latent-factor and knowledge-tracing models to predict individual differences in learning}
+      \field{year}{2014}
+      \verb{urlraw}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
+      \endverb
+      \verb{url}
+      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
+      \endverb
+    \endentry
+    \entry{Khajah.2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
+           family={Khajah},
+           familyi={K\bibinitperiod},
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
         {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
            family={Lindsey},
            familyi={L\bibinitperiod},
@@ -2421,10 +2368,12 @@
       \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
       \strng{authorfullhash}{c378270f2c1ed233d4c37faeca53b12d}
       \strng{authorfullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \field{extraname}{2}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{In theoretical cognitive science, there is a tension between highly structured models whose parameters have a direct psychological interpretation and highly complex, general-purpose models whose parameters and representations are difficult to interpret. The former typically provide more insight into cognition but the latter often perform better. This tension has recently surfaced in the realm of educational data mining, where a deep learning approach to predicting students' performance as they work through a series of exercises---termed deep knowledge tracing or DKT---has demonstrated a stunning performance advantage over the mainstay of the field, Bayesian knowledge tracing or BKT. In this article, we attempt to understand the basis for DKT's advantage by considering the sources of statistical regularity in the data that DKT can leverage but which BKT cannot. We hypothesize four forms of regularity that BKT fails to exploit: recency effects, the contextualized trial sequence, inter-skill similarity, and individual variation in ability. We demonstrate that when BKT is extended to allow it more flexibility in modeling statistical regularities---using extensions previously proposed in the literature---BKT achieves a level of performance indistinguishable from that of DKT. We argue that while DKT is a powerful, useful, general-purpose framework for modeling student learning, its gains do not come from the discovery of novel representations---the fundamental advantage of deep learning. To answer the question posed in our title, knowledge tracing may be a domain that does not require `depth'; shallow models like BKT can perform just as well and offer us greater interpretability and explanatory power.}
@@ -2439,58 +2388,6 @@
       \endverb
       \verb{url}
       \verb https://arxiv.org/pdf/1604.02416
-      \endverb
-    \endentry
-    \entry{Khajah.2014}{article}{}{}
-      \name{author}{4}{}{%
-        {{un=1,uniquepart=given,hash=350c61291b39caa7a9f1636e9e20ca90}{%
-           family={Khajah},
-           familyi={K\bibinitperiod},
-           given={Mohammad\bibnamedelima M.},
-           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=1}}%
-        {{un=0,uniquepart=base,hash=6ac6908476e1c124b41a7e67cbd6627d}{%
-           family={Wing},
-           familyi={W\bibinitperiod},
-           given={R.},
-           giveni={R\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
-           family={Lindsey},
-           familyi={L\bibinitperiod},
-           given={Robert\bibnamedelima V.},
-           giveni={R\bibinitperiod\bibinitdelim V\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=77077fcee6dfa9a4ef5e7b64ec70d54a}{%
-           family={Mozer},
-           familyi={M\bibinitperiod},
-           given={M.},
-           giveni={M\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{f19080a77513dbf802d10233bcb91eba}
-      \strng{fullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{fullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{bibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authorbibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authornamehash}{f19080a77513dbf802d10233bcb91eba}
-      \strng{authorfullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authorfullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{A principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theories of individual dierences among students and problems is proposed. An eective tutor|human or digital|must determine what a student does and does not know. Inferring a student's knowledge state is challenging because behavioral observations (e.g., correct vs. incorrect problem solution) provide only weak evidence. Two classes of models have been proposed to address the challenge. Latent-factor models employ a collaborative ltering approach in which data from a population of students solving a population of problems is used to predict the performance of an individual student on a specic problem. Knowledge-tracing models exploit a student's sequence of problem-solving attempts to determine the point at which a skill is mastered. Although these two approaches are complementary, only preliminary, informal steps have been taken to integrate them. We propose a principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theory of individual dierences among students and problems. We present results from three data sets from the DataShop repository indicating that the integrated architecture outperforms either alone. We nd signicant predictive value in considering the diculty of specic problems (within a skill), a source of information that has rarely been exploited.}
-      \field{journaltitle}{Educational Data Mining}
-      \field{title}{Integrating latent-factor and knowledge-tracing models to predict individual differences in learning}
-      \field{year}{2014}
-      \verb{urlraw}
-      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
-      \endverb
-      \verb{url}
-      \verb https://www.semanticscholar.org/paper/Integrating-latent-factor-and-knowledge-tracing-to-Khajah-Wing/0534a2e9872e77bdfb00fcc3049f60908ab94605
       \endverb
     \endentry
     \entry{Kinchin.2000}{article}{}{}
@@ -2848,6 +2745,50 @@
       \verb{url}
       \verb https://www.researchgate.net/publication/226634837_Die_Conceptual_Change-Theorie
       \endverb
+    \endentry
+    \entry{.2018b}{book}{}{}
+      \name{editor}{3}{}{%
+        {{un=0,uniquepart=base,hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{fullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{fullhashraw}{120c0c51594d74c615fa73353ae8973e}
+      \strng{bibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{xrefsource}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-662-56320-5}
+      \field{title}{Theorien in der naturwissenschaftsdidaktischen Forschung}
+      \field{year}{2018}
     \endentry
     \entry{Kubsch.2019}{article}{}{}
       \name{author}{5}{}{%
@@ -5004,6 +4945,47 @@
       \verb https://www.researchgate.net/publication/277008576_PISA_2006_Die_Ergebnisse_der_dritten_internationalen_Vergleichsstudie
       \endverb
     \endentry
+    \entry{Proakis.2007}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5fe41cc224eb8b59f5bb9f1a7ba509f2}{%
+           family={Proakis},
+           familyi={P\bibinitperiod},
+           given={John\bibnamedelima G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2d1a3eaa951ee401f997794e76e4d75}{%
+           family={Manolakis},
+           familyi={M\bibinitperiod},
+           given={Dimitris\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Upper Saddle River N.J.}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Prentice Hall}%
+      }
+      \strng{namehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{fullhash}{a69d530665744d9d157ef023ff628abd}
+      \strng{fullhashraw}{a69d530665744d9d157ef023ff628abd}
+      \strng{bibnamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorbibnamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authornamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorfullhash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorfullhashraw}{a69d530665744d9d157ef023ff628abd}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4th ed.}
+      \field{isbn}{0131873741}
+      \field{title}{Digital signal processing}
+      \field{year}{2007}
+    \endentry
     \entry{Romero.2013}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
@@ -5837,20 +5819,6 @@
       \verb{doi}
       \verb 10.5281/zenodo.17229934
       \endverb
-    \endentry
-    \entry{.2018b}{book}{}{}
-      \list{publisher}{1}{%
-        {Springer, Berlin, Heidelberg}%
-      }
-      \field{sortinit}{T}
-      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{xrefsource}
-      \field{labeltitlesource}{title}
-      \field{isbn}{978-3-662-56320-5}
-      \field{title}{Theorien in der naturwissenschaftsdidaktischen Forschung}
-      \field{year}{2018}
     \endentry
     \entry{Viering.2010}{article}{}{}
       \name{author}{3}{}{%
@@ -6702,6 +6670,23 @@
            giveni={E\bibinitperiod},
            givenun=0}}%
       }
+      \name{editor}{3}{}{%
+        {{hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod}}}%
+        {{hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod}}}%
+      }
       \list{publisher}{1}{%
         {Springer, Berlin, Heidelberg}%
       }
@@ -6713,6 +6698,10 @@
       \strng{authornamehash}{2675bf9f3e87d4d793119bd76c5500f3}
       \strng{authorfullhash}{0f7908c954c4353f8b87fff3b20f510e}
       \strng{authorfullhashraw}{0f7908c954c4353f8b87fff3b20f510e}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
       \field{extraname}{1}
       \field{sortinit}{B}
       \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
@@ -7953,6 +7942,23 @@
            giveni={A\bibinitperiod},
            givenun=0}}%
       }
+      \name{editor}{3}{}{%
+        {{hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod}}}%
+        {{hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod}}}%
+        {{hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod}}}%
+      }
       \list{publisher}{1}{%
         {Springer, Berlin, Heidelberg}%
       }
@@ -7964,6 +7970,10 @@
       \strng{authornamehash}{74c16b810bd4a5af7958394878e61f60}
       \strng{authorfullhash}{74c16b810bd4a5af7958394878e61f60}
       \strng{authorfullhashraw}{74c16b810bd4a5af7958394878e61f60}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
       \field{sortinit}{G}
       \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
       \field{extradatescope}{labelyear}
@@ -8219,46 +8229,6 @@
       \endverb
       \verb{file}
       \verb Harris, Millman et al. 2020 - Array programming with NumPy:Attachments/Harris, Millman et al. 2020 - Array programming with NumPy.pdf:application/pdf
-      \endverb
-    \endentry
-    \entry{Heffernan.2014}{misc}{}{}
-      \name{author}{1}{}{%
-        {{un=0,uniquepart=base,hash=cd1ecb29774f62c395fccbd1b23c7603}{%
-           family={Heffernan},
-           familyi={H\bibinitperiod},
-           given={Neil\bibnamedelima T.},
-           giveni={N\bibinitperiod\bibinitdelim T\bibinitperiod},
-           givenun=0}}%
-      }
-      \list{location}{1}{%
-        {Worcester, Massachusetts}%
-      }
-      \strng{namehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{fullhash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{fullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{bibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorbibnamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authornamehash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorfullhash}{cd1ecb29774f62c395fccbd1b23c7603}
-      \strng{authorfullhashraw}{cd1ecb29774f62c395fccbd1b23c7603}
-      \field{sortinit}{H}
-      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{2009-2010 ASSISTment Data [Data set]}
-      \field{urlday}{31}
-      \field{urlmonth}{10}
-      \field{urlyear}{2025}
-      \field{year}{2014}
-      \field{urldateera}{ce}
-      \verb{urlraw}
-      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
-      \endverb
-      \verb{url}
-      \verb https://sites.google.com/site/assistmentsdata/home/2009-2010-assistment-data
       \endverb
     \endentry
     \entry{HerrmannAbell.2018}{article}{}{}
@@ -8538,123 +8508,14 @@
       \verb Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic:Attachments/Junge, Dettori 2018 - ROC Solid Receiver Operator Characteristic.pdf:application/pdf
       \endverb
     \endentry
-    \entry{Kaldaras.2024}{article}{}{}
-      \name{author}{3}{}{%
-        {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
-           family={Kaldaras},
-           familyi={K\bibinitperiod},
-           given={Leonora},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=3ab00ea1786c508f65e6ced8d9ca25af}{%
-           family={Haudek},
-           familyi={H\bibinitperiod},
-           given={Kevin},
-           giveni={K\bibinitperiod},
-           givenun=0}}%
-        {{un=0,uniquepart=base,hash=e4a22f73ef050073659ec847e1fda0e8}{%
-           family={Krajcik},
-           familyi={K\bibinitperiod},
-           given={Joseph},
-           giveni={J\bibinitperiod},
-           givenun=0}}%
-      }
-      \strng{namehash}{7abba743ca8714e4a9573fef750e889b}
-      \strng{fullhash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{fullhashraw}{ad3046055858e09c37566fc64a37f42a}
-      \strng{bibnamehash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authorbibnamehash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authornamehash}{7abba743ca8714e4a9573fef750e889b}
-      \strng{authorfullhash}{ad3046055858e09c37566fc64a37f42a}
-      \strng{authorfullhashraw}{ad3046055858e09c37566fc64a37f42a}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{We discuss transforming STEM education using three aspects: learning progressions (LPs), constructed response performance assessments, and artificial intelligence (AI). Using LPs to inform instruction, curriculum, and assessment design helps foster students' ability to apply content and practices to explain phenomena, which reflects deeper science understanding. To measure the progress along these LPs, performance assessments combining elements of disciplinary ideas, crosscutting concepts and practices are needed. However, these tasks are time-consuming and expensive to score and provide feedback for. Artificial intelligence (AI) allows to validate the LPs and evaluate performance assessments for many students quickly and efficiently. The evaluation provides a report describing student progress along LP and the supports needed to attain a higher LP level. We suggest using unsupervised, semi-supervised ML and generative AI (GAI) at early LP validation stages to identify relevant proficiency patterns and start building an LP. We further suggest employing supervised ML and GAI for developing targeted LP-aligned performance assessment for more accurate performance diagnosis at advanced LP validation stages. Finally, we discuss employing AI for designing automatic feedback systems for providing personalized feedback to students and helping teachers implement LP-based learning. We discuss the challenges of realizing these tasks and propose future research avenues.}
-      \field{issn}{2196-7822}
-      \field{journaltitle}{International Journal of STEM Education}
-      \field{number}{1}
-      \field{pagination}{page}
-      \field{title}{Employing automatic analysis tools aligned to learning progressions to assess knowledge application and support learning in STEM}
-      \field{volume}{11}
-      \field{year}{2024}
-      \field{pages}{1\bibrangedash 17}
-      \range{pages}{17}
-      \verb{doi}
-      \verb 10.1186/s40594-024-00516-0
-      \endverb
-      \verb{file}
-      \verb Kaldaras, Haudek et al. 2024 - Employing automatic analysis tools aligned:Attachments/Kaldaras, Haudek et al. 2024 - Employing automatic analysis tools aligned.pdf:application/pdf
-      \endverb
-      \verb{urlraw}
-      \verb https://stemeducationjournal.springeropen.com/articles/10.1186/s40594-024-00516-0
-      \endverb
-      \verb{url}
-      \verb https://stemeducationjournal.springeropen.com/articles/10.1186/s40594-024-00516-0
-      \endverb
-    \endentry
-    \entry{Kaldaras.2024b}{inbook}{}{}
-      \name{author}{2}{}{%
-        {{un=0,uniquepart=base,hash=c3ad0d2babaf8fd48056a7e5b823fecc}{%
-           family={Kaldaras},
-           familyi={K\bibinitperiod},
-           given={Leonora},
-           giveni={L\bibinitperiod},
-           givenun=0}}%
-        {{un=1,uniquepart=given,hash=e4a22f73ef050073659ec847e1fda0e8}{%
-           family={Krajcik},
-           familyi={K\bibinitperiod},
-           given={Joseph},
-           giveni={J\bibinitperiod},
-           givenun=1}}%
-      }
-      \list{publisher}{1}{%
-        {Routledge}%
-      }
-      \strng{namehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{fullhash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{fullhashraw}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{bibnamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorbibnamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authornamehash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorfullhash}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \strng{authorfullhashraw}{e53d17f538ba89bf4ea53dc55e6f4dcf}
-      \field{sortinit}{K}
-      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{uniqueprimaryauthor}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{abstract}{Recent educational reforms in the US and worldwide emphasize the need to support learners in developing the ability to apply the content knowledge and skills}
-      \field{bookpagination}{page}
-      \field{booktitle}{Handbook of Research on Science Learning Progressions}
-      \field{title}{Development and Validation of Knowledge-In-Use Learning Progressions}
-      \field{year}{2024}
-      \field{pages}{70\bibrangedash 87}
-      \range{pages}{18}
-      \verb{doi}
-      \verb 10.4324/9781003170785-6
-      \endverb
-      \verb{urlraw}
-      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781003170785-6/development-validation-knowledge-use-learning-progressions-leonora-kaldaras-joseph-krajcik
-      \endverb
-      \verb{url}
-      \verb https://www.taylorfrancis.com/chapters/edit/10.4324/9781003170785-6/development-validation-knowledge-use-learning-progressions-leonora-kaldaras-joseph-krajcik
-      \endverb
-    \endentry
     \entry{Khajah.2016}{misc}{}{}
       \name{author}{3}{}{%
-        {{un=1,uniquepart=given,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
+        {{un=0,uniquepart=base,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
            family={Khajah},
            familyi={K\bibinitperiod},
            given={Mohammad},
            giveni={M\bibinitperiod},
-           givenun=1}}%
+           givenun=0}}%
         {{un=0,uniquepart=base,hash=a0e4a6bf29b412fe751125265ce9f7ea}{%
            family={Lindsey},
            familyi={L\bibinitperiod},
@@ -8676,10 +8537,12 @@
       \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
       \strng{authorfullhash}{c378270f2c1ed233d4c37faeca53b12d}
       \strng{authorfullhashraw}{c378270f2c1ed233d4c37faeca53b12d}
+      \field{extraname}{1}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{In theoretical cognitive science, there is a tension between highly structured models whose parameters have a direct psychological interpretation and highly complex, general-purpose models whose parameters and representations are difficult to interpret. The former typically provide more insight into cognition but the latter often perform better. This tension has recently surfaced in the realm of educational data mining, where a deep learning approach to predicting students' performance as they work through a series of exercises---termed deep knowledge tracing or DKT---has demonstrated a stunning performance advantage over the mainstay of the field, Bayesian knowledge tracing or BKT. In this article, we attempt to understand the basis for DKT's advantage by considering the sources of statistical regularity in the data that DKT can leverage but which BKT cannot. We hypothesize four forms of regularity that BKT fails to exploit: recency effects, the contextualized trial sequence, inter-skill similarity, and individual variation in ability. We demonstrate that when BKT is extended to allow it more flexibility in modeling statistical regularities---using extensions previously proposed in the literature---BKT achieves a level of performance indistinguishable from that of DKT. We argue that while DKT is a powerful, useful, general-purpose framework for modeling student learning, its gains do not come from the discovery of novel representations---the fundamental advantage of deep learning. To answer the question posed in our title, knowledge tracing may be a domain that does not require `depth'; shallow models like BKT can perform just as well and offer us greater interpretability and explanatory power.}
@@ -8698,12 +8561,12 @@
     \endentry
     \entry{Khajah.2014}{article}{}{}
       \name{author}{4}{}{%
-        {{un=1,uniquepart=given,hash=350c61291b39caa7a9f1636e9e20ca90}{%
+        {{un=0,uniquepart=base,hash=5230d3a29371a4b0b34d100ea1bb60d5}{%
            family={Khajah},
            familyi={K\bibinitperiod},
-           given={Mohammad\bibnamedelima M.},
-           giveni={M\bibinitperiod\bibinitdelim M\bibinitperiod},
-           givenun=1}}%
+           given={Mohammad},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
         {{un=0,uniquepart=base,hash=6ac6908476e1c124b41a7e67cbd6627d}{%
            family={Wing},
            familyi={W\bibinitperiod},
@@ -8723,18 +8586,20 @@
            giveni={M\bibinitperiod},
            givenun=0}}%
       }
-      \strng{namehash}{f19080a77513dbf802d10233bcb91eba}
-      \strng{fullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{fullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{bibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authorbibnamehash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authornamehash}{f19080a77513dbf802d10233bcb91eba}
-      \strng{authorfullhash}{2314b9f2e5423015fc6ee1dbf4546b58}
-      \strng{authorfullhashraw}{2314b9f2e5423015fc6ee1dbf4546b58}
+      \strng{namehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{fullhash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{fullhashraw}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{bibnamehash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authorbibnamehash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authornamehash}{26590ee28fbfe1988d38959711b043ef}
+      \strng{authorfullhash}{28dc166cc13498aaa482ff002eefa65d}
+      \strng{authorfullhashraw}{28dc166cc13498aaa482ff002eefa65d}
+      \field{extraname}{2}
       \field{sortinit}{K}
       \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
       \field{extradatescope}{labelyear}
       \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{abstract}{A principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theories of individual dierences among students and problems is proposed. An eective tutor|human or digital|must determine what a student does and does not know. Inferring a student's knowledge state is challenging because behavioral observations (e.g., correct vs. incorrect problem solution) provide only weak evidence. Two classes of models have been proposed to address the challenge. Latent-factor models employ a collaborative ltering approach in which data from a population of students solving a population of problems is used to predict the performance of an individual student on a specic problem. Knowledge-tracing models exploit a student's sequence of problem-solving attempts to determine the point at which a skill is mastered. Although these two approaches are complementary, only preliminary, informal steps have been taken to integrate them. We propose a principled synthesis of the two approaches in a hierarchical Bayesian model that predicts student performance by integrating a theory of the temporal dynamics of learning with a theory of individual dierences among students and problems. We present results from three data sets from the DataShop repository indicating that the integrated architecture outperforms either alone. We nd signicant predictive value in considering the diculty of specic problems (within a skill), a source of information that has rarely been exploited.}
@@ -9103,6 +8968,50 @@
       \verb{url}
       \verb https://www.researchgate.net/publication/226634837_Die_Conceptual_Change-Theorie
       \endverb
+    \endentry
+    \entry{.2018b}{book}{}{}
+      \name{editor}{3}{}{%
+        {{un=0,uniquepart=base,hash=0818a0060f31217d5e5057fb819e9404}{%
+           family={Krüger},
+           familyi={K\bibinitperiod},
+           given={Dirk},
+           giveni={D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=eea7967ebcd2c03290709c0a12c4ac41}{%
+           family={Parchmann},
+           familyi={P\bibinitperiod},
+           given={Ilka},
+           giveni={I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c8d858713cb9e889098f2b3d8f50041a}{%
+           family={Schecker},
+           familyi={S\bibinitperiod},
+           given={Horst},
+           giveni={H\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Springer, Berlin, Heidelberg}%
+      }
+      \strng{namehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{fullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{fullhashraw}{120c0c51594d74c615fa73353ae8973e}
+      \strng{bibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorbibnamehash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editornamehash}{5b8a22f9896d92538f3d81a4721a3850}
+      \strng{editorfullhash}{120c0c51594d74c615fa73353ae8973e}
+      \strng{editorfullhashraw}{120c0c51594d74c615fa73353ae8973e}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{xrefsource}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{editor}
+      \field{labeltitlesource}{title}
+      \field{isbn}{978-3-662-56320-5}
+      \field{title}{Theorien in der naturwissenschaftsdidaktischen Forschung}
+      \field{year}{2018}
     \endentry
     \entry{Kubsch.2022}{article}{}{}
       \name{author}{12}{}{%
@@ -11259,6 +11168,47 @@
       \verb https://link.springer.com/chapter/10.1007/978-3-663-11042-2_5
       \endverb
     \endentry
+    \entry{Proakis.2007}{book}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=5fe41cc224eb8b59f5bb9f1a7ba509f2}{%
+           family={Proakis},
+           familyi={P\bibinitperiod},
+           given={John\bibnamedelima G.},
+           giveni={J\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b2d1a3eaa951ee401f997794e76e4d75}{%
+           family={Manolakis},
+           familyi={M\bibinitperiod},
+           given={Dimitris\bibnamedelima G.},
+           giveni={D\bibinitperiod\bibinitdelim G\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{location}{1}{%
+        {Upper Saddle River N.J.}%
+      }
+      \list{publisher}{1}{%
+        {Pearson Prentice Hall}%
+      }
+      \strng{namehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{fullhash}{a69d530665744d9d157ef023ff628abd}
+      \strng{fullhashraw}{a69d530665744d9d157ef023ff628abd}
+      \strng{bibnamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorbibnamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authornamehash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorfullhash}{a69d530665744d9d157ef023ff628abd}
+      \strng{authorfullhashraw}{a69d530665744d9d157ef023ff628abd}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{edition}{4th ed.}
+      \field{isbn}{0131873741}
+      \field{title}{Digital signal processing}
+      \field{year}{2007}
+    \endentry
     \entry{Romero.2013}{article}{}{}
       \name{author}{2}{}{%
         {{un=0,uniquepart=base,hash=645f9ce7693cd11d2939ec1b69b0e0ff}{%
@@ -12092,20 +12042,6 @@
       \verb{doi}
       \verb 10.5281/zenodo.17229934
       \endverb
-    \endentry
-    \entry{.2018b}{book}{}{}
-      \list{publisher}{1}{%
-        {Springer, Berlin, Heidelberg}%
-      }
-      \field{sortinit}{T}
-      \field{sortinithash}{9af77f0292593c26bde9a56e688eaee9}
-      \field{extradatescope}{labelyear}
-      \field{labeldatesource}{}
-      \true{xrefsource}
-      \field{labeltitlesource}{title}
-      \field{isbn}{978-3-662-56320-5}
-      \field{title}{Theorien in der naturwissenschaftsdidaktischen Forschung}
-      \field{year}{2018}
     \endentry
     \entry{Viering.2010}{article}{}{}
       \name{author}{3}{}{%
