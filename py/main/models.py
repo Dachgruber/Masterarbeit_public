@@ -1,3 +1,7 @@
+'''
+This is a collection of the different models used in the thesis paper. Note, that BKT and DKT are not used here as they require some special sauce™ to get working. All the calling and prep work for DKT/BKT is handled in the respecting files.
+'''
+
 import pandas as pd
 import numpy as np
 import utils
@@ -9,27 +13,34 @@ PATH = 'Masterarbeit/data/student_kes.csv'
 # PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
 # PATH_ASSISTMENT = 'Masterarbeit/data/non_skill_builder_data_new.csv'
 class Model:
-
+    '''
+    Baseline parent class to aid as an interface. Every Model should have a prep() and a predict() to make implementation
+    inside the simulation easier
+    '''
     def prep(self):
         '''
-        do the preparation work needed to perform a prediction
+        do the preparation work needed to perform a prediction. Only gets called once
         '''
         pass
     def predict(self, present) -> pd.DataFrame:
         '''
-        return some prediciton based on the provided present
+        return some prediciton based on the provided present. Gets called once for each task.
         '''
         pass
 
 class JaccardModel(Model):
+    '''
+    This is the baseline-Jaccard model that uses jaccard index to generate predictions. Note, how this version was
+    ported into the newJaccardModel for easier comparison
+    '''
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
         self.df = None
 
     def prep(self):
         
-        # prep = utils.DataPrepper(PATH)
-        prep = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
+        prep = utils.DataPrepper(PATH)
+        # prep = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
         self.df = prep.get_jaccard_matrix()
         
     def predict(self, present) -> pd.DataFrame:
@@ -41,8 +52,6 @@ class JaccardModel(Model):
 
         known_tasks = present.columns
         known_values = present.iloc[0]
-
-
 
         predictions = []
         for target in all_tasks:
@@ -61,10 +70,11 @@ class JaccardModel(Model):
 
         return pd.DataFrame([predictions], columns=all_tasks)
 
-'''
-The new version of the Jaccard Model. Tracks exposures to certain KEs and how well they were showen in the past (mastery).
-'''
 class newJaccardModel(Model):
+    '''
+    The new version of the Jaccard Model. Tracks exposures to certain KEs and how well they were showen in the past (mastery).
+    This implements the baseline-version as well as the extended version and blends them together.
+    '''
     def __init__(self, lenOfDataset, blendingRatio = 0.5):
         self.len = lenOfDataset
         self.blendingRatio = blendingRatio
@@ -78,7 +88,7 @@ class newJaccardModel(Model):
         self.task2KEs = prep.get_task2KE_map()
 
     def collapse_scores(self, d, neutral=0.5):
-        """Turn a KE→score dict into a single number, handling NaNs safely."""
+        """Turn a KE-score dict into a single number, handling NaNs safely."""
         if not d:
             return neutral
         vals = [v for v in d.values() if pd.notna(v)]
@@ -132,7 +142,6 @@ class newJaccardModel(Model):
             # Weighted average using Jaccard similarities. Averages the score of one task and uses it to compute
             # the prediciton
                     
-            # TODO: check if the jaccards are actually correct
             # get the Jaccards from the target task to every other task. Skip already known tasks
             sims = self.df.loc[known_tasks, target]
             weights = sims.values # these are the raw jaccard indices
@@ -183,26 +192,11 @@ class newJaccardModel(Model):
         # return pd.DataFrame([predictions], columns=all_tasks)
         return pd.DataFrame([predictions])
 
-class KE_Tracing(Model):
-    def __init__(self, lenOfDataset):
-        self.len = lenOfDataset
-        self.df = None
-
-    def prep(self):
-        
-        prep = utils.DataPrepper(PATH)
-        # self.df = prep.get_jaccard_matrix()
-
-        self.dict_of_kes = prep.get_kes_per_task() # should return a matrix with KEs als columns and task_ids as rows
-        self.task_ids = self.get_task_ids()
-
-    def predict(self, present):
-        # task now stands for
-        for i in range(0,len(present)):
-            pass
-
 
 class MLR(Model):
+    '''
+    ancient model that leverages multiple linear regression to generate predictions. Very slow to compute, and does not have good results, so it was dropped in favor for other models.
+    '''
     def __init__(self, lenOfDataset, reCompute = False ):
         self.reCompute = reCompute
         self.len = lenOfDataset
@@ -263,6 +257,10 @@ class MLR(Model):
         return pd.DataFrame([ [predictions[task] for task in self.all_tasks] ], columns=self.all_tasks)
 
 class BKT(Model):
+    '''
+    Attempt of using pyBKT to generate a model for the simulation. I scrapped it in favor of 
+    using a seperate script and generating AUCs instead.
+    '''
     def __init__(self, skill_name='default_skill'):
         self.model = BKTBase()
         self.skill = skill_name
