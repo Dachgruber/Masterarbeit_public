@@ -9,6 +9,7 @@ import random
 import scipy.stats as stats
 import matplotlib.pyplot as plt
 import seaborn as sns
+import numpy as np
 
 import time
 # import torch
@@ -29,16 +30,44 @@ class DataPrepper:
         if assistment:
             print("--------------ASSISTMENT DATASET DETECTED-------------")
             self.df = pd.read_csv(self.PATH,encoding='mbcs').fillna(0)
-            self.prepareAssistment()
+            self.prepareNonSkillBuilderAssistment()
         else:
             self.df = pd.read_csv(self.PATH).fillna(0) # fill the nan-values with 0s (equal to "KE not shown") to streamline the analysis
 
-    # prepares the dataset from the ASSISTment program to use our naming convention
-    def prepareAssistment(self):
+    # prepares the non SkillBuilder dataset from the ASSISTment program to use our naming convention
+    def prepareNonSkillBuilderAssistment(self):
+        self.df = self.df.rename(columns={
+            'user_id': 'sid',
+            # 'problem_id': 'task_id', # each problem only requires one skill at a time, so use assistment instead
+            'assistment_id': 'task_id',
+            'skill_name': 'KEs',
+            'correct': 'Score'
+        })
+
+        # split KEs into list
+        self.df['KEs'] = self.df['KEs'].str.split(',')
+
+        # explode so each skill gets its own row
+        df_exploded = self.df.explode('KEs', ignore_index=True)
+
+        # Clean up whitespace if needed
+        df_exploded['KEs'] = df_exploded['KEs'].str.strip()
+
+        # Select only the necessary columns to reduce storage space
+        self.df = df_exploded[['sid','task_id','KEs','Score']] 
+        self.df['new_task_id'] = pd.factorize(self.df["task_id"])[0] + 1 # this is extremly scuffed, but it works for generating the new_task_id
+
+        # drop rows with no interpretable data entries. Also, only select first 5000
+        self.df = self.df.replace('', np.nan).dropna().sort_values(by='KEs').head(100000)
+        print(f"[DAPRP] generating Dataframe with\n {self.df.nunique()}")
+
+    # prepares the SkillBuilder dataset from the ASSISTment program to use our naming convention
+    def prepareSkillBuilderAssistment(self):
         # rename the columns we actually need for the Jaccard Models
         self.df = self.df.rename(columns={
             'user_id': 'sid',
-            'problem_id': 'task_id',
+            # 'problem_id': 'task_id', # each problem only requires one skill at a time, so use assistment instead
+            'assistment_id': 'task_id',
             'skill_name': 'KEs',
             'correct': 'Score'
         })
@@ -47,14 +76,83 @@ class DataPrepper:
         self.df['new_task_id'] = pd.factorize(self.df["task_id"])[0] + 1 # this is extremly scuffed, but it works for generating the new_task_id
         self.df = self.df.reset_index(drop=True)
 
-        # For debug purposes, only select 20 students so that my PC doesnt kill itself
-        # randomly select 20 unique student IDs
-        selected_sids = self.df["sid"].drop_duplicates().sample(n=20, random_state=42)
-        # filter the dataframe to only include these students
-        df_subset = self.df[self.df["sid"].isin(selected_sids)]
-        self.df = df_subset
+        # For debug purposes, only select a few students so that my PC doesnt kill itself (otherwise this operation WILL devour the RAM)
+        only_select_a_few = True
+        NUM_OF_STUDENTS = 1200
+        NUM_OF_TASKS = 600
+        if (only_select_a_few):
+            
+            # --- assume df is your dataframe with ['sid', 'task_id'] ---
+            df_unique = self.df.drop_duplicates(subset=['sid', 'task_id'])
 
-        print(self.df.head(20))
+            # keep only students who did at least 50 tasks (adjustable)
+            df_filtered = (
+                df_unique.groupby('sid')
+                .filter(lambda g: g['task_id'].nunique() >= 5)
+            )
+
+            # count how many students per task
+            task_counts = (
+                df_filtered.groupby('task_id')['sid']
+                .nunique()
+                .sort_values(ascending=False)
+            )
+
+            # helper function: given task subset, return students who did all of them
+            def students_with_all(tasks, df_):
+                sid_counts = (
+                    df_[df_['task_id'].isin(tasks)]
+                    .groupby('sid')['task_id']
+                    .nunique()
+                )
+                return sid_counts[sid_counts == len(tasks)].index
+
+            # search for densest square block
+            best_score = 0
+            best_students = None
+            best_tasks = None
+
+            for n_tasks in range(80, 10, -5):  # try smaller sets gradually
+                candidate_tasks = task_counts.head(n_tasks).index
+                students = students_with_all(candidate_tasks, df_filtered)
+                n_students = len(students)
+                
+                # "density score" = min(n_students, n_tasks)
+                if n_students and min(n_students, n_tasks) > best_score:
+                    best_score = min(n_students, n_tasks)
+                    best_students = students
+                    best_tasks = candidate_tasks
+                    print(f"Found {n_students} students with all {n_tasks} tasks.")
+                    if n_students > 2 * n_tasks:
+                        break  # already large enough
+
+            # final reduced dataset
+            df_reduced = df_filtered[
+                df_filtered['sid'].isin(best_students) &
+                df_filtered['task_id'].isin(best_tasks)
+            ]
+
+            print(f"\n✅ Selected block: {len(best_students)} students x {len(best_tasks)} tasks")
+            print(f"✅ Total rows: {len(df_reduced)}")
+            raise AssertionError("Break here please")
+
+            # randomly select 20 unique student IDs
+            selected_sids = self.df["sid"].drop_duplicates().sample(n=NUM_OF_STUDENTS, random_state=42)
+            # filter the dataframe to only include these students
+            df_subset = self.df[self.df["sid"].isin(selected_sids)]
+
+            # same with tasks_ids, but sample in the already selected sids
+            sampled_task_ids = df_subset['task_id'].drop_duplicates().sample(n=NUM_OF_TASKS, random_state=42)
+            
+            df_subset = df_subset[df_subset['task_id'].isin(sampled_task_ids)]
+            print(df_subset.shape)
+            print(df_subset)
+            
+            # assign to df and reset the index
+            self.df = df_subset
+            self.df = self.df.reset_index(drop=True)
+        
+        print(f"[DAPRP] generating Dataframe with\n {self.df.nunique()}")
 
     # group the table by the task_ids and collect every entry in column of interest in a set
     def _group_by_ids(self,column_of_interest: str) -> pd.DataFrame:
@@ -90,7 +188,9 @@ class DataPrepper:
 
     # alternative shape for the jaccards. Move them into a matrix to make the lookup easier
     def get_jaccard_matrix(self):
+        print("[UTILS] PREPARING JACCARD MATRIX")
         long_df = self.get_jaccards('KEs')
+        print(f"[UTILS] length of long_df: {long_df.shape}, {long_df.head(10)}")
         matrix = pd.pivot_table(
             long_df, 
             values="jaccard_index", 
@@ -148,6 +248,7 @@ class DataPrepper:
 
     # generates a mapping of {task: [KEs]} to look up which KEs are in which task
     def get_task2KE_map(self) -> dict:
+        print("[UTILS] Computing task2KE Map")
         task_df = self._group_by_ids("KEs")
         mapping = {}
 
@@ -159,6 +260,7 @@ class DataPrepper:
             else:
                 kes = []
             mapping[task] = kes
+
         return mapping
 
 
@@ -420,11 +522,15 @@ main program. Loads in the data, performs all necessary steps on it and outputs 
 '''
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
-    PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
-    dp = DataPrepper(PATH_ASSISTMENT, assistment = True)
-    dp.prepareAssistment()
+    # PATH_ASSISTMENT_SB = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
+    # PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
+    # dp = DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
+    dp = DataPrepper(PATH_ASSISTMENT)
+    # dp.prepareAssistment()
 
     df = dp.df
+
+    
     # dp = DataPrepper(PATH)
     # df = dp.get_scores('Score')
     # stat = StatisticHelper(df)

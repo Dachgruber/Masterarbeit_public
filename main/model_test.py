@@ -1,5 +1,5 @@
 '''
-Simulates a student taking the online-course based on the test-data available. Tests each model provided by simulating the completion of one task, predicting the outcomes of the other tasks, evaluating the error between prediction and ground truth and scoring the correctness of the prediction
+Simulates a student taking the online-course based on the test-data available. Tests each model provided by simulating the completion of one task, predicting the outcomes of the next task, evaluating the error between prediction and ground truth and scoring the correctness of the prediction
 '''
 import pandas as pd
 import math
@@ -22,7 +22,7 @@ class TestSimulation:
         self.currentStudentIndex = 0
         self.bucket = bucket
         self.method = method
-        self.methodArgs = kwargs['methodArgs']
+        self.methodArgs = kwargs['methodArgs'] # these are some additional args for the method functions
 
         # Precompute solved-task counts per student
         self.solved_counts = self.testData.applymap(lambda x: bool(x)).sum(axis=1)
@@ -69,16 +69,11 @@ class TestSimulation:
         if self.testStudentPool is None:
             raise RuntimeError("No students sampled yet. Call sampleStudents() first.")
 
-        # replace the randomness with oredered sampling   
-        # self.groundTruth = self.testStudentPool.sample(n=1, replace = False)
-
         # take the studend at current index
         student = self.testStudentPool.iloc[[self.currentStudentIndex]]
 
-        # Update Index with overflow(modolo)
+        # Update Index with overflow(modulo)
         self.currentStudentIndex = (self.currentStudentIndex + 1) % len(self.testStudentPool)
-
-    
         self.groundTruth = student
         
     # reset the simulation
@@ -143,9 +138,9 @@ class TestSimulation:
             pred = pred[0]
         
         # print(f'ERRORFUNC: Comparing {pred} and {truth}')
-        d = abs(truth - pred)
+        d = abs(truth - pred) # low vals for d mean good predicition 
         kwargs = self.methodArgs
-        returnVal = 0
+        returnVal = 0 # high vals mean good prediction
         match self.method:
             case "abs":
                 returnVal = 1 / (1 + d)
@@ -178,30 +173,14 @@ class TestSimulation:
                 thr_pred = 1 if pred >= 0.5 else 0
                 returnVal = 1.0 if thr_truth == thr_pred else 0.0
 
-            case "auc":
+            case "auc": # this is not used at the moment, but removing it somehow results in complete annihilation of the whole script
                 # For AUC we can’t compute per-task score directly.
                 # Instead, return raw truth/pred pairs and aggregate later.
                 return truth, pred
             case _:
                 raise ValueError(f"Unknown similarity method: {method}")
 
-        # print(f'ERRORFUNC: computed {returnVal}')
         return returnVal
-
-    # # gets a predicted dataset and calculates the score of the prediciton per task
-    # def scorePredictions(self, predictedTruth):
-    #     results = []
-    #     # only look in the future. Iterate over each future task
-    #     for i in range(self.n_currentTask, len(self.groundTruth.columns)):
-
-    #         truth = self.groundTruth.iloc[0][i]
-    #         pred = predictedTruth.iloc[0][i]
-
-    #         # save the score for the prediciton. we acc later so that we can plot the results
-    #         results.append(self.errorFunction(truth, pred))
-
-    #     return results
-
 
     def scorePrediction(self, predictedTruth: float) -> float:
         '''
@@ -211,12 +190,12 @@ class TestSimulation:
         pred = predictedTruth.iloc[0]
         error = self.errorFunction(truth, pred) 
 
-        # if method == "auc":
-        #     truths, preds = zip(*results)
-        #     try:
-        #         return [roc_auc_score(truths, preds)]
-        #     except:
-        #         return [0.5]  # fallback if all labels are same
+        # this can be used, if no errorFunction is desired, e.g. if the raw error should be returned
+        # if type(truth) == dict:
+        #     truth = self.collapse_scores(truth)
+        # if type(pred) == pd.Series:
+        #     pred = pred[0]
+        # error = abs(truth - pred) # low vals for d mean good predicition 
 
         if np.isnan(error):
             raise ArithmeticError(f'Scoring truth: {truth} and pred: {pred} resulted in {error}, which is bad.')
@@ -280,29 +259,11 @@ class TestSimulation:
         # end of simulation of every model 
         return model_names, results_every_model
 
-        # Plot all result lists in one figure
-        # plt.figure(figsize=(10, 6))  # Adjust size as needed
-
-        # for i, res in enumerate(results_every_model):
-        #     print(res)
-        #     series = pd.Series(res)
-        #     # Rolling mean with window=5
-        #     smoothed = series.rolling(window=5, min_periods=1).mean()
-        #     cumulative = series.expanding().mean()
-        #     plt.plot(cumulative, label=model_names[i] if i < len(model_names) else f'Model {i+1}')
-
-        # plt.xlabel('Anzahl der bearbeiteten Aufgaben') 
-        # plt.ylabel('Genauigkeit der Vorhersage')
-        # plt.title('Model Results Comparison')
-        # plt.legend()
-        # plt.grid(True)
-        # plt.tight_layout()
-
-        # # save the fig or plot it inline
-        # # plt.savefig("Plot_Simulation.png")
-        # plt.show()
-
     def evaluateModelAUC(self, modelList: list, numOfTestStudents: int):
+        '''
+        essentially a copy of the evaluation function, but tailored to generate AUC values instead of error/score values.
+        I seperated these because I am lazy.
+        '''
 
         self.prepareTheSimulation(numOfTestStudents, bucket=self.bucket)
 
@@ -322,10 +283,10 @@ class TestSimulation:
                     current_task = self.groundTruth.columns[self.n_currentTask]
                     present = self.getCurrentResults()
                     prediction = model.predict(present, current_task)
-                    print(f"CURRENT GT: {self.groundTruth}")
-                    truth = self.groundTruth.iloc[0][self.n_currentTask]
-                    print(f"PREDICTION VALUE: f{prediction}")
-                    print(f"TRUTH VALUE: f{truth}")
+                    # print(f"CURRENT GT: {self.groundTruth}")
+                    truth = self.groundTruth.iloc[0].iloc[self.n_currentTask]
+                    # print(f"PREDICTION VALUE: f{prediction}")
+                    # print(f"TRUTH VALUE: f{truth}")
                     # collapse KE scores
                     if isinstance(truth, dict):
                         for ke, val in truth.items():
@@ -344,7 +305,7 @@ class TestSimulation:
 
                     self.step()
 
-            # ---- Compute per-KE AUCs ----
+            # compute per-KE AUCs
             ke_aucs = {}
             for ke in ke_truths:
                 y_true = np.array(ke_truths[ke])
@@ -374,13 +335,15 @@ class TestSimulation:
 
         return pd.DataFrame(results)
 
-# the testModel just gives out predictions of one for every task provided
+# these test models are ancient, but can be used as baselines to
+# aid the interpretation of the simulation results
 class identityModel:
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
 
     def predict(self, present, currentTask):
         return  pd.DataFrame([0])
+
 class diceThrow:
     def __init__(self, lenOfDataset):
         self.len = lenOfDataset
@@ -396,6 +359,11 @@ class coinFlip:
         return  pd.DataFrame([random.randint(0,1)])
 
 
+'''
+This is a playground to experience the simulation class. As no plotting is handled by the class, the returned values
+are not very pretty. use generate_plots.py for turning these values into a proper plot (the needed function calls are all
+implemented there as well.)
+'''
 if __name__ == "__main__":
     PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
@@ -442,33 +410,6 @@ if __name__ == "__main__":
     #     ('Dice Throw', mdl2),
     #     ('Identity', mdl3),
     # ],2)
-    
-
-
-    # Plot the different error functions
-    # Range of prediction errors (|truth - pred|)
-    # d_values = np.linspace(0, 5, 200)
-
-    # methods = {
-    #     "abs": {},
-    #     "exp": {"scale": 1},
-    #     "linear": {"max_diff": 5},
-    #     "gauss": {"sigma": 1},
-    #     "norm_mae": {"scale": 5},
-    #     "sigmoid": {"k": 2},
-    # }
-
-    # plt.figure(figsize=(10, 6))
-    # for name, params in methods.items():
-    #     sims = [sim.errorFunction(0, d, method=name, **params) for d in d_values]
-    #     plt.plot(d_values, sims, label=name)
-
-    # plt.title("Comparison of Similarity/Error Functions")
-    # plt.xlabel("Absolute Error |truth - pred|")
-    # plt.ylabel("Similarity Score")
-    # plt.legend()
-    # plt.grid(True)
-    # plt.show()
 
     # sim.evaluateModel([
     #     ('Identity of 0', mdl1),

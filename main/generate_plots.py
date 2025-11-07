@@ -7,13 +7,27 @@ import models
 import utils
 import random
 import ast
+'''
+This file is used to generate the different plots for the paper. 
+The required plot can be selected at the bottom of the script.
+'''
+
+# set this to the data.csv, that includes the KEs per Student
+PATH = 'Masterarbeit/data/student_kes.csv'
+
+# there were experiments regading the assistment datasets. Use this PATH instead and update the DataPrepper call if needed
+# PATH_ASSISTMENT_NSB = 'Masterarbeit/data/non_skill_builder_data_new.csv'
+# prepper = utils.DataPrepper(PATH_ASSISTMENT_NSB, assistment = True)
 
 def generateBucketMethodMatrix():
-    PATH = 'Masterarbeit/data/student_kes.csv'
-
+    '''
+    Generates a matrix of subplots, including combos of methods and buckets.
+    '''
     prepper = utils.DataPrepper(PATH)
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
+
+    # init the models 
     mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 1)
     mdl1.prep()
 
@@ -23,15 +37,16 @@ def generateBucketMethodMatrix():
     mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
     mdl3.prep()
 
-    # mdl2 = model_test.diceThrow(lenOfDataset)
-    # mdl3 = model_test.identityModel(lenOfDataset)
-    # mdl4 = model_test.coinFlip(lenOfDataset)
 
     # Define the parameter search space
+    # buckets = ["cold", "mid", "long", "complete"]
     buckets = ["cold", "mid", "long"]
     # buckets = ["long"]
-    methods = [ "linear", "exp",  "mse", "gauss", "sigmoid", "acc" ]
-    # methods = [ "mse", "exp",  "gauss" ]
+
+    # methods = [ "linear", "exp",  "mse", "gauss", "sigmoid", "acc" ]
+    # methods = ["mse"]
+    methods = [ "mse", "exp",  "gauss" ]
+
     methodArgs = {
         "exp": {"scale": 0.25},
         "linear": {"max_diff": 1},
@@ -40,7 +55,7 @@ def generateBucketMethodMatrix():
         "sigmoid": {"k": 10.0}
     }
 
-    fig, axes = plt.subplots(len(buckets), len(methods), figsize=(20, 12), sharex=True, sharey=True)
+    fig, axes = plt.subplots(len(buckets), len(methods), figsize=(8, 5), sharex=True, sharey=True)
     axes = axes.flatten()
 
     # Loop through parameter combos
@@ -79,6 +94,10 @@ def generateBucketMethodMatrix():
     plt.show()
 
 def generateErrorFunctionPlot():
+    '''
+    This generates the plot, that demonstrates the characteristica of the used error functions
+    '''
+    # define the functions that should be displayed
     methods = [ "exp", "linear", "gauss",  "mse", "acc", "sigmoid"]
     methodArgs = {
         "exp": {"scale": 0.25},
@@ -90,7 +109,7 @@ def generateErrorFunctionPlot():
 
     # Example truth value (only the difference matters, but we need a reference)
     truth = 0.0
-    d = np.linspace(0, 1, 500)    # differences from 0 to 5
+    d = np.linspace(0, 1, 500)    # differences from 0 to 1 in smol steps
 
     plt.figure(figsize=(10,6))
 
@@ -103,17 +122,23 @@ def generateErrorFunctionPlot():
         plt.plot(d, values, label=m)
 
     plt.axhline(0, color="gray", linestyle="--", linewidth=0.7)
-    plt.xlabel("Unterschied d = |truth - pred|")
-    plt.ylabel("Score")
+    plt.xlabel("Unterschied $\it{d}$ = |truth - pred|")
+    plt.ylabel("Score $\it{S}$")
     plt.title("Vergleich unterschiedlicher Fehlerfunktionen")
     plt.legend()
     plt.grid(True)
     plt.show()
 
 def generateOnePlot():
-    PATH = 'Masterarbeit/data/student_kes.csv'
-
+    '''
+    This is the main function for generating simple plots out of the simulation. Different parameters can be set here
+    to generate the different plots.
+    '''
+    # reminder:
+    # PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
+
+
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
 
@@ -126,7 +151,7 @@ def generateOnePlot():
     mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
     mdl3.prep()
 
-
+    # set the parameters for the one plot
     bucket = "all"
     method = "mse"
     methodArgs = { # these values are determined by eye to get some example shaped curves
@@ -141,23 +166,25 @@ def generateOnePlot():
 
     # Evaluate the 3 models
     model_names, results_every_model = sim.evaluateModel([
+        ('einfaches Jaccard Modell', mdl1),
         ('erweitertes Jaccard Modell', mdl2),
         ('kombiniertes Modell', mdl3),
-        ('einfaches Jaccard Modell', mdl1)
-    ], numOfTestStudents=10)
+    ], numOfTestStudents=167) # numOfTestStudents can be adjusted
+    
+    plt.figure(figsize=(8,5))
 
-    plt.figure(figsize=(10,6))
-
+    # takes raw data (res) and makes SMA and CA variant
     for i, res in enumerate(results_every_model):
         series = pd.Series(res)
         smoothed = series.rolling(window=10, min_periods=1).mean()
         cumulative = series.expanding().mean()
-        plt.plot(cumulative, label=model_names[i]) 
+        plt.plot(series, label=model_names[i]) # select "series" if raw data is required, else "smoothed" or "cumulative"
 
     # loads the mapping df generated by the dataprepper and plots the percentages
     mapping_df = pd.read_csv("task_mapping.csv")
     mapping_df = mapping_df.sort_values("new_task_id")
 
+    # this can be useful if overlay with Bearbeitungsquote is required
     # plt.plot(
     #     mapping_df["new_task_id"],
     #     mapping_df["percentage"],
@@ -166,29 +193,28 @@ def generateOnePlot():
     #     color="black"
     # )
 
-    plt.title(f"geglätteter Vergleich der unterschiedlichen Modellvarianten (CA)")    
-
-    # Global labels
+    plt.title(f" Genauigkeitskurven der unterschiedlichen Modellvarianten ")    
     plt.xlabel('Anzahl der bearbeiteten Aufgaben')
     plt.ylabel('Genauigkeit der Vorhersage')
-
-    # Single legend outside plot
-    plt.legend(loc="upper center", ncol=3)
+    plt.legend()
     plt.grid(True)
     plt.tight_layout()
     plt.show()
 
 def generateSolvingCurve():
-
+    '''
+    generates the plot for the Bearbeitungsquote.
+    '''
     plt.figure(figsize=(10,6))    
     # loads the mapping df generated by the dataprepper and plots the percentages
     mapping_df = pd.read_csv("task_mapping.csv")
     mapping_df["percentage_100"] = mapping_df["percentage"] * 100 # convert the 0.1 to 10% for nicer display
+
     # rework the new_task_id to include everything
-    mapping_df['new_task_id'] = pd.factorize(mapping_df["task_id"])[0] # this is extremly scuffed, but it works for generating the new_task_id
+    mapping_df.sort_values(by="task_id", inplace=True)
+    mapping_df['new_task_id'] = pd.factorize(mapping_df.sort_values(by="task_id")["task_id"])[0] # this is extremly scuffed, but it works for generating the new_task_id
     mapping_df = mapping_df.sort_values("new_task_id")
-    print(mapping_df)
- 
+
     plt.plot(
         mapping_df["new_task_id"],
         mapping_df["percentage_100"],
@@ -196,6 +222,13 @@ def generateSolvingCurve():
         linestyle="--",
         color="black"
     )
+    
+    # select calc method for the trend. Either use SMA or CA
+    trend = pd.Series(mapping_df["percentage_100"]).expanding().mean()
+    # trend = pd.Series(mapping_df["percentage_100"]).rolling(window=20, min_periods=1).mean()
+
+    plt.plot(trend, label="kumulierter Durchschnitt") 
+
     # format the y-axis to display percentages
     plt.gca().yaxis.set_major_formatter(mtick.PercentFormatter())
 
@@ -204,37 +237,36 @@ def generateSolvingCurve():
     plt.gca().set_xlim(left=0)
 
     plt.title(f"Bearbeitungsquote der vorliegenden Aufgaben")    
-
-    # Global labels
-    plt.xlabel('Aufgabenindex')
+    plt.xlabel('Aufgabenindex $\it{i}$')
     
     # Generate lines for seperating the lessonsets
-    plt.axvline(x=15, color='red', alpha=0.5, label="Ende des Lessonsets") # 15 ex in LS1
-    plt.axvline(x=(15 + 44),color='red', alpha=0.5) # 44 ex in LS2, remaining 2 ex in LS3
-    # use these lines to determine the number of tasks in each ls
+    # This determines, where the lessonset lines should go
     # mapping_df['lessonset'] = mapping_df['task_id'].str.extract(r'(ls\d+)', expand=False) 
     # task_counts = mapping_df['lessonset'].value_counts().sort_index()
     # print(task_counts)
+    plt.axvline(x=15, color='red', alpha=0.5, label="Ende des Lessonsets") # 15 ex in LS1
+    plt.axvline(x=(15 + 44),color='red', alpha=0.5) # 44 ex in LS2, remaining 2 ex in LS3
 
     # Single legend out of the way
-    plt.legend()
+    plt.legend(loc="lower right")# , ncol=3)
     plt.grid(True)
     plt.tight_layout()
     plt.show()
 
 def generateAUCsBaseline():
-
-    PATH = 'Masterarbeit/data/student_kes.csv'
+    '''
+    generates AUC values for the baseline models. This is only prep work for the bar plot function below.
+    '''
+    # reminder
+    # PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
 
+    # init the baselines
     mdl1 = model_test.identityModel(lenOfDataset)
-
     mdl2 = model_test.diceThrow(lenOfDataset)
-
     mdl3 = model_test.coinFlip(lenOfDataset)
-
 
     bucket = "all"
     method = "mse"
@@ -256,29 +288,30 @@ def generateAUCsBaseline():
     ], numOfTestStudents=10)
 
     print(f"THE RESULTS ARE IN! {results}")
-
-    results.to_csv('Ergebnisse_Baseline.csv')
+    # save the results for later use. This enables us to make some quick changes in the bar plot without recalculating everything
+    results.to_csv('Masterarbeit\py\main\Ergebnisse_Baseline.csv')
 
 def generateAUCs():
-    PATH = 'Masterarbeit/data/student_kes.csv'
-    # PATH_ASSISTMENT = 'Masterarbeit/data/skill_builder_data_corrected_collapsed.csv'
-
+    '''
+    generates AUC values for the Jaccard-Models. Again, this is only prep work for the plotting function to reduce computation time.
+    '''
+    # PATH = 'Masterarbeit/data/student_kes.csv'
     prepper = utils.DataPrepper(PATH)
-    print(prepper.df)
-    # prepper = utils.DataPrepper(PATH_ASSISTMENT, assistment = True)
     pdf = prepper.get_wide_scores_per_KE() # sid as key, task_id as columns
     lenOfDataset = len(pdf.columns)
+    # raise AssertionError("Because I am to poor for a proper break statement")
 
+    # inits the models
     mdl1 = models.newJaccardModel(lenOfDataset, blendingRatio = 1)
     mdl1.prep()
 
-    # mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
-    # mdl2.prep()
+    mdl2 = models.newJaccardModel(lenOfDataset, blendingRatio = 0)
+    mdl2.prep()
 
-    # mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
-    # mdl3.prep()
+    mdl3 = models.newJaccardModel(lenOfDataset, blendingRatio = 0.5)
+    mdl3.prep()
 
-
+    # set up the parameters for the simulation
     bucket = "all"
     method = "mse"
     methodArgs = { # these values are determined by eye to get some example shaped curves
@@ -293,22 +326,30 @@ def generateAUCs():
 
     # Evaluate the 3 models
     results = sim.evaluateModelAUC([
-        # ('erweitertes Jaccard Modell', mdl2),
-        # ('kombiniertes Modell', mdl3),
+        ('erweitertes Jaccard Modell', mdl2),
+        ('kombiniertes Modell', mdl3),
         ('einfaches Jaccard Modell', mdl1)
-    ], numOfTestStudents=10)
+    ], numOfTestStudents=167)
 
     print(f"THE RESULTS ARE IN! {results}")
 
-    results.to_csv('Ergebnisse_Assistment_Jaccard.csv')
+    # save to a different file than the baseline models to include in the plotting function
+    results.to_csv('Masterarbeit\py\main\Ergebnisse_Jaccard.csv')
 
 def generateAUCComparison():
-    jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
+    '''
+    finally generates the required bar plot for comparing BKT, BKT+forget and the JACCARD Models per KE.
+    The AUC values of BKT are hardcoded here and should be determined using the script from the respecting lib.
+    '''
+    # load the file from generateAUCs()
+    jaccard = pd.read_csv('Masterarbeit\py\main\Ergebnisse_Jaccard.csv')['per_ke_auc']
     # parse the strings into dicts
     jaccard_kt = ast.literal_eval(jaccard[0]) # god forgive the cursed order inside the jaccard csv
     jaccard_kombi = ast.literal_eval(jaccard[1])
     jaccard_basic = ast.literal_eval(jaccard[2])
-    dkt = {
+
+    # these are computed by the respecting python scripts and imported here for convinience
+    bkt = {
         "Chemische Energie": 0.62815,
         "Energieversorgung (Gesellschaft)": 0.56142,
         "Elektrische Energie": 0.58552,
@@ -320,7 +361,7 @@ def generateAUCComparison():
         "Energieversorgung (Oekologie)": 0.62418
     }
 
-    dkt_forget = {
+    blt_forget = {
         "Chemische Energie": 0.62786,
         "Energieversorgung (Gesellschaft)": 0.59138,
         "Elektrische Energie": 0.58536,
@@ -333,11 +374,14 @@ def generateAUCComparison():
     }
 
     # Ordered keys
-    keys = list(dkt_forget.keys())
+    keys = list(bkt_forget.keys())
+
+    # or select specific ones
+    # keys = ["Thermische Energie", "Elektrische Energie", "Umwandlung"]
 
     # Values in proper order
-    bkt_vals = [dkt[k] for k in keys]
-    bkt_forget_vals = [dkt_forget[k] for k in keys]
+    bkt_vals = [bkt[k] for k in keys]
+    bkt_forget_vals = [bkt_forget[k] for k in keys]
     jaccard_basic_vals = [jaccard_basic[k] for k in keys] 
     jaccard_kt_vals = [jaccard_kt[k] for k in keys]
     jaccard_kombi_vals = [jaccard_kombi[k] for k in keys]
@@ -346,7 +390,7 @@ def generateAUCComparison():
     x = range(len(keys))
     width = 0.8 / 5
 
-    plt.figure(figsize=(12, 6))
+    plt.figure(figsize=(8, 5))
     plt.bar([i - 2 * width for i in x], bkt_vals, width, label="BKT")
     plt.bar([i -  width for i in x], bkt_forget_vals, width, label="BKT+forget")
     plt.bar(x, jaccard_basic_vals, width, label="Jaccard (basis)")
@@ -355,23 +399,26 @@ def generateAUCComparison():
 
     plt.xticks(x, keys, rotation=90)
     plt.title("Vergleich der AUC-Werte pro Knowledge Element")
-    plt.legend()
+    plt.legend(loc="lower right")
     plt.tight_layout()
     plt.show()
 
 def generateAUCBaselineComparison():
+    '''
+    does the same as generateAUCComparison(), but uses baseline-models and only selected BKT/Jaccard variants
+    '''
     # load the baselines
-    baselines = pd.read_csv('Ergebnisse_Baseline.csv')['per_ke_auc']
-    # load only one jaccard
-    jaccard = pd.read_csv('Ergebnisse_Jaccard.csv')['per_ke_auc']
+    baselines = pd.read_csv('Masterarbeit\py\main\Ergebnisse_Baseline.csv')['per_ke_auc']
+    # load the jaccards
+    jaccard = pd.read_csv('Masterarbeit\py\main\Ergebnisse_Jaccard.csv')['per_ke_auc']
     # parse the strings into dicts
-    jaccard_basic = ast.literal_eval(jaccard[2]) # god forgive the cursed order inside the jaccard csv
+    jaccard_basic = ast.literal_eval(jaccard[2]) # only select one jaccard god forgive the cursed order inside the jaccard csv
     identity = ast.literal_eval(baselines[0]) 
     dice = ast.literal_eval(baselines[1]) 
     coinflip = ast.literal_eval(baselines[2]) 
 
-
-    dkt = {
+    # only use the vanilla bkt here
+    bkt = {
         "Chemische Energie": 0.62815,
         "Energieversorgung (Gesellschaft)": 0.56142,
         "Elektrische Energie": 0.58552,
@@ -385,10 +432,13 @@ def generateAUCBaselineComparison():
 
 
     # Ordered keys
-    keys = list(dkt.keys())
+    keys = list(bkt.keys())
+
+    # or select specific ones
+    # keys = ["Thermische Energie", "Elektrische Energie", "Umwandlung"]
 
     # Values in proper order
-    bkt_vals = [dkt[k] for k in keys]
+    bkt_vals = [bkt[k] for k in keys]
     jaccard_basic_vals = [jaccard_basic[k] for k in keys] 
     identity_vals = [identity[k] for k in keys] 
     dice_vals = [dice[k] for k in keys] 
@@ -399,26 +449,32 @@ def generateAUCBaselineComparison():
     x = range(len(keys))
     width = 0.8 / 5
 
-    plt.figure(figsize=(12, 6))
+    plt.figure(figsize=(8, 5))
     plt.bar([i - 2 * width for i in x], bkt_vals, width, label="BKT")
     plt.bar([i -  width for i in x], jaccard_basic_vals, width, label="Jaccard (basis)")
     plt.bar(x, identity_vals, width, label="Identity-Modell")
     plt.bar([i + width for i in x], dice_vals, width, label="DiceThrow (W6)")
     plt.bar([i + 2 * width for i in x], coinflip_vals, width, label="CoinFlip (W2)")
 
-    plt.xticks(x, keys, rotation=90)
+    plt.xticks(x, keys , rotation=90)
     plt.title("Vergleich der AUC-Werte pro Knowledge Element mit den Baseline-Modellen")
-    plt.legend()
+    plt.legend(loc="lower right")
     plt.tight_layout()
     plt.show()
 
 
+'''
+here one can select which plot will be generated. If multiple lines are selected, the plots 
+will be generated one after another. Each plot will be displayed in the matplotlib editor, where
+one can fine tune some parameters and save it as an .png image.
+'''
+
 # generateAUCs()
 # generateAUCsBaseline()
-# generateAUCBaselineComparison()
+generateAUCBaselineComparison()
 # generateAUCComparison()
 # generateErrorFunctionPlot()
-generateBucketMethodMatrix()
+# generateBucketMethodMatrix()
 
-# generateOnePlot()
+# generateOnePlot() 
 # generateSolvingCurve()
